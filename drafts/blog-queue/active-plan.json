@@ -136,7 +136,7 @@
     },
     {
       "number": 5,
-      "status": "ready",
+      "status": "published",
       "animal": "dog",
       "topic": "강아지 임신·수유 중 사료는 어떻게 바꿀까? 단계별 급여 점검",
       "title": "강아지 임신·수유 중 사료는 어떻게 바꿀까? 단계별 급여 점검",
@@ -158,7 +158,11 @@
         "/dog-nutrition/"
       ],
       "writtenDate": "2026-12-04",
-      "updatedDate": "2026-12-04"
+      "updatedDate": "2026-12-04",
+      "publishedDate": "2026-12-04",
+      "deploymentCommit": "c0e74a7742b35658344bb055b53cf2d458f9c07a",
+      "publishedUrl": "https://mycompanionpet.com/blog/dog-pregnancy-lactation-feeding-guide/",
+      "deploymentNote": "Cloudflare Pages completed/success. 운영 제목·최종 업데이트·datePublished/dateModified 2026-12-04 확인. 이미지 3개 HTTP 200 및 올바른 MIME, 내부 링크 5개 실제 제목·HTTP 200 확인."
     },
     {
       "number": 6,
