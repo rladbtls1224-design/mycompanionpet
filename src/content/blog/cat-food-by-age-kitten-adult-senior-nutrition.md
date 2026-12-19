@@ -2,14 +2,13 @@
 title: "고양이 사료, 나이별로 달라야 할까?｜키튼·성묘·노령묘 영양 기준"
 description: "kg만 보고 고양이 사료를 고르면 놓치는 것들을 키튼, 성묘, 노령묘의 생애 단계와 영양 기준 중심으로 정리했습니다."
 pubDate: "2026-07-03"
+updatedDate: "2026-12-19"
 category: "고양이 영양"
 tags: ["고양이", "고양이 사료", "고양이 영양", "키튼 사료", "성묘 사료", "노령묘 사료", "생애 단계"]
 thumbnail: "/images/blog/cat-food-by-age-kitten-adult-senior-nutrition/kg-only-cat-food-thumbnail-v2.webp"
 slug: "cat-food-by-age-kitten-adult-senior-nutrition"
 draft: false
 ---
-
-## 도입부
 
 고양이 사료를 고를 때 가장 먼저 보게 되는 것은 체중별 급여량 표입니다. "우리 고양이는 4kg이니까 이만큼 먹이면 되겠지"라고 생각하기 쉽지만, kg만 보고 사료를 고르면 중요한 부분을 놓칠 수 있습니다. 같은 4kg 고양이라도 한창 자라는 키튼인지, 활동량이 적은 성묘인지, 근육이 줄기 시작한 노령묘인지에 따라 식단을 보는 기준이 달라집니다.
 
@@ -25,7 +24,7 @@ draft: false
 
 ![kg만 보고 고양이 사료를 고르면 놓치는 것들을 보여주는 썸네일 이미지](/images/blog/cat-food-by-age-kitten-adult-senior-nutrition/kg-only-cat-food-thumbnail-v2.webp)
 
-## 핵심 개념 설명
+## 키튼용과 성묘용을 구분하는 포장 문구
 
 고양이 사료 선택에서 가장 중요한 기준 중 하나는 "완전균형식" 여부입니다. 완전균형식은 고양이가 주식으로 먹을 수 있도록 단백질, 지방, 필수 아미노산, 비타민, 미네랄 등이 균형 있게 들어가도록 만든 식품을 말합니다. 간식, 토핑, 영양제는 대부분 주식 전체를 대신하도록 설계되지 않았습니다.
 
@@ -147,18 +146,9 @@ kg 숫자는 같거나 조금 늘었을 뿐인데 허리선이 사라지고 활�
 
 사료를 고를 때는 완전균형식 여부, 영양 적합성 문구, 생애 단계, 열량, 보증성분, 실제 체형과 근육 상태를 함께 보세요. 이 글은 일반적인 영양 정보이며, 고양이의 진단이나 치료, 처방식 선택은 수의사 진료를 대신할 수 없습니다.
 
-## 참고 자료
+## 참고 자료와 적용 범위
 
-이 글은 강아지와 고양이 보호자를 위한 일반 정보 제공을 목적으로 작성되었습니다. 글 작성 시 아래와 같은 공신력 있는 반려동물 영양·건강 자료를 참고하되, 본문에서 직접 확인하지 않은 내용을 특정 출처의 주장처럼 단정하지 않습니다.
-
-반려동물의 질병, 알레르기, 처방식, 장기적인 식단 변경이 필요한 경우에는 반드시 수의사와 상담해 주세요. 내용 오류나 수정 요청은 [문의 페이지](/contact)를 통해 제보할 수 있습니다.
-
-* [FDA - Pet Food](https://www.fda.gov/animal-veterinary/animal-food-feeds/pet-food)
-* [AAFCO - Understanding Pet Food](https://www.aafco.org/consumers/understanding-pet-food/)
-* [WSAVA - Global Nutrition Guidelines](https://wsava.org/global-guidelines/global-nutrition-guidelines/)
-* [Merck Veterinary Manual - Nutrition: Small Animals](https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals)
-* [Cornell Feline Health Center](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center)
-* [VCA Hospitals - Pet Nutrition](https://vcahospitals.com/know-your-pet)
+[미국 FDA의 완전균형식 안내](https://www.fda.gov/animal-veterinary/animal-health-literacy/complete-and-balanced-pet-food)에서 성장·번식용과 성체 유지용의 차이를 확인할 수 있습니다. 미국 제품에서 키튼용 캔과 성묘용 캔이 비슷하게 생겼다면 뒷면에 적힌 성장기 적용 여부부터 비교해 보세요. 먹는 양과 식사 방식은 [코넬대 수의과대학의 고양이 식사 안내](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feeding-your-cat)도 참고할 수 있습니다.
 
 ## FAQ
 

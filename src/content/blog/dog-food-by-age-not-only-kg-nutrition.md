@@ -2,14 +2,13 @@
 title: "강아지 사료, 나이별로 달라야 할까?｜퍼피·성견·노령견 영양 기준"
 description: "kg만 보고 강아지 사료를 고르면 놓치는 것들을 성장기, 성견, 노령견의 나이별 영양 기준과 체중 관리 관점에서 정리했습니다."
 pubDate: "2026-07-03"
+updatedDate: "2026-12-19"
 category: "강아지 영양"
 tags: ["강아지", "강아지 사료", "강아지 영양", "퍼피 사료", "성견 사료", "노령견 사료", "나이별 영양"]
 thumbnail: "/images/blog/dog-food-by-age-not-only-kg-nutrition/kg-only-dog-food-thumbnail-v2.webp"
 slug: "dog-food-by-age-not-only-kg-nutrition"
 draft: false
 ---
-
-## 도입부
 
 강아지 사료 봉투를 보면 체중별 급여량 표가 가장 눈에 들어옵니다. 5kg이면 몇 g, 15kg이면 몇 g처럼 표시되어 있어 선택이 쉬워 보입니다. 하지만 kg만 보고 강아지 사료를 고르면 놓치는 것들이 있습니다. 같은 10kg 강아지라도 아직 자라는 퍼피인지, 활동량이 많은 성견인지, 근육이 줄기 시작한 노령견인지에 따라 식단을 보는 기준이 달라집니다.
 
@@ -25,7 +24,7 @@ draft: false
 
 ![kg만 보고 강아지 사료를 고르면 놓치는 것들을 보여주는 썸네일 이미지](/images/blog/dog-food-by-age-not-only-kg-nutrition/kg-only-dog-food-thumbnail-v2.webp)
 
-## 핵심 개념 설명
+## 체중이 같은 퍼피와 성견의 사료를 고르는 순서
 
 강아지 사료 선택에서 먼저 확인할 것은 "이 사료가 어떤 생애 단계에 맞는 완전균형식인가"입니다. 완전균형식은 단백질, 지방, 필수 지방산, 비타민, 미네랄 등이 주식으로 먹일 수 있도록 균형 있게 설계된 식품을 뜻합니다. 간식, 토핑, 영양제는 대부분 주식 전체를 대신하도록 만들어진 제품이 아닙니다.
 
@@ -149,17 +148,9 @@ kg은 급여량 계산의 출발점이지만, 강아지의 식단을 설명하�
 
 사료를 고를 때는 완전균형식 여부, 영양 적합성 문구, 생애 단계, 열량, 보증성분, 실제 체형과 근육 상태를 함께 보세요. 이 글은 보호자를 위한 일반 영양 정보이며, 강아지의 진단이나 치료, 처방식 선택은 수의사 진료를 대신할 수 없습니다.
 
-## 참고 자료
+## 참고 자료와 적용 범위
 
-이 글은 강아지와 고양이 보호자를 위한 일반 정보 제공을 목적으로 작성되었습니다. 글 작성 시 아래와 같은 공신력 있는 반려동물 영양·건강 자료를 참고하되, 본문에서 직접 확인하지 않은 내용을 특정 출처의 주장처럼 단정하지 않습니다.
-
-반려동물의 질병, 알레르기, 처방식, 장기적인 식단 변경이 필요한 경우에는 반드시 수의사와 상담해 주세요. 내용 오류나 수정 요청은 [문의 페이지](/contact)를 통해 제보할 수 있습니다.
-
-* [FDA - Pet Food](https://www.fda.gov/animal-veterinary/animal-food-feeds/pet-food)
-* [AAFCO - Understanding Pet Food](https://www.aafco.org/consumers/understanding-pet-food/)
-* [WSAVA - Global Nutrition Guidelines](https://wsava.org/global-guidelines/global-nutrition-guidelines/)
-* [Merck Veterinary Manual - Nutrition: Small Animals](https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals)
-* [VCA Hospitals - Pet Nutrition](https://vcahospitals.com/know-your-pet)
+[AAFCO의 미국 사료 표시 해설](https://www.aafco.org/consumers/understanding-pet-food/reading-labels/)에서 급여 지침과 영양 적합성 문구가 각각 무엇을 알려 주는지 확인하세요. 예를 들어 체중이 같은 두 마리라도 성장 중인 강아지는 성장기에 맞는 제품인지 먼저 살핀 뒤 그 제품의 급여표를 읽습니다. 미국 제품의 생애 단계별 기준은 [미국 FDA의 완전균형식 안내](https://www.fda.gov/animal-veterinary/animal-health-literacy/complete-and-balanced-pet-food)에 정리되어 있습니다.
 
 ## FAQ
 

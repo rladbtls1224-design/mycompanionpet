@@ -2,14 +2,13 @@
 title: "고양이 여름 과일 간식 수박, 안전하게 주는 방법"
 description: "고양이에게 수박을 줘도 되는지, 씨와 껍질 제거법, 수분 보충 오해, 냉장·냉동 급여 시 주의점을 정리했습니다."
 pubDate: "2026-07-02"
+updatedDate: "2026-12-19"
 category: "고양이 영양"
 tags: ["고양이", "고양이 영양", "고양이 과일", "수박", "고양이 간식", "여름 간식", "급여 주의사항"]
 thumbnail: "/cat-watermelon-hero.png"
 slug: "cat-summer-fruit-watermelon-safe-feeding"
 draft: false
 ---
-
-## 도입부
 
 수박을 자를 때 고양이가 식탁 가까이 다가오면, 물을 잘 마시지 않는 고양이에게 조금 줘도 괜찮을지 고민될 수 있습니다. 수박은 수분이 많은 과일이지만, 고양이에게 물을 대신하는 음식은 아닙니다.
 
@@ -21,7 +20,7 @@ draft: false
 > 수박은 고양이의 물이나 주식을 대신하지 않으며, 관심이 없으면 굳이 먹일 필요가 없습니다.
 > 씨나 껍질 섭취, 반복 구토, 설사, 무기력, 신장 질환이나 처방식 급여 중에는 수의사와 상담하세요.
 
-## 핵심 개념 설명
+## 고양이가 수박 과육과 껍질 중 무엇을 먹었나요?
 
 수박은 대부분이 수분으로 이루어진 과일입니다. 그래서 부담이 적어 보이지만, 고양이에게는 씨와 껍질 제거, 조각 크기, 급여 빈도가 중요합니다.
 
@@ -111,18 +110,9 @@ draft: false
 
 고양이에게 수박은 씨와 껍질을 제거한 과육만 아주 소량 줄 수 있는 여름 간식입니다. 수분이 많다는 이유로 물을 대신하거나 자주 먹일 필요는 없습니다. 이 글은 일반 정보이며, 건강 상태에 따라 수의사 상담이 필요할 수 있습니다.
 
-## 참고 자료
+## 참고 자료와 적용 범위
 
-이 글은 강아지와 고양이 보호자를 위한 일반 정보 제공을 목적으로 작성되었습니다. 글 작성 시 아래와 같은 공신력 있는 반려동물 영양·건강 자료를 참고하되, 본문에서 직접 확인하지 않은 내용을 특정 출처의 주장처럼 단정하지 않습니다.
-
-반려동물의 질병, 알레르기, 처방식, 장기적인 식단 변경이 필요한 경우에는 반드시 수의사와 상담해 주세요. 내용 오류나 수정 요청은 [문의 페이지](/contact)를 통해 제보할 수 있습니다.
-
-* [FDA - Pet Food](https://www.fda.gov/animal-veterinary/animal-food-feeds/pet-food)
-* [AAFCO - Understanding Pet Food](https://www.aafco.org/consumers/understanding-pet-food/)
-* [WSAVA - Global Nutrition Guidelines](https://wsava.org/global-guidelines/global-nutrition-guidelines/)
-* [Merck Veterinary Manual - Nutrition: Small Animals](https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals)
-* [Cornell Feline Health Center](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center)
-* [VCA Hospitals - Pet Nutrition](https://vcahospitals.com/know-your-pet)
+[PetMD의 고양이 수박 섭취 안내](https://www.petmd.com/cat/nutrition/can-cats-eat-watermelon)는 씨 없는 과육을 조금 먹은 경우와 껍질을 먹은 경우를 구분합니다. 잘라 놓은 수박 접시에서 껍질 조각이 사라졌다면 남은 껍질을 사진으로 찍어 두고 동물병원에 바로 문의하세요.
 
 ## FAQ
 

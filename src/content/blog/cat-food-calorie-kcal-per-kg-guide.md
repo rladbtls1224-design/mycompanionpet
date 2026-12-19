@@ -3,13 +3,15 @@ title: "고양이 사료 칼로리 보는 법｜kcal/kg·캔당 열량 계산하
 metaTitle: "고양이 사료 칼로리 보는 법 | kcal/kg·캔 계산"
 description: "고양이 건사료의 kcal/kg과 습식 캔의 열량 표시를 같은 기준으로 바꾸고, 혼합 급여에서 열량을 중복 계산하지 않는 방법입니다."
 pubDate: "2026-08-07"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-19"
 category: "cat-nutrition"
 tags: ["고양이 사료 칼로리", "고양이 kcal/kg", "고양이 혼합 급여", "고양이 급여량"]
 thumbnail: "/images/blog/cat-food-calorie-kcal-per-kg-guide/cat-food-calorie-kcal-per-kg-guide-thumbnail.png"
 slug: "cat-food-calorie-kcal-per-kg-guide"
 draft: false
 ---
+
+건강하고 적정 체중인 성묘이라면 [하루 칼로리 계산기](/calorie-calculator/)에서 중성화 여부에 따른 유지 열량을 참고할 수 있습니다. 습식 캔을 나누어 줄 때는 실제 먹은 양을 먼저 계산해 전체 열량에서 빼세요.
 
 ## 한눈에 보기
 

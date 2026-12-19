@@ -2,14 +2,13 @@
 title: "강아지 여름 과일 간식 참외, 안전하게 주는 방법"
 description: "강아지에게 참외를 줘도 되는지, 씨와 껍질 제거법, 급여량 예시, 설사와 구토 등 주의 증상을 보호자 눈높이로 정리했습니다."
 pubDate: "2026-07-02"
+updatedDate: "2026-12-19"
 category: "강아지 영양"
 tags: ["강아지", "강아지 영양", "강아지 과일", "참외", "강아지 간식", "여름 간식", "급여 주의사항"]
 thumbnail: "/dog-korean-melon-hero.png"
 slug: "can-dogs-eat-korean-melon"
 draft: false
 ---
-
-## 도입부
 
 여름에 참외를 깎다 보면 옆에서 기다리는 강아지에게 한 조각 줘도 되는지 고민될 수 있습니다. 참외는 시원하고 수분이 많아 사람에게는 가벼운 과일 간식이지만, 강아지에게는 씨와 껍질, 당분, 급여량을 함께 봐야 합니다.
 
@@ -23,7 +22,7 @@ draft: false
 > 당분과 식이섬유 때문에 과식하면 설사나 구토가 생길 수 있어 처음에는 작은 조각 1~2개로 반응을 보세요.
 > 당뇨, 비만, 췌장염, 신장 질환이 있거나 처방식 급여 중인 강아지는 수의사 상담 후 결정하는 것이 안전합니다.
 
-## 핵심 개념 설명
+## 작은 강아지에게 참외 한 조각은 얼마나 클까요?
 
 참외는 수분이 많고 과육이 비교적 부드러운 과일입니다. 그래서 잘 손질하면 여름철 소량 간식으로 사용할 수 있습니다. 하지만 참외의 단맛은 자연 당분에서 오고, 체구가 작은 강아지에게는 작은 양도 생각보다 많은 간식이 될 수 있습니다.
 
@@ -112,17 +111,9 @@ draft: false
 
 강아지에게 참외는 씨와 껍질을 제거한 과육만 소량 줄 수 있는 여름 간식입니다. 핵심은 과육만 작게, 처음에는 아주 적게, 먹은 뒤 상태를 확인하는 것입니다. 이 글은 일반 정보이며 정확한 판단은 강아지의 건강 상태를 아는 수의사 상담을 우선해야 합니다.
 
-## 참고 자료
+## 참고 자료와 적용 범위
 
-이 글은 강아지와 고양이 보호자를 위한 일반 정보 제공을 목적으로 작성되었습니다. 글 작성 시 아래와 같은 공신력 있는 반려동물 영양·건강 자료를 참고하되, 본문에서 직접 확인하지 않은 내용을 특정 출처의 주장처럼 단정하지 않습니다.
-
-반려동물의 질병, 알레르기, 처방식, 장기적인 식단 변경이 필요한 경우에는 반드시 수의사와 상담해 주세요. 내용 오류나 수정 요청은 [문의 페이지](/contact)를 통해 제보할 수 있습니다.
-
-* [FDA - Pet Food](https://www.fda.gov/animal-veterinary/animal-food-feeds/pet-food)
-* [AAFCO - Understanding Pet Food](https://www.aafco.org/consumers/understanding-pet-food/)
-* [WSAVA - Global Nutrition Guidelines](https://wsava.org/global-guidelines/global-nutrition-guidelines/)
-* [Merck Veterinary Manual - Nutrition: Small Animals](https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals)
-* [VCA Hospitals - Pet Nutrition](https://vcahospitals.com/know-your-pet)
+[ASPCA의 멜론류 자료](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/muskmelon)는 참외와 같은 종인 Cucumis melo를 개에게 비독성으로 분류합니다. 참외의 품종별 급여량이나 껍질을 삼켰을 때의 안전성까지 평가한 자료는 아닙니다. 여러 가족이 한 조각씩 주는 집이라면 간식을 줄 사람을 한 명으로 정해 중복을 줄이세요.
 
 ## FAQ
 

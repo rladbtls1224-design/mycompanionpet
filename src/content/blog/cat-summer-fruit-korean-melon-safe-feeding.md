@@ -2,14 +2,13 @@
 title: "고양이 여름 과일 간식 참외, 안전하게 주는 방법"
 description: "고양이에게 참외를 줘도 되는지, 씨와 껍질 제거법, 급여량 예시, 수분 보충 오해와 주의 증상을 정리했습니다."
 pubDate: "2026-07-02"
+updatedDate: "2026-12-19"
 category: "고양이 영양"
 tags: ["고양이", "고양이 영양", "고양이 과일", "참외", "고양이 간식", "여름 간식", "급여 주의사항"]
 thumbnail: "/cat-korean-melon-hero.png"
 slug: "cat-summer-fruit-korean-melon-safe-feeding"
 draft: false
 ---
-
-## 도입부
 
 참외를 깎아 먹는 여름 저녁, 고양이가 식탁 위 냄새를 맡고 다가오면 한 조각 줘도 되는지 고민될 수 있습니다. 참외는 사람에게는 가볍고 시원한 과일이지만, 고양이에게는 꼭 필요한 음식이 아닙니다.
 
@@ -21,7 +20,7 @@ draft: false
 > 참외는 고양이에게 필요한 음식이 아니며, 수분 보충이나 영양 보충 목적으로 자주 줄 필요는 없습니다.
 > 당뇨, 신장 질환, 만성 구토, 처방식 급여 중이거나 이상 증상이 있으면 수의사 상담 후 결정하는 것이 안전합니다.
 
-## 핵심 개념 설명
+## 고양이가 참외 냄새에 관심을 보인다면
 
 참외는 수분이 많고 과육이 부드럽지만 자연 당분도 들어 있습니다. 체구가 작은 고양이에게는 작은 조각도 간식량으로 보면 적지 않을 수 있습니다. 고양이는 단맛을 사람처럼 즐기는 동물이 아니므로, 보호자가 생각하는 만큼 과일의 장점을 크게 얻는 것은 아닙니다.
 
@@ -111,18 +110,9 @@ draft: false
 
 고양이에게 참외는 씨와 껍질을 제거한 과육만 아주 소량 줄 수 있는 여름 간식입니다. 수분 보충이나 영양 보충을 목적으로 자주 줄 음식은 아닙니다. 이 글은 일반 정보이며, 개별 건강 상태는 수의사 상담을 우선해야 합니다.
 
-## 참고 자료
+## 참고 자료와 적용 범위
 
-이 글은 강아지와 고양이 보호자를 위한 일반 정보 제공을 목적으로 작성되었습니다. 글 작성 시 아래와 같은 공신력 있는 반려동물 영양·건강 자료를 참고하되, 본문에서 직접 확인하지 않은 내용을 특정 출처의 주장처럼 단정하지 않습니다.
-
-반려동물의 질병, 알레르기, 처방식, 장기적인 식단 변경이 필요한 경우에는 반드시 수의사와 상담해 주세요. 내용 오류나 수정 요청은 [문의 페이지](/contact)를 통해 제보할 수 있습니다.
-
-* [FDA - Pet Food](https://www.fda.gov/animal-veterinary/animal-food-feeds/pet-food)
-* [AAFCO - Understanding Pet Food](https://www.aafco.org/consumers/understanding-pet-food/)
-* [WSAVA - Global Nutrition Guidelines](https://wsava.org/global-guidelines/global-nutrition-guidelines/)
-* [Merck Veterinary Manual - Nutrition: Small Animals](https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals)
-* [Cornell Feline Health Center](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center)
-* [VCA Hospitals - Pet Nutrition](https://vcahospitals.com/know-your-pet)
+[ASPCA의 멜론류 자료](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/muskmelon)에서 고양이에 대한 비독성 분류는 Cucumis melo에 관한 것입니다. 이 자료에는 참외를 몇 g씩 주면 좋다는 기준이 없습니다. 고양이의 영양과 수분 섭취를 점검할 때는 [코넬대 수의과대학의 고양이 식사 안내](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feeding-your-cat)에 따라 주식과 마시는 물부터 살펴보세요.
 
 ## FAQ
 

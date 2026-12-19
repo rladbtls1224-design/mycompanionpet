@@ -2,14 +2,13 @@
 title: "강아지에게 복숭아를 줘도 될까? 씨와 껍질 주의점"
 description: "강아지에게 복숭아 과육을 줘도 되는지, 씨와 껍질의 위험성, 통조림 복숭아와 급여량 예시를 정리했습니다."
 pubDate: "2026-07-02"
+updatedDate: "2026-12-19"
 category: "강아지 영양"
 tags: ["강아지", "강아지 영양", "강아지 과일", "복숭아", "복숭아씨", "강아지 간식", "급여 주의사항"]
 thumbnail: "/dog-peach-hero.png"
 slug: "can-dogs-eat-peaches"
 draft: false
 ---
-
-## 도입부
 
 복숭아를 먹다가 강아지가 향을 맡고 다가오면 보호자는 과육 한 조각 정도는 괜찮을지 고민하게 됩니다. 복숭아는 부드럽고 달콤하지만, 강아지에게는 씨와 껍질, 당분을 따로 생각해야 하는 과일입니다.
 
@@ -21,7 +20,7 @@ draft: false
 > 통조림, 시럽 제품, 큰 조각은 피하고 처음에는 작은 과육 1조각으로 반응을 살피세요.
 > 씨를 씹거나 삼킨 경우, 반복 구토나 복부 통증이 있거나 처방식 급여 중이면 수의사 상담이 필요합니다.
 
-## 핵심 개념 설명
+## 복숭아를 자른 뒤 씨부터 치워야 하는 이유
 
 복숭아에서 강아지에게 줄 수 있는 부분은 잘 익은 과육의 작은 조각입니다. 씨, 잎, 줄기, 통조림 복숭아, 시럽에 절인 복숭아는 피하는 것이 안전합니다.
 
@@ -111,17 +110,9 @@ draft: false
 
 강아지에게 복숭아는 씨를 완전히 제거한 과육만 아주 소량 줄 수 있습니다. 가장 중요한 주의점은 복숭아 씨를 절대 먹이거나 장난감처럼 두지 않는 것입니다. 이 글은 일반 정보이며, 이상 증상이나 기저질환이 있으면 수의사 판단을 우선하세요.
 
-## 참고 자료
+## 참고 자료와 적용 범위
 
-이 글은 강아지와 고양이 보호자를 위한 일반 정보 제공을 목적으로 작성되었습니다. 글 작성 시 아래와 같은 공신력 있는 반려동물 영양·건강 자료를 참고하되, 본문에서 직접 확인하지 않은 내용을 특정 출처의 주장처럼 단정하지 않습니다.
-
-반려동물의 질병, 알레르기, 처방식, 장기적인 식단 변경이 필요한 경우에는 반드시 수의사와 상담해 주세요. 내용 오류나 수정 요청은 [문의 페이지](/contact)를 통해 제보할 수 있습니다.
-
-* [FDA - Pet Food](https://www.fda.gov/animal-veterinary/animal-food-feeds/pet-food)
-* [AAFCO - Understanding Pet Food](https://www.aafco.org/consumers/understanding-pet-food/)
-* [WSAVA - Global Nutrition Guidelines](https://wsava.org/global-guidelines/global-nutrition-guidelines/)
-* [Merck Veterinary Manual - Nutrition: Small Animals](https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals)
-* [VCA Hospitals - Pet Nutrition](https://vcahospitals.com/know-your-pet)
+단단한 씨를 통째로 삼키면 목이나 장이 막힐 수 있습니다. [PetMD의 강아지 복숭아 급여 안내](https://www.petmd.com/dog/nutrition/can-dogs-eat-peaches)는 씨를 삼켰다면 바로 수의사에게 연락하도록 안내합니다. 씨를 깨물었다면 [ASPCA의 복숭아 독성 정보](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peach)에서 다루는 씨 속 성분의 위험도 있어, 씹은 흔적과 섭취 시각을 병원에 알려 주세요.
 
 ## FAQ
 

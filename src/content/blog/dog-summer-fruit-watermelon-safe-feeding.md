@@ -2,14 +2,13 @@
 title: "강아지 여름 과일 간식 수박, 안전하게 주는 방법"
 description: "강아지에게 수박을 줘도 되는지, 씨와 껍질 제거법, 급여량 예시, 냉장·냉동 급여 시 주의점을 정리했습니다."
 pubDate: "2026-07-02"
+updatedDate: "2026-12-19"
 category: "강아지 영양"
 tags: ["강아지", "강아지 영양", "강아지 과일", "수박", "강아지 간식", "여름 간식", "급여 주의사항"]
 thumbnail: "/dog-watermelon-hero.png"
 slug: "dog-summer-fruit-watermelon-safe-feeding"
 draft: false
 ---
-
-## 도입부
 
 수박을 자르는 소리만 나도 강아지가 식탁 옆으로 다가오는 집이 있습니다. 여름에는 보호자도 시원한 과일을 나누고 싶지만, 수박은 씨와 껍질을 어떻게 처리하느냐에 따라 안전성이 달라집니다.
 
@@ -21,7 +20,7 @@ draft: false
 > 수박은 물을 대신하지 않으며, 많이 먹으면 당분과 식이섬유 때문에 배탈이 날 수 있습니다.
 > 씨나 껍질을 삼켰거나 반복 구토, 설사, 복부 통증, 기저질환이 있으면 수의사와 상담해야 합니다.
 
-## 핵심 개념 설명
+## 수박으로 물을 대신할 수 있을까요?
 
 수박은 수분 함량이 높은 과일이라 여름 간식으로 자주 떠올립니다. 그러나 강아지에게 수박의 장점은 제한적입니다. 수분이 많아도 당분이 있고, 많이 먹으면 변이 묽어질 수 있습니다.
 
@@ -111,17 +110,9 @@ draft: false
 
 강아지에게 수박은 씨와 껍질을 제거한 과육만 소량 줄 수 있는 여름 간식입니다. 수분이 많다는 이유로 많이 주기보다, 작은 양으로 반응을 확인하는 것이 안전합니다. 이 글은 일반 정보이며 개별 건강 판단은 수의사 상담을 따르는 것이 좋습니다.
 
-## 참고 자료
+## 참고 자료와 적용 범위
 
-이 글은 강아지와 고양이 보호자를 위한 일반 정보 제공을 목적으로 작성되었습니다. 글 작성 시 아래와 같은 공신력 있는 반려동물 영양·건강 자료를 참고하되, 본문에서 직접 확인하지 않은 내용을 특정 출처의 주장처럼 단정하지 않습니다.
-
-반려동물의 질병, 알레르기, 처방식, 장기적인 식단 변경이 필요한 경우에는 반드시 수의사와 상담해 주세요. 내용 오류나 수정 요청은 [문의 페이지](/contact)를 통해 제보할 수 있습니다.
-
-* [FDA - Pet Food](https://www.fda.gov/animal-veterinary/animal-food-feeds/pet-food)
-* [AAFCO - Understanding Pet Food](https://www.aafco.org/consumers/understanding-pet-food/)
-* [WSAVA - Global Nutrition Guidelines](https://wsava.org/global-guidelines/global-nutrition-guidelines/)
-* [Merck Veterinary Manual - Nutrition: Small Animals](https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals)
-* [VCA Hospitals - Pet Nutrition](https://vcahospitals.com/know-your-pet)
+[미국켄넬클럽의 수박 손질 안내](https://www.akc.org/expert-advice/advice/can-dogs-eat-watermelon/)는 씨와 단단한 껍질을 제거하도록 권합니다. 껍질을 손잡이 삼아 들고 과육만 베어 먹게 하면 마지막에 껍질까지 물어 갈 수 있습니다. 도마에서 과육을 먼저 분리하세요.
 
 ## FAQ
 

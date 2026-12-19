@@ -1,10 +1,11 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { factors } from "../lib/calories.js";
 ---
 
 <BaseLayout
-  title="반려동물 기초 칼로리 계산기 | Pet Nutrition Guide"
-  description="강아지와 고양이의 체중과 활동 수준으로 하루 예상 필요 칼로리를 계산합니다."
+  title="강아지·고양이 하루 칼로리 계산기 | Pet Nutrition Guide"
+  description="건강한 성견과 성묘의 적정 체중과 중성화 여부로 하루 유지 열량을 추정하고 사료와 간식의 열량을 합산하는 방법을 확인하세요."
   path="/calorie-calculator"
 >
   <main>
@@ -12,13 +13,12 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       <div class="container">
         <div>
           <p class="eyebrow">Calorie Calculator</p>
-          <h1>반려동물 기초 칼로리 계산기</h1>
-          <p>체중과 활동 수준을 바탕으로 하루 예상 필요 칼로리를 계산합니다.</p>
+          <h1>하루 칼로리 계산기</h1>
+          <p>건강한 성견과 성묘가 현재의 적정 체중을 유지하는 데 필요한 하루 총열량을 추정합니다.</p>
         </div>
         <aside class="quick-box">
-          <strong>계산 공식</strong>
-          RER = 70 × 체중kg<sup>0.75</sup><br />
-          낮음 1.2, 보통 1.6, 높음 2.0을 곱합니다.
+          <strong>계산하기 전에</strong>
+          성장기, 임신·수유기, 노령기이거나 체중 조절·질환 관리가 필요하다면 수의사와 급여 목표를 정하세요.
         </aside>
       </div>
     </section>
@@ -27,73 +27,102 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       <div class="container">
         <div class="calculator">
           <form class="card form-grid" id="calorieCalculator">
-            <label>
-              반려동물 선택
+            <label>반려동물
               <select name="species" required>
-                <option value="강아지">강아지</option>
-                <option value="고양이">고양이</option>
+                <option value="dog">강아지</option>
+                <option value="cat">고양이</option>
               </select>
             </label>
-
-            <label>
-              체중 kg
-              <input name="weight" type="number" min="0.1" step="0.1" placeholder="예: 5.2" required />
-            </label>
-
-            <label>
-              활동 수준
-              <select name="activity" required>
-                <option value="1.2">낮음</option>
-                <option value="1.6">보통</option>
-                <option value="2.0">높음</option>
+            <label>생활 단계와 건강 상태
+              <select name="stage" required>
+                <option value="">선택해 주세요</option>
+                <option value="adult">적정 체중의 건강한 성견·성묘</option>
+                <option value="young">성장기</option>
+                <option value="mother">임신·수유기</option>
+                <option value="senior">노령기</option>
+                <option value="other">체중 조절·질환 관리 필요 또는 모름</option>
               </select>
             </label>
-
-            <button class="button" type="submit">칼로리 계산하기</button>
+            <label>체중(kg)
+              <input name="weight" type="number" inputmode="decimal" min="0.01" step="any" placeholder="예) 5.2" required />
+            </label>
+            <label>중성화 여부
+              <select name="status" required>
+                <option value="">선택해 주세요</option>
+                <option value="neutered">중성화함</option>
+                <option value="intact">중성화하지 않음</option>
+              </select>
+            </label>
+            <button class="button" type="submit" disabled>하루 열량 계산하기</button>
+            <noscript>계산하려면 자바스크립트를 켜 주세요. 아래에서 계산식도 확인할 수 있습니다.</noscript>
           </form>
-
-          <div class="result-box" aria-live="polite">
-            <span>하루 예상 필요 칼로리</span>
-            <strong class="result-number" id="calorieResult">-</strong>
-            <p id="calorieSummary">반려동물 종류, 체중, 활동 수준을 입력하면 결과가 표시됩니다.</p>
-            <p class="result-disclaimer">개체별 차이가 크므로 정확한 급여량은 수의사와 상담하세요.</p>
+          <div class="result-box" role="status" aria-atomic="true">
+            <span>하루 예상 유지 열량</span>
+            <strong class="result-number" id="calorieResult">—</strong>
+            <p id="calorieSummary">생활 단계와 체중, 중성화 여부를 선택한 뒤 계산해 주세요.</p>
+            <p class="result-disclaimer">사료와 간식을 모두 포함한 추정치입니다. 활동량과 체형에 따라 실제 필요량이 달라지므로 체중 변화를 기록하고 수의사와 조정하세요.</p>
           </div>
         </div>
-
-        <div class="warning" style="margin-top: 24px;">
-          본 계산기는 일반적인 참고용 도구이며 성장 단계, 체형, 간식 섭취량, 건강 상태 등 개별 요인을 모두 반영하지 않습니다.
-        </div>
+        <article class="card guide">
+          <h2>하루 열량을 식사에 적용하는 법</h2>
+          <p>예를 들어 수의사와 정한 하루 목표가 250 kcal이고 간식으로 15 kcal를 먹었다면 식사에 남는 열량은 235 kcal입니다. 여기에 습식 사료로 75 kcal를 먹었다면 건사료 몫은 160 kcal입니다. 건사료가 4,000 kcal/kg이라면 1 g당 4 kcal이므로 하루 40 g에 해당합니다.</p>
+          <nav class="blog-topics" aria-label="사료 열량 환산">
+            <a href="/blog/dog-food-calorie-kcal-per-kg-guide/">강아지 사료를 g으로 환산하기</a>
+            <a href="/blog/cat-food-calorie-kcal-per-kg-guide/">고양이 캔과 건사료 함께 계산하기</a>
+          </nav>
+          <h2>계산식과 적용 범위</h2>
+          <p>쉬는 동안 필요한 열량(RER)은 70 × 체중(kg)<sup>0.75</sup>로 추정합니다. 여기에 아래 계수를 곱한 뒤 하루 유지 열량을 정수로 반올림합니다.</p>
+          <ul>
+            <li>성견은 중성화한 경우 {factors.dog.neutered}배, 하지 않은 경우 {factors.dog.intact}배</li>
+            <li>성묘는 중성화한 경우 {factors.cat.neutered}배, 하지 않은 경우 {factors.cat.intact}배</li>
+          </ul>
+          <p>장시간 일하거나 운동하는 동물에는 이 계수가 맞지 않을 수 있습니다. 계산값과 평소 섭취량이 크게 다르면 급여량을 급히 바꾸지 말고 상담하세요.</p>
+          <p>계산 근거는 <a class="source" href="https://vmc.vet.osu.edu/services/companion-animal-nutrition-support-service">오하이오주립대 동물병원의 RER 공식</a>과 <a class="source" href="https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals/overview-of-nutrition-small-animals">Merck 수의학 매뉴얼의 개·고양이 유지 열량표</a>에서 확인할 수 있습니다.</p>
+        </article>
       </div>
     </section>
   </main>
-
+  <style>
+    .source { color: var(--brand-dark); text-decoration: underline; }
+    .guide { margin-top: 24px; }
+    .guide p { margin-bottom: 1em; }
+    .form-grid, label, select { min-width: 0; }
+    button:disabled { opacity: .65; cursor: default; }
+  </style>
   <script>
-    const calculator = document.querySelector("#calorieCalculator");
-    const calorieResult = document.querySelector("#calorieResult");
-    const calorieSummary = document.querySelector("#calorieSummary");
-
-    if (calculator && calorieResult && calorieSummary) {
-      calculator.addEventListener("submit", (event) => {
-        event.preventDefault();
-
-        const formData = new FormData(calculator);
-        const species = formData.get("species");
-        const weight = Number(formData.get("weight"));
-        const activity = Number(formData.get("activity"));
-        const activityLabel = { 1.2: "낮음", 1.6: "보통", 2.0: "높음" }[activity];
-
-        if (!weight || weight <= 0 || !activity) {
-          calorieResult.textContent = "입력 확인";
-          calorieSummary.textContent = "체중과 활동 수준을 올바르게 입력해 주세요.";
-          return;
-        }
-
-        const rer = 70 * Math.pow(weight, 0.75);
-        const dailyCalories = Math.round(rer * activity);
-
-        calorieResult.textContent = `${dailyCalories.toLocaleString("ko-KR")} kcal`;
-        calorieSummary.textContent = `${species}, ${weight}kg, 활동 수준 ${activityLabel} 기준의 하루 예상 필요 칼로리입니다.`;
-      });
+    import { dailyEnergy } from "../lib/calories.js";
+    const form = document.querySelector<HTMLFormElement>("#calorieCalculator")!;
+    const stage = form.querySelector<HTMLSelectElement>("[name=stage]")!;
+    const button = form.querySelector("button")!;
+    const result = document.querySelector("#calorieResult")!;
+    const summary = document.querySelector("#calorieSummary")!;
+    const hint = summary.textContent;
+    function resetEstimate() {
+      const excluded = stage.value !== "" && stage.value !== "adult";
+      button.disabled = excluded;
+      result.textContent = "—";
+      summary.textContent = excluded
+        ? "선택한 상태에는 성견·성묘 유지 공식을 적용하기 어렵습니다. 최근 체중과 식사량을 기록해 수의사와 상담하세요."
+        : hint;
     }
+    form.addEventListener("input", resetEstimate);
+    window.addEventListener("pageshow", resetEstimate);
+    resetEstimate();
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      const kg = Number(data.get("weight"));
+      const species = data.get("species");
+      const status = data.get("status");
+      const estimate = dailyEnergy({ species, stage: stage.value, status, kg });
+      if (!estimate) {
+        resetEstimate();
+        if (!button.disabled) summary.textContent = "체중과 선택 항목을 다시 확인하세요.";
+        return;
+      }
+      result.textContent = estimate.kcal.toLocaleString("ko-KR") + " kcal";
+      summary.textContent = [species === "dog" ? "성견" : "성묘", kg + " kg",
+        status === "neutered" ? "중성화함" : "중성화하지 않음", "RER × " + estimate.factor].join(" · ");
+    });
   </script>
 </BaseLayout>

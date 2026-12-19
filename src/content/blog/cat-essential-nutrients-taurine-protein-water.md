@@ -3,14 +3,13 @@ title: "고양이 필수 영양소 총정리｜타우린·단백질·수분이 �
 metaTitle: "고양이 필수 영양소 6가지｜사료 고를 때 꼭 봐야 할 기준"
 description: "고양이 필수 영양소 6가지를 단백질, 타우린, 지방, 비타민, 미네랄, 수분 기준으로 정리하고 사료 선택 시 확인할 점을 설명합니다."
 pubDate: "2026-07-04"
+updatedDate: "2026-12-19"
 category: "고양이 영양"
 tags: ["고양이", "고양이 영양", "필수 영양소", "타우린", "단백질", "수분", "고양이 사료"]
 thumbnail: "/images/blog/cat-essential-nutrients-taurine-protein-water/cat-essential-nutrients-thumbnail.webp"
 slug: "cat-essential-nutrients-taurine-protein-water"
 draft: false
 ---
-
-## 도입부
 
 고양이 사료를 고를 때 단백질 함량, 타우린, 수분 같은 단어를 자주 보게 됩니다. 특히 고양이는 강아지와 영양 특성이 다르기 때문에 "반려동물 사료"라는 큰 범주로만 보면 중요한 부분을 놓칠 수 있습니다. 고양이는 육식성 동물의 특성이 뚜렷하고, 타우린처럼 고양이 식단에서 특히 중요하게 언급되는 영양소가 있습니다.
 
@@ -26,7 +25,7 @@ draft: false
 
 ![고양이 필수 영양소 6가지와 사료 선택 기준을 정리한 썸네일 이미지](/images/blog/cat-essential-nutrients-taurine-protein-water/cat-essential-nutrients-thumbnail.webp)
 
-## 핵심 개념 설명
+## 타우린 함량과 함께 확인할 고양이용 주식 표시
 
 고양이 사료를 고를 때는 먼저 고양이용 완전균형식인지 확인해야 합니다. FDA의 반려동물 식품 안내에서는 complete and balanced 표시가 AAFCO 영양 프로파일 충족 또는 급여 시험을 바탕으로 한다고 설명합니다. 고양이에게 맞는 주식인지 확인하는 가장 기본적인 출발점입니다.
 
@@ -111,18 +110,9 @@ draft: false
 
 사료를 고를 때는 고양이용 완전균형식 여부, 생애 단계, 열량, 건식·습식 비율, 몸 상태, 기저질환 여부를 함께 보세요. 이 글은 일반적인 영양 정보이며, 고양이의 진단이나 치료, 처방식 선택은 수의사 진료를 대신할 수 없습니다.
 
-## 참고 자료
+## 참고 자료와 적용 범위
 
-이 글은 강아지와 고양이 보호자를 위한 일반 정보 제공을 목적으로 작성되었습니다. 글 작성 시 아래와 같은 공신력 있는 반려동물 영양·건강 자료를 참고하되, 본문에서 직접 확인하지 않은 내용을 특정 출처의 주장처럼 단정하지 않습니다.
-
-반려동물의 질병, 알레르기, 처방식, 장기적인 식단 변경이 필요한 경우에는 반드시 수의사와 상담해 주세요. 내용 오류나 수정 요청은 [문의 페이지](/contact)를 통해 제보할 수 있습니다.
-
-* [FDA - Pet Food](https://www.fda.gov/animal-veterinary/animal-food-feeds/pet-food)
-* [AAFCO - Understanding Pet Food](https://www.aafco.org/consumers/understanding-pet-food/)
-* [WSAVA - Global Nutrition Guidelines](https://wsava.org/global-guidelines/global-nutrition-guidelines/)
-* [Merck Veterinary Manual - Nutrition: Small Animals](https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals)
-* [Cornell Feline Health Center](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center)
-* [VCA Hospitals - Pet Nutrition](https://vcahospitals.com/know-your-pet)
+[코넬대 수의과대학의 고양이 식사 안내](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feeding-your-cat)는 고양이가 동물성 먹이에 의존하는 이유와 주식 선택 기준을 설명합니다. 미국 제품에 적힌 영양 적합성 문구는 [미국 FDA의 완전균형식 안내](https://www.fda.gov/animal-veterinary/animal-health-literacy/complete-and-balanced-pet-food)와 대조해 보세요. 타우린이 들어간 간식도 주식으로 필요한 다른 영양소를 모두 갖췄는지는 따로 확인해야 합니다.
 
 ## FAQ
 

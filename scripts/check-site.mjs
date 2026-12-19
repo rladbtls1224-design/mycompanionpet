@@ -74,7 +74,19 @@ const client = home.match(/name="google-adsense-account"\s+content="(ca-pub-\d{1
 const adsFile = path.join(outputDir, "ads.txt");
 if (client && (!fs.existsSync(adsFile) || !fs.readFileSync(adsFile, "utf8").includes(client.replace("ca-", "")))) issues.push("AdSense meta and ads.txt do not agree.");
 if (!client && fs.existsSync(adsFile)) issues.push("ads.txt must not contain a placeholder publisher ID.");
-if (/pagead2\.googlesyndication\.com/.test(home)) issues.push("Unexpected ad script before activation.");
+// Ownership verification is independent of ad serving. Check all routes, including paginated ones.
+const pages = fs.readdirSync(outputDir, { recursive: true }).filter((file) => file.endsWith(".html"));
+for (const page of pages) {
+  const html = fs.readFileSync(path.join(outputDir, page), "utf8");
+  if (/<script\b[^>]*\bsrc=["'][^"']*(?:googlesyndication\.com|doubleclick\.net)|\badsbygoogle\b/i.test(html)) {
+    issues.push(`${page}: unexpected advertising before activation`);
+  }
+  for (const [, href] of html.matchAll(/<a\b[^>]*\shref="(\/(?!\/)[^"]*)"/g)) {
+    const target = decodeURIComponent(href.split(/[?#]/)[0]);
+    const file = path.extname(target) ? target : path.join(target, "index.html");
+    if (!fs.existsSync(path.join(outputDir, file))) issues.push(`${page}: broken link ${href}`);
+  }
+}
 
 if (issues.length) {
   console.error(issues.join("\n"));

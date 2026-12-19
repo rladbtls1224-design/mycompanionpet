@@ -4,7 +4,7 @@ import { formatDate, getFeaturedImage, getPostCategories, stripHtml } from "../l
 const { post } = Astro.props;
 const image = getFeaturedImage(post);
 const categories = getPostCategories(post);
-const description = stripHtml(post?.excerpt?.rendered || "").slice(0, 120);
+const description = stripHtml(post?.excerpt?.rendered || "");
 ---
 
 <article class="card blog-card">
@@ -15,5 +15,5 @@ const description = stripHtml(post?.excerpt?.rendered || "").slice(0, 120);
     <span>{formatDate(post.date)}</span>
   </div>
   <p>{description}</p>
-  <a class="card-link" href={`/blog/${post.slug}/`}>글 읽기</a>
+  <a class="card-link" href={`/blog/${post.slug}/`} aria-label={"글 읽기 · " + stripHtml(post.title.rendered)}>글 읽기</a>
 </article>

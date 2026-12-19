@@ -3,14 +3,13 @@ title: "강아지 필수 영양소 총정리｜사료 고를 때 꼭 봐야 할 
 metaTitle: "강아지 필수 영양소 6가지｜단백질·지방·비타민까지 쉽게 정리"
 description: "강아지 필수 영양소 6가지를 단백질, 지방, 탄수화물, 비타민, 미네랄, 수분 기준으로 정리하고 사료 선택 시 확인할 점을 설명합니다."
 pubDate: "2026-07-04"
+updatedDate: "2026-12-19"
 category: "강아지 영양"
 tags: ["강아지", "강아지 영양", "필수 영양소", "강아지 사료", "단백질", "지방", "비타민", "사료 선택"]
 thumbnail: "/images/blog/dog-essential-nutrients-six-criteria/dog-essential-nutrients-thumbnail.webp"
 slug: "dog-essential-nutrients-six-criteria"
 draft: false
 ---
-
-## 도입부
 
 강아지 사료를 고를 때 단백질 함량이 높은지, 곡물이 없는지, 좋은 재료가 들어갔는지만 먼저 보는 경우가 많습니다. 하지만 강아지 식단은 한 가지 성분으로 판단하기 어렵습니다. 단백질이 중요해도 지방, 비타민, 미네랄, 수분이 함께 맞아야 하고, 체중과 나이, 활동량에 따라 필요한 열량도 달라집니다.
 
@@ -26,7 +25,7 @@ draft: false
 
 ![강아지 필수 영양소 6가지를 쉽게 정리한 썸네일 이미지](/images/blog/dog-essential-nutrients-six-criteria/dog-essential-nutrients-thumbnail.webp)
 
-## 핵심 개념 설명
+## 원재료 순서보다 먼저 살펴볼 영양 적합성 문구
 
 사료를 고를 때 가장 먼저 볼 문구는 "완전균형식" 또는 이에 해당하는 영양 적합성 표시입니다. FDA의 반려동물 식품 안내에서는 complete and balanced 표시가 있는 제품이 AAFCO 영양 기준을 충족하거나 급여 시험을 거쳤다는 의미라고 설명합니다. 이 표시는 보호자가 원재료 하나하나를 모두 계산하지 않아도, 해당 생애 단계의 주식으로 설계된 제품인지 판단하는 출발점이 됩니다.
 
@@ -103,17 +102,9 @@ draft: false
 
 사료를 고를 때는 완전균형식 여부, 생애 단계, 열량, 보증성분, 실제 체형, 기저질환 여부를 함께 확인하세요. 이 글은 일반적인 영양 정보이며, 강아지의 진단이나 치료, 처방식 선택은 수의사 진료를 대신할 수 없습니다.
 
-## 참고 자료
+## 참고 자료와 적용 범위
 
-이 글은 강아지와 고양이 보호자를 위한 일반 정보 제공을 목적으로 작성되었습니다. 글 작성 시 아래와 같은 공신력 있는 반려동물 영양·건강 자료를 참고하되, 본문에서 직접 확인하지 않은 내용을 특정 출처의 주장처럼 단정하지 않습니다.
-
-반려동물의 질병, 알레르기, 처방식, 장기적인 식단 변경이 필요한 경우에는 반드시 수의사와 상담해 주세요. 내용 오류나 수정 요청은 [문의 페이지](/contact)를 통해 제보할 수 있습니다.
-
-* [FDA - Pet Food](https://www.fda.gov/animal-veterinary/animal-food-feeds/pet-food)
-* [AAFCO - Understanding Pet Food](https://www.aafco.org/consumers/understanding-pet-food/)
-* [WSAVA - Global Nutrition Guidelines](https://wsava.org/global-guidelines/global-nutrition-guidelines/)
-* [Merck Veterinary Manual - Nutrition: Small Animals](https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals)
-* [VCA Hospitals - Pet Nutrition](https://vcahospitals.com/know-your-pet)
+[미국 FDA의 완전균형식 안내](https://www.fda.gov/animal-veterinary/animal-health-literacy/complete-and-balanced-pet-food)는 미국 사료의 영양 기준 충족과 급여 시험이 표시 문구에 어떻게 반영되는지 설명합니다. [AAFCO의 미국 사료 표시 해설](https://www.aafco.org/consumers/understanding-pet-food/reading-labels/)을 함께 보면 원재료 목록과 영양 적합성 표시가 답하는 질문이 다르다는 점을 확인할 수 있습니다. 국내 제품은 해당 제품의 한글 표시와 제조사 안내를 확인하세요.
 
 ## FAQ
 

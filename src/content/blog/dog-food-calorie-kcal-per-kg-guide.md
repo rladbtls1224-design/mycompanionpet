@@ -3,7 +3,7 @@ title: "강아지 사료 칼로리 보는 법｜kcal/kg을 g 급여량으로 바
 metaTitle: "강아지 사료 칼로리 보는 법 | kcal/kg 계산"
 description: "강아지 사료 포장의 kcal/kg, kcal/cup 표시를 kcal/g과 실제 g 급여량으로 바꾸고 간식까지 포함해 하루 급여량을 점검하는 방법입니다."
 pubDate: "2026-08-07"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-19"
 category: "dog-nutrition"
 tags: ["강아지 사료 칼로리", "kcal/kg", "강아지 급여량", "강아지 사료 계산"]
 thumbnail: "/images/blog/dog-food-calorie-kcal-per-kg-guide/dog-food-calorie-kcal-per-kg-guide-thumbnail.png"
@@ -12,6 +12,8 @@ draft: false
 ---
 
 새 사료 봉투에 `3,750kcal/kg`이라고 적혀 있는데 급여표는 컵으로 되어 있다면, 저울에 몇 g을 담아야 할지 막막할 수 있습니다. **kcal/kg은 사료 1kg의 열량이며, 1,000으로 나누면 1g의 열량**이 됩니다. 그다음 이미 정해 둔 하루 식사 열량을 나누면 g 급여량을 계산할 수 있습니다. 다만 단위 환산과 강아지의 필요 열량 결정은 서로 다른 일입니다.
+
+건강하고 적정 체중인 성견이라면 [하루 칼로리 계산기](/calorie-calculator/)에서 중성화 여부에 따른 유지 열량을 참고할 수 있습니다. 산책 후 간식과 훈련 보상을 따로 기록하면 사료에 배정할 열량을 놓치지 않을 수 있습니다.
 
 ## 한눈에 보는 단위와 계산
 

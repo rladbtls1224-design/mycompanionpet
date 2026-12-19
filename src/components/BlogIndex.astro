@@ -4,6 +4,13 @@ import BlogCard from "./BlogCard.astro";
 import { blogPageUrl } from "../lib/blog-pagination.js";
 
 const { posts, page, totalPages, totalPosts } = Astro.props;
+const topics = [
+  ["사료 바꾸기", "food-transition-seven-day-guide"],
+  ["하루 물 섭취량", "daily-water-intake"],
+  ["체형 점검", "body-condition-score-guide"],
+  ["간식 열량", "treat-calorie-ten-percent-rule"],
+  ["사료 열량 계산", "food-calorie-kcal-per-kg-guide"],
+];
 const pageSuffix = page > 1 ? ` | ${page}페이지` : "";
 ---
 
@@ -33,6 +40,15 @@ const pageSuffix = page > 1 ? ` | ${page}페이지` : "";
           <a href="/cat-nutrition/">고양이 영양 안내</a>
           <a href="/food-label/">사료 성분표 안내</a>
         </nav>
+        <details>
+          <summary>강아지·고양이별로 주제 찾기</summary>
+          {["dog", "cat"].map((species) => (
+            <nav class="blog-topics" aria-label={species === "dog" ? "강아지 세부 주제" : "고양이 세부 주제"}>
+              <strong>{species === "dog" ? "강아지" : "고양이"}</strong>
+              {topics.map(([label, slug]) => <a href={`/blog/${species}-${slug}/`}>{label}</a>)}
+            </nav>
+          ))}
+        </details>
         {posts.length > 0 ? (
           <div class="grid three">
             {posts.map((post) => <BlogCard post={post} />)}
@@ -53,3 +69,11 @@ const pageSuffix = page > 1 ? ` | ${page}페이지` : "";
     </section>
   </main>
 </BaseLayout>
+
+<style>
+  details { margin-bottom: 24px; border-block: 1px solid var(--line); }
+  summary { cursor: pointer; padding-block: 14px; color: var(--brand-dark); font-weight: 800; }
+  nav { align-items: center; }
+  strong { margin-right: 8px; }
+  @media (max-width: 640px) { strong { flex-basis: 100%; } }
+</style>

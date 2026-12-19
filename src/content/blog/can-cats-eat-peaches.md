@@ -2,14 +2,13 @@
 title: "고양이에게 복숭아를 줘도 될까? 씨와 껍질 주의점"
 description: "고양이에게 복숭아 과육을 줘도 되는지, 씨와 껍질의 위험성, 통조림 복숭아와 급여량 예시를 정리했습니다."
 pubDate: "2026-07-02"
+updatedDate: "2026-12-19"
 category: "고양이 영양"
 tags: ["고양이", "고양이 영양", "고양이 과일", "복숭아", "복숭아씨", "고양이 간식", "급여 주의사항"]
 thumbnail: "/cat-peach-hero.png"
 slug: "can-cats-eat-peaches"
 draft: false
 ---
-
-## 도입부
 
 복숭아를 먹다가 고양이가 향을 맡고 다가오면, 과육을 조금 줘도 되는지 궁금해질 수 있습니다. 복숭아는 부드럽고 향이 강하지만, 고양이에게는 씨와 껍질을 먼저 생각해야 하는 과일입니다.
 
@@ -21,7 +20,7 @@ draft: false
 > 통조림, 시럽 제품, 말린 복숭아는 피하고 처음에는 작은 과육 1조각만 반응을 확인하세요.
 > 씨를 씹거나 삼킨 경우, 반복 구토, 복부 통증, 변비 의심, 처방식 급여 중에는 수의사 상담이 필요합니다.
 
-## 핵심 개념 설명
+## 고양이가 핥은 부분이 과육인지 먼저 확인하세요
 
 고양이에게 줄 수 있는 부분은 잘 익은 과육의 작은 조각뿐입니다. 씨, 잎, 줄기, 통조림 복숭아, 시럽에 절인 복숭아는 피해야 합니다.
 
@@ -111,18 +110,9 @@ draft: false
 
 고양이에게 복숭아는 씨와 껍질을 제거한 과육만 아주 소량 줄 수 있습니다. 가장 중요한 점은 복숭아 씨를 절대 먹이거나 장난감처럼 두지 않는 것입니다. 이 글은 일반 정보이며, 이상 증상이나 질환이 있으면 수의사 상담을 우선하세요.
 
-## 참고 자료
+## 참고 자료와 적용 범위
 
-이 글은 강아지와 고양이 보호자를 위한 일반 정보 제공을 목적으로 작성되었습니다. 글 작성 시 아래와 같은 공신력 있는 반려동물 영양·건강 자료를 참고하되, 본문에서 직접 확인하지 않은 내용을 특정 출처의 주장처럼 단정하지 않습니다.
-
-반려동물의 질병, 알레르기, 처방식, 장기적인 식단 변경이 필요한 경우에는 반드시 수의사와 상담해 주세요. 내용 오류나 수정 요청은 [문의 페이지](/contact)를 통해 제보할 수 있습니다.
-
-* [FDA - Pet Food](https://www.fda.gov/animal-veterinary/animal-food-feeds/pet-food)
-* [AAFCO - Understanding Pet Food](https://www.aafco.org/consumers/understanding-pet-food/)
-* [WSAVA - Global Nutrition Guidelines](https://wsava.org/global-guidelines/global-nutrition-guidelines/)
-* [Merck Veterinary Manual - Nutrition: Small Animals](https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals)
-* [Cornell Feline Health Center](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center)
-* [VCA Hospitals - Pet Nutrition](https://vcahospitals.com/know-your-pet)
+[ASPCA의 복숭아 독성 정보](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peach)는 잎과 줄기, 씨에 시안화물 관련 위험이 있다고 설명합니다. 고양이가 복숭아를 건드렸다면 과육만 핥았는지, 씨를 깨물었거나 잎을 먹었을 가능성이 있는지 확인하세요. 먹은 부위가 불분명하면 즉시 동물병원에 문의하세요.
 
 ## FAQ
 
