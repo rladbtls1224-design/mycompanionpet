@@ -166,12 +166,12 @@
     },
     {
       "number": 6,
-      "status": "planned",
+      "status": "ready",
       "animal": "cat",
       "topic": "고양이 습식사료 데워 줘도 될까? 중탕·전자레인지와 온도 확인",
       "title": "고양이 습식사료 데워 줘도 될까? 중탕·전자레인지와 온도 확인",
       "metaTitle": "고양이 습식사료 데우기 | 중탕·온도·위생 확인",
-      "description": "고양이 습식사료 데워 줘도 될까? 중탕·전자레인지와 온도 확인을 보호자 눈높이로 정리합니다. 개봉 후 보관 기간과 불린 건사료 글 대신 이미 안전하게 보관한 습식 한 끼의 가온·용기·국소 과열·재가열 판단에 한정합니다. 식욕 저하를 가온만으로 해결한다고 하지 않습니다. 제품 비교와 기록 예시, 전문가에게 확인할 질문을 안내합니다.",
+      "description": "고양이 습식사료를 데울 때 중탕과 전자레인지의 차이, 안전한 용기와 온도 확인 순서를 정리합니다. 한 끼만 덜어 준비하는 방법, 남은 음식의 재가열 판단, 물 추가와 식욕 저하 시 상담 기준을 안내합니다.",
       "slug": "cat-wet-food-warming-safety-guide",
       "file": "drafts/blog-queue/2026-10-24/06-cat-wet-food-warming-safety-guide.md",
       "thumbnail": {
@@ -186,7 +186,9 @@
       "internalLinks": [
         "/blog/cat-food-storage-after-opening/",
         "/cat-nutrition/"
-      ]
+      ],
+      "writtenDate": "2026-12-21",
+      "updatedDate": "2026-12-21"
     },
     {
       "number": 7,
