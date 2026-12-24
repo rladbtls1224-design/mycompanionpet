@@ -166,7 +166,7 @@
     },
     {
       "number": 6,
-      "status": "ready",
+      "status": "published",
       "animal": "cat",
       "topic": "고양이 습식사료 데워 줘도 될까? 중탕·전자레인지와 온도 확인",
       "title": "고양이 습식사료 데워 줘도 될까? 중탕·전자레인지와 온도 확인",
@@ -188,7 +188,11 @@
         "/cat-nutrition/"
       ],
       "writtenDate": "2026-12-21",
-      "updatedDate": "2026-12-21"
+      "updatedDate": "2026-12-21",
+      "publishedDate": "2026-12-21",
+      "deploymentCommit": "20d3c8fb6739a30fa9bbe8e422e9f9dd391777df",
+      "publishedUrl": "https://mycompanionpet.com/blog/cat-wet-food-warming-safety-guide/",
+      "deploymentNote": "Cloudflare Pages completed/success. 운영 제목·최종 업데이트·datePublished/dateModified 2026-12-21 확인. 이미지 3개 올바른 MIME·HTTP 200, 내부 링크 5개 실제 제목·HTTP 200 확인."
     },
     {
       "number": 7,

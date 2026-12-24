@@ -8,3 +8,11 @@
 - 경로 public/images/blog/cat-wet-food-warming-safety-guide/. 직접 작성 SVG 2개로 방법 비교와 급여 전후 점검 설명.
 - 작성자용 후속 주제: 활성 계획 7번 사료 하루 급여비 비교. 본문 미포함.
 - 배포 검증 진행 중.
+
+## 운영 배포 검증 완료
+
+- 번들 Node 24.24.0 Astro 빌드 153페이지 성공. prepare-adsense 및 check-site PASS: 게시글 134개, 내부 자원·스키마·목록 8페이지 검증.
+- 본문 7561자, 설명 114자, FAQ 5개, H1 1개. 썸네일 및 SVG 2개 시각 검수 완료.
+- 20d3c8f Cloudflare Pages completed/success. 운영 제목·최종 업데이트·datePublished/dateModified 2026-12-21 확인.
+- 이미지 3개 MIME·HTTP 200, 내부 링크 5개 실제 제목·HTTP 200 확인.
+- 6번 published. 다음은 활성 계획 7번이며 별도 요청 시 진행.
