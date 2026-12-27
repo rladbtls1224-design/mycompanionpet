@@ -196,7 +196,7 @@
     },
     {
       "number": 7,
-      "status": "ready",
+      "status": "published",
       "animal": "both",
       "topic": "강아지·고양이 사료 비용 비교법",
       "title": "강아지·고양이 사료 비용 비교법｜봉지 가격보다 하루 급여비 계산",
@@ -218,7 +218,11 @@
         "/food-label/"
       ],
       "writtenDate": "2026-12-27",
-      "updatedDate": "2026-12-27"
+      "updatedDate": "2026-12-27",
+      "publishedDate": "2026-12-27",
+      "deploymentCommit": "3b471e2356dce5ecfd4c2b515a5459e77d95fbc0",
+      "publishedUrl": "https://mycompanionpet.com/blog/pet-food-daily-feeding-cost-comparison-guide/",
+      "deploymentNote": "Cloudflare Pages completed/success. 운영 제목·최종 업데이트·datePublished/dateModified 2026-12-27 확인. 이미지 3개 MIME·HTTP 200, 내부 링크 5개 실제 제목·HTTP 200 확인."
     },
     {
       "number": 8,

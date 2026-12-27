@@ -10,3 +10,10 @@
 - 배포 검증 진행 중.
 
 - 번들 Node 24 Astro 빌드 154페이지 성공. prepare-adsense 및 check-site PASS: 게시글 135개, 내부 자원·출처·스키마·목록 8페이지 검증. /food-label/은 src/pages/food-label.astro로 확인.
+
+## 운영 배포 검증 완료
+
+- 3b471e2 Cloudflare Pages completed/success. 운영 페이지 HTTP 200, 메타 제목·H1 1개·최종 업데이트·datePublished/dateModified 2026-12-27 확인.
+- 이미지 3개 HTTP 200 및 WebP/SVG MIME 확인, 내부 링크 5개 실제 제목·HTTP 200 확인.
+- 본문 7620자, 설명 109자, FAQ 5개, 상황 3개. 긴 문단 중복 0개.
+- 7번 published. 다음은 8번이며 별도 요청 시 진행.
