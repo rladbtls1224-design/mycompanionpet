@@ -196,12 +196,12 @@
     },
     {
       "number": 7,
-      "status": "planned",
+      "status": "ready",
       "animal": "both",
       "topic": "강아지·고양이 사료 비용 비교법",
       "title": "강아지·고양이 사료 비용 비교법｜봉지 가격보다 하루 급여비 계산",
       "metaTitle": "사료 비용 비교 | 100kcal·하루 급여비 계산법",
-      "description": "강아지·고양이 사료 비용 비교법의 봉지 가격보다 하루 급여비 계산을 보호자 눈높이로 정리합니다. 칼로리 표시 읽기와 달리 구매가·총중량·열량을 이용한 비용 비교가 중심입니다. 종별 예시는 구분하고 저렴한 제품이 영양상 동등하다고 가정하지 않습니다. 제품 비교와 기록 예시, 전문가에게 확인할 질문을 안내합니다.",
+      "description": "강아지·고양이 사료 비용을 구매가·총중량·열량으로 비교하는 방법을 정리합니다. 100kcal당 가격과 하루 급여비, 건식·습식 혼합 예산, 버리는 양에 따른 비용 차이를 가상 계산표로 확인하세요.",
       "slug": "pet-food-daily-feeding-cost-comparison-guide",
       "file": "drafts/blog-queue/2026-10-24/07-pet-food-daily-feeding-cost-comparison-guide.md",
       "thumbnail": {
@@ -216,7 +216,9 @@
       "internalLinks": [
         "/blog/pet-food-dry-matter-basis-calculation/",
         "/food-label/"
-      ]
+      ],
+      "writtenDate": "2026-12-27",
+      "updatedDate": "2026-12-27"
     },
     {
       "number": 8,
