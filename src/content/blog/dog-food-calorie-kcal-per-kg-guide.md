@@ -3,7 +3,7 @@ title: "강아지 사료 칼로리 보는 법｜kcal/kg을 g 급여량으로 바
 metaTitle: "강아지 사료 칼로리 보는 법 | kcal/kg 계산"
 description: "강아지 사료 포장의 kcal/kg, kcal/cup 표시를 kcal/g과 실제 g 급여량으로 바꾸고 간식까지 포함해 하루 급여량을 점검하는 방법입니다."
 pubDate: "2026-08-07"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-31"
 category: "dog-nutrition"
 tags: ["강아지 사료 칼로리", "kcal/kg", "강아지 급여량", "강아지 사료 계산"]
 thumbnail: "/images/blog/dog-food-calorie-kcal-per-kg-guide/dog-food-calorie-kcal-per-kg-guide-thumbnail.png"
@@ -49,6 +49,8 @@ AAFCO는 사료 열량을 무게와 컵·캔 같은 익숙한 단위로 계산�
 간식 열량을 뺐다고 어떤 양의 간식이든 괜찮아지는 것은 아닙니다. 주식의 영양을 너무 많이 대체하지 않도록 [강아지 간식 열량 관리](/blog/dog-treat-calorie-ten-percent-rule/)도 함께 확인하세요. 식사 횟수와 필요 열량을 정하는 과정은 [강아지 하루 급여량 계산](/blog/dog-daily-food-amount-calculation/)에서 볼 수 있습니다.
 
 ![계산기와 저울로 사료의 kcal/g과 하루 g 급여량을 확인하는 장면](/images/blog/dog-food-calorie-kcal-per-kg-guide/dog-food-calorie-kcal-per-kg-measure.png)
+
+사료 A가 3,500 kcal/kg이고 B가 4,000 kcal/kg이라면 같은 80 g을 담아도 각각 280 kcal와 320 kcal입니다. A의 80 g과 열량을 맞추려면 B는 70 g입니다. 두 제품이 모두 적합하고 식사 목표가 같을 때의 환산 예입니다.
 
 ## ‘같은 한 컵’이 같은 식사량은 아닙니다
 

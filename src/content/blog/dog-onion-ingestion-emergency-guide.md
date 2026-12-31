@@ -3,7 +3,7 @@ title: "강아지가 양파를 먹었을 때｜익힌 양파·국물·가루까�
 metaTitle: "강아지 양파 먹었을 때 | 익힌 양파·국물 응급 대처"
 description: "강아지가 생양파나 익힌 양파, 국물·양파가루가 든 음식을 먹었을 때 제품과 섭취 시각·양을 확인하고 병원에 전달할 정보와 임의 처치를 피해야 하는 이유를 정리합니다."
 pubDate: "2026-09-22"
-updatedDate: "2026-09-22"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 영양", "강아지 양파", "양파 중독", "강아지 응급 대처", "반려견 식품 안전", "강아지 금지 음식"]
 thumbnail: "/images/blog/dog-onion-ingestion-emergency-guide/dog-onion-ingestion-emergency-guide-thumbnail.webp"
@@ -41,6 +41,8 @@ draft: false
 ‘국물만 한두 번 핥았다’, ‘잘게 다져져 보이지 않는다’는 설명만으로 위험을 배제할 수 없습니다. 반대로 특정 한입을 모든 강아지에게 같은 결과를 내는 독성량으로 단정할 수도 없습니다. 체중, 품종, 섭취 형태, 정확한 양과 반복 노출 여부에 따라 평가가 달라지므로 숫자 하나를 인터넷에서 찾아 자가 판단하지 마세요.
 
 ![생양파와 익힌 양파 요리, 양파 국물과 양파가루를 강아지에게서 분리해 비교한 모습](/images/blog/dog-onion-ingestion-emergency-guide/dog-onion-forms-comparison.webp)
+
+국 한 냄비에 넣은 양파 무게를 국자 수로 나누면 실제 먹은 양을 과소평가할 수 있습니다. 건더기와 국물의 비율이 국자마다 달라서입니다. 즉시 병원에 연락해 조리 재료와 남은 그릇 상태를 설명하고, 며칠 연속 먹었다면 날짜별로 말하세요.
 
 ## 먹은 직후 보호자가 할 일 6단계
 
@@ -165,5 +167,9 @@ draft: false
 - [Merck Veterinary Manual — Garlic and Onion (Allium spp.) Toxicosis in Animals](https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals)
 - [ASPCA — Toxic and Non-toxic Plants: Onion](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/onion)
 - [Pet Poison Helpline — Onions](https://www.petpoisonhelpline.com/poison/onion/)
+
+## 함께 읽을 글
+
+- [강아지 토마토 먹어도 될까? 방울토마토·꼭지·초록 토마토 주의](/blog/can-dogs-eat-tomatoes/)
 
 이 글은 강아지의 양파 섭취에 관한 일반적인 안전 정보를 제공하며 개별 진단이나 수의사 진료를 대신하지 않습니다. 실제로 먹었거나 먹었을 가능성이 있다면 증상을 기다리지 말고 동물병원에 문의하세요.

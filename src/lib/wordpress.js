@@ -249,6 +249,21 @@ function markdownToHtml(markdown = "") {
       continue;
     }
 
+    const numbered = line.match(/^(\d+)\.\s+(.+)$/);
+    if (numbered) {
+      closeParagraph();
+      closeList();
+      const items = [numbered[2]];
+      while (index + 1 < lines.length) {
+        const next = lines[index + 1].match(/^\d+\.\s+(.+)$/);
+        if (!next) break;
+        items.push(next[1]);
+        index += 1;
+      }
+      html.push(`<ol start="${numbered[1]}">${items.map(text => `<li>${inlineMarkdown(text)}</li>`).join("")}</ol>`);
+      continue;
+    }
+
     const listItem = line.match(/^\s*[-*]\s+(.+)$/);
     const checkboxItem = line.match(/^\s*-\s+\[[ xX]\]\s+(.+)$/);
     if (listItem || checkboxItem) {

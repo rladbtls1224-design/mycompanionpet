@@ -3,7 +3,7 @@ title: "고양이가 먹으면 안 되는 음식 15가지｜사람 음식 급여
 metaTitle: "고양이가 먹으면 안 되는 음식 15가지 | 사람 음식 체크"
 description: "고양이에게 주지 말아야 할 음식 15가지를 정리하고, 양파·마늘·카페인 제품 등 섭취가 의심될 때 준비할 정보와 관리 방법을 안내합니다."
 pubDate: "2026-08-01"
-updatedDate: "2026-08-01"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 음식", "고양이 금지 음식", "반려묘 식품 안전", "고양이 간식", "고양이 영양"]
 thumbnail: "/images/blog/foods-cats-should-not-eat-guide/cat-food-safety-thumbnail.png"
@@ -64,6 +64,8 @@ draft: false
 - 음식 또는 제품의 이름, 성분표 사진
 - 섭취가 의심되는 시각과 양
 - 구토, 침 흘림, 처짐, 떨림, 호흡 변화, 배변 변화 등 현재 상태
+
+한 접시에 여러 재료가 있다면 가장 걱정되는 재료 하나만 골라 말하지 마세요. 예를 들어 티라미수라면 [커피](/blog/cat-caffeine-ingestion-emergency-guide/)와 [카카오](/blog/cat-chocolate-ingestion-emergency-guide/)를 함께, 안주 접시라면 [날생선](/blog/can-cats-eat-raw-fish/)과 곁들인 소스를 함께 알리세요. 중독이 의심되면 바로 전화하고 남은 음식은 다른 동물이 접근하지 못하게 치우세요.
 
 ## 고양이의 접근을 줄이는 집안 관리
 

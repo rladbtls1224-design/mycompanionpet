@@ -3,15 +3,13 @@ title: "고양이 사료 인 함량 보는 법｜%와 mg/100kcal 비교 기준"
 metaTitle: "고양이 사료 인 함량 | %·mg/100kcal 읽는 법"
 description: "고양이 사료 인 함량의 제품 그대로·건물 기준·mg/100kcal 차이를 가상 계산으로 설명합니다. 최소 보증치와 평균 분석치 구분, 제조사에 확인할 정보, 처방식 변경 전 상담 기준을 안내합니다."
 pubDate: "2026-10-24"
-updatedDate: "2026-10-24"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 영양", "사료 인 함량", "사료 성분표", "건물 기준", "열량당 인", "사료 비교"]
 thumbnail: "/images/blog/cat-food-phosphorus-label-comparison-guide/cat-food-phosphorus-label-comparison-guide-thumbnail.webp"
 slug: "cat-food-phosphorus-label-comparison-guide"
 draft: false
 ---
-
-# 고양이 사료 인 함량 보는 법｜%와 mg/100kcal 비교 기준
 
 고양이 사료의 인 함량은 숫자보다 **표시 기준과 단위를 먼저 확인해야 합니다.** 제품 그대로의 %는 수분을 포함한 무게 비율이고, 건물 기준 %는 수분을 제외한 비율입니다. mg/100kcal는 같은 열량을 먹을 때 들어오는 인의 양입니다. 서로 다른 기준의 숫자를 그대로 비교하거나, 인이 낮다는 이유만으로 주식을 바꾸지는 마세요.
 
@@ -42,6 +40,8 @@ draft: false
 [AAFCO의 영양 표시 안내](https://www.aafco.org/resources/startups/nutritional-labeling/)는 미국식 보증성분 표시가 최소 또는 최대 보증값이며, 제조 배치에 따라 분석 결과가 달라질 수 있음을 설명합니다. 이는 표시를 이해하기 위한 참고 자료이며 국내 모든 제품의 법적 의무를 뜻하지 않습니다.
 
 비교 목적이라면 제조사에 **현재 판매하는 정확한 제품의 평균 또는 대표 분석값(typical analysis)** 을 요청하세요. 이 값도 모든 봉지의 실측 결과를 보장하지는 않습니다. 답변에 기준과 단위가 빠져 있으면 계산 전에 다시 확인하는 편이 좋습니다.
+
+제조사에 인 함량을 문의할 때는 “국내 판매 중인 이 맛과 용량의 평균 인 수치를 mg/100 kcal로 받을 수 있나요? 수치의 분석 시점과 같은 제품의 열량도 부탁드립니다”라고 요청해 보세요. 다른 맛의 분석표라면 같은 표의 빈칸을 그 값으로 채우지 마세요.
 
 ## %, 건물 기준, mg/100kcal는 무엇이 다를까요?
 

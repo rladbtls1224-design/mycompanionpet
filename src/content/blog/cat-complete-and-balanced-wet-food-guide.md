@@ -3,7 +3,7 @@ title: "고양이 주식캔·간식캔 차이｜완전균형식 표기 확인하
 metaTitle: "고양이 주식캔 간식캔 차이 | 완전균형식 확인"
 description: "고양이 습식 사료에서 주식캔과 간식캔을 구분하고, 완전균형식·생활 단계·급여 목적을 확인하는 방법입니다."
 pubDate: "2026-08-09"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "cat-nutrition"
 tags: ["고양이 주식캔","고양이 간식캔","완전균형식","고양이 습식"]
 thumbnail: "/images/blog/cat-complete-and-balanced-wet-food-guide/cat-complete-and-balanced-wet-food-guide-thumbnail.png"
@@ -45,6 +45,8 @@ draft: false
 영문 포장의 `intermittent or supplemental feeding only`는 간헐적 또는 보조적인 급여용이라는 의미입니다. AAFCO는 이 문구가 일반적인 완전균형 영양 기준에 맞춘 주식과 구별된다고 설명합니다. 다만 일부 동물병원용 식단도 특수한 목적 때문에 제한 문구가 있을 수 있으므로, 처방받은 식단은 담당 수의사의 지시를 따릅니다. [AAFCO 라벨의 영양 적합성 설명](https://www.aafco.org/consumers/understanding-pet-food/reading-labels/)
 
 ![고양이용 표시, 생활 단계, 완전균형식 문구를 차례로 확인하는 세 단계 도표](/images/blog/cat-complete-and-balanced-wet-food-guide/label-three-steps.svg)
+
+같은 브랜드에서 ‘참치 파우치’ 두 종류를 판다고 해 볼게요. 하나는 ‘성묘 유지용 완전균형식’, 다른 하나는 ‘보조 급여용’이라면 고기 사진과 중량이 같아도 두 번째 제품으로 매 끼니를 바꿀 수 없습니다. [사람용 참치캔](/blog/can-cats-eat-tuna-can/)과도 용도를 구별하세요.
 
 ## 수분·단백질 숫자만으로 주식을 구분하지 않습니다
 

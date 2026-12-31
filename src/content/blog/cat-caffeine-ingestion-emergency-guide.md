@@ -3,7 +3,7 @@ title: "고양이가 커피를 핥았을 때｜카페인 음료·가루 대처 �
 metaTitle: "고양이 커피 마셨을 때 | 카페인 섭취 대처법"
 description: "고양이가 커피나 에너지음료를 핥거나 원두·커피가루를 먹었을 때 제품 종류와 섭취량·시각을 확인하고 상담할 정보와 집에서 임의 처치하면 안 되는 이유를 정리합니다."
 pubDate: "2026-09-28"
-updatedDate: "2026-09-28"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 커피", "카페인 중독", "고양이 응급 대처", "에너지음료", "커피가루", "고양이 금지 음식"]
 thumbnail: "/images/blog/cat-caffeine-ingestion-emergency-guide/cat-caffeine-ingestion-emergency-guide-thumbnail.webp"
@@ -50,6 +50,8 @@ draft: false
 라테나 달콤한 커피는 우유 맛 때문에 고양이가 접근할 수 있습니다. 이때 카페인뿐 아니라 초콜릿·코코아, 알코올, 시럽과 감미료 등 전체 원재료를 확인하세요. 먹은 제품이 초콜릿 음료라면 [고양이 초콜릿 섭취 대처 가이드](/blog/cat-chocolate-ingestion-emergency-guide/)에 정리된 카카오 정보도 함께 준비하는 것이 좋습니다.
 
 ![커피와 원두, 커피가루, 티백, 에너지음료의 형태를 분리해 확인하는 모습](/images/blog/cat-caffeine-ingestion-emergency-guide/cat-caffeine-product-forms.webp)
+
+테이크아웃 컵의 표시 용량과 실제 남아 있던 커피 양은 다릅니다. 지금 바로 동물병원에 전화하면서 주문 내역에서 에스프레소 추가 횟수, 디카페인 여부, 초콜릿 시럽 유무를 읽어 주세요. 얼음이 녹았다면 줄어든 눈금으로 섭취량을 단정하지 마세요.
 
 ## 발견 직후 대처 순서
 

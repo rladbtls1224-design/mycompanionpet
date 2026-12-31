@@ -3,7 +3,7 @@ title: "강아지 밤 먹어도 될까? 생밤·군밤·맛밤과 껍질 주의"
 metaTitle: "강아지 밤 먹어도 될까 | 생밤·군밤·맛밤 급여 기준"
 description: "강아지에게 밤을 줄 때 완전히 익힌 알맹이를 작게 나누는 법과 생밤·군밤·맛밤의 차이, 단단한 껍질과 과식·목 막힘 주의점, 처음 줄 때 살펴볼 반응을 안내합니다."
 pubDate: "2026-09-19"
-updatedDate: "2026-09-19"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 밤", "강아지 간식", "생밤", "군밤", "맛밤", "밤 껍질", "급여 주의사항"]
 thumbnail: "/images/blog/can-dogs-eat-chestnuts/can-dogs-eat-chestnuts-thumbnail.webp"
@@ -57,6 +57,8 @@ draft: false
 시판 맛밤에 원재료가 밤 하나만 적혀 있더라도 한 알을 통째로 건네지는 마세요. 제품은 부드러워 보여도 강아지에게는 큰 덩어리일 수 있습니다. 일부만 덜어 더 작게 나누고, 개봉한 봉지는 닿지 않는 곳에 보관합니다.
 
 ![익힌 밤과 생밤, 군밤, 포장 맛밤을 서로 분리해 비교한 모습](/images/blog/can-dogs-eat-chestnuts/dog-chestnut-forms-comparison.webp)
+
+견과류 모둠에 든 밤이라면 밤 몇 알이 비었는지보다 봉지에 [마카다미아](/blog/dog-macadamia-ingestion-emergency-guide/)가 섞였는지 확인하는 일이 먼저입니다. 내용물을 구별하기 어렵거나 마카다미아가 사라졌다면 바로 동물병원에 연락하고 제품 사진을 보여 주세요.
 
 ## 껍질 제거와 조각 크기가 가장 중요합니다
 
@@ -176,6 +178,7 @@ draft: false
 
 ## 함께 읽으면 좋은 글
 
+- [강아지 감 먹어도 될까? 씨·껍질과 홍시·곶감 급여 차이](/blog/can-dogs-eat-persimmons/)
 - [강아지 고구마 급여량과 껍질 주의](/blog/can-dogs-eat-sweet-potato/)
 - [강아지 단호박 씨·껍질 급여 기준](/blog/can-dogs-eat-kabocha-squash/)
 - [강아지 간식 하루 10% 계산법](/blog/dog-treat-calorie-ten-percent-rule/)

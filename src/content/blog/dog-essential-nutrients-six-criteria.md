@@ -3,7 +3,7 @@ title: "강아지 필수 영양소 총정리｜사료 고를 때 꼭 봐야 할 
 metaTitle: "강아지 필수 영양소 6가지｜단백질·지방·비타민까지 쉽게 정리"
 description: "강아지 필수 영양소 6가지를 단백질, 지방, 탄수화물, 비타민, 미네랄, 수분 기준으로 정리하고 사료 선택 시 확인할 점을 설명합니다."
 pubDate: "2026-07-04"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 영양", "필수 영양소", "강아지 사료", "단백질", "지방", "비타민", "사료 선택"]
 thumbnail: "/images/blog/dog-essential-nutrients-six-criteria/dog-essential-nutrients-thumbnail.webp"
@@ -43,6 +43,8 @@ draft: false
 | 수분 | 소화, 배뇨, 체온 조절, 전신 기능 유지 | 건식 위주라면 깨끗한 물 접근성을 항상 확인 |
 
 ![단백질 지방 탄수화물 비타민 미네랄 수분을 보여주는 강아지 영양 구성 이미지](/images/blog/dog-essential-nutrients-six-criteria/dog-six-nutrients-guide.webp)
+
+포장 사진을 두 장만 남길 수 있다면 영양 적합성 문구와 열량·급여표가 보이는 면을 찍어 보세요. [보증성분표의 최소치와 최대치](/blog/dog-food-label-crude-protein-fat-ash-moisture/)는 제품의 일부 특성을 보여 주지만 한 끼에 담을 무게까지 알려 주지는 않습니다.
 
 ## 사료 고를 때 꼭 봐야 할 6가지 기준
 
@@ -130,8 +132,8 @@ draft: false
 
 ## 함께 읽으면 좋은 글
 
+- [강아지 사료 완전균형식이란? 주식·간식·보조식 구분법](/blog/dog-complete-and-balanced-food-guide/)
+- [강아지 사료 조단백질 뜻: 함량이 높을수록 좋은 사료일까?](/blog/dog-food-crude-protein-meaning-high-protein/)
 - [강아지 사료, 나이별로 달라야 할까?｜퍼피·성견·노령견 영양 기준](/blog/dog-food-by-age-not-only-kg-nutrition)
 - [강아지 영양 기초](/dog-nutrition)
 - [사료 성분표 읽는 법](/food-label)
-- [강아지 여름 과일 간식 수박, 안전하게 주는 방법](/blog/dog-summer-fruit-watermelon-safe-feeding)
-- [강아지 여름 과일 간식 참외, 안전하게 주는 방법](/blog/can-dogs-eat-korean-melon)

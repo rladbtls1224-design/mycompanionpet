@@ -3,7 +3,7 @@ title: "강아지 사료 교체 방법, 갑자기 바꾸면 안 되는 이유"
 metaTitle: "강아지 사료 교체 방법 | 7일 전환, 설사, 급여량"
 description: "강아지 사료를 바꿀 때 7일 이상 전환하는 방법, 묽은 변과 구토가 보일 때 점검할 기준을 보호자 눈높이로 설명합니다."
 pubDate: "2026-07-18"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 사료 교체", "강아지 사료 전환", "강아지 설사", "강아지 사료", "강아지 영양"]
 thumbnail: "/images/blog/dog-food-transition-seven-day-guide/dog-food-transition-seven-day-guide-thumbnail.webp"
@@ -28,6 +28,8 @@ draft: false
 갑작스러운 교체 후 변이 묽어지면 보호자는 새 사료가 맞지 않는다고 바로 판단하기 쉽습니다. 그러나 실제로는 사료 자체의 문제라기보다 전환 속도가 너무 빨랐을 가능성도 있습니다. 그래서 처음부터 천천히 섞어 주면 강아지의 반응을 더 정확하게 볼 수 있고, 불편한 신호가 생겼을 때 어느 단계에서 문제가 생겼는지도 파악하기 쉽습니다.
 
 ![두 종류의 강아지 사료가 비율별로 나뉘어 있고 강아지가 기다리는 사료 전환 장면](/images/blog/dog-food-transition-seven-day-guide/dog-food-transition-seven-day-guide-thumbnail.webp)
+
+기존 사료가 예상보다 빨리 떨어지는지 미리 계산해 보세요. 예를 들어 내일과 모레 기존 사료 몫이 각각 60 g, 40 g이면 최소 100 g이 필요합니다. 여유가 없다면 갑자기 전환 속도를 높이기 전에 같은 제품의 소포장이나 상담 가능 여부를 확인하세요.
 
 ## 7일 전환 기준 예시
 

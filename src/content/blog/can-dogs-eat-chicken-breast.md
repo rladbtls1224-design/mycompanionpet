@@ -3,7 +3,7 @@ title: "강아지 닭가슴살 먹어도 될까? 삶는 법과 주식 대체 주
 metaTitle: "강아지 닭가슴살 급여법 | 삶는 법·양념·주식 대체"
 description: "강아지에게 닭가슴살을 줄 때 안전하게 익히고 잘게 나누는 법, 양념과 뼈 주의, 간식량 계산과 균형 잡힌 주식으로 대신하면 안 되는 이유를 설명합니다."
 pubDate: "2026-07-21"
-updatedDate: "2026-07-21"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 닭가슴살", "삶은 닭가슴살", "강아지 간식", "강아지 단백질", "강아지 사료", "강아지 영양"]
 thumbnail: "/images/blog/can-dogs-eat-chicken-breast/can-dogs-eat-chicken-breast-thumbnail.webp"
@@ -54,6 +54,8 @@ draft: false
 생닭을 물에 씻으면 싱크대 주변으로 오염된 물방울이 튈 수 있습니다. 미국 농무부 식품안전검사국(USDA FSIS)은 생닭을 씻는 대신 교차오염을 막고 안전 온도까지 가열하라고 안내합니다. 삶고 남은 국물은 기름이 뜰 수 있으므로 굳이 먹이지 않아도 됩니다.
 
 ![완전히 익힌 닭가슴살의 가장 두꺼운 부분을 식품용 온도계로 확인하는 장면](/images/blog/can-dogs-eat-chicken-breast/dog-chicken-safe-cooking.webp)
+
+닭가슴살을 발라낸 뒤 쓰레기통이 넘어져 있다면 고기 포장지, 꼬치와 [닭뼈](/blog/dog-ate-chicken-bone-what-to-do/)가 남아 있는지 살펴보세요. 뼈를 삼켰을 가능성이 있다면 살코기만 먹은 경우와 대응이 다릅니다. 먹을 것을 더 주거나 토하게 하지 말고 바로 병원에 문의하세요.
 
 ## 얼마나 주는 것이 적당할까?
 
@@ -136,4 +138,3 @@ draft: false
 - [강아지 간식 하루 얼마나 줘야 할까? 10% 기준으로 계산하는 법](/blog/dog-treat-calorie-ten-percent-rule/)
 - [강아지 사료 토핑 괜찮을까? 편식 만들지 않는 기준](/blog/dog-food-topping-guide/)
 - [강아지 사료 성분표 읽는 법: 조단백·조지방·조회분·수분](/blog/dog-food-label-crude-protein-fat-ash-moisture/)
-

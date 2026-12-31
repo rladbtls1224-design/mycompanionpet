@@ -3,7 +3,7 @@ title: "강아지 땅콩버터 먹어도 될까? 자일리톨·당·지방 성�
 metaTitle: "강아지 땅콩버터 | 자일리톨·성분표 확인법"
 description: "강아지에게 땅콩버터를 주기 전 자일리톨·첨가당·나트륨·지방과 열량을 확인하는 순서를 안내합니다. 간식 양 계산, 장난감에 얇게 바르는 방법, 약을 숨기기 전 확인할 점도 정리합니다."
 pubDate: "2026-09-29"
-updatedDate: "2026-10-03"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 땅콩버터", "자일리톨", "성분표", "간식 열량", "강아지 간식", "급여 주의사항"]
 thumbnail: "/images/blog/can-dogs-eat-peanut-butter/can-dogs-eat-peanut-butter-thumbnail.webp"
@@ -37,6 +37,8 @@ draft: false
 둘째, 땅콩 외에 무엇이 섞였는지 살펴봅니다. 초콜릿이나 코코아 맛 스프레드, 마카다미아가 섞인 견과 버터는 일반 땅콩버터와 같은 기준으로 주지 않습니다. 원재료 번역이 없거나 다른 용기에 덜어져 성분을 알 수 없는 제품도 급여를 보류하세요. 위험 재료의 범위는 [강아지가 먹으면 안 되는 음식 안내](/blog/foods-dogs-should-not-eat-guide/)와 함께 확인할 수 있습니다.
 
 셋째, 재료가 단순하고 첨가당과 소금이 적은 제품을 고릅니다. ‘땅콩 100%’도 성분이 단순하다는 의미이지 저지방·저열량이라는 의미는 아닙니다. 땅콩 자체의 지방 때문에 많이 먹으면 식단의 열량이 쉽게 늘어납니다. ASPCA 역시 땅콩버터를 나눠 줄 때는 소량과 지방 함량, 자일리톨 여부를 주의하도록 안내합니다. [ASPCA의 음식 나눠 주기 안내](https://www.aspca.org/news/sharing-caring-foods-you-can-safely-share-your-pet)
+
+원재료명이 영어라면 xylitol 외에 birch sugar, wood sugar 같은 이름도 살펴보세요. [미국 FDA가 안내하는 자일리톨의 다른 명칭](https://www.fda.gov/animal-veterinary/animal-health-literacy/paws-xylitol-toxic-dogs)입니다. 이미 먹었다면 함량을 계산하기 전에 즉시 동물병원에 연락하세요.
 
 ## 2. 하루 몇 숟갈보다 몇 kcal인지 먼저 계산하세요
 

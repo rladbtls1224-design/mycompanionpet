@@ -3,7 +3,7 @@ title: "고양이가 사료를 안 먹을 때｜급여 환경부터 확인할 7�
 metaTitle: "고양이가 사료를 안 먹을 때 | 급여 환경 확인 7가지"
 description: "고양이가 사료를 잘 먹지 않을 때 그릇, 위치, 사료 상태, 급격한 변경 여부를 확인하는 방법과 상담이 필요한 신호를 안내합니다."
 pubDate: "2026-08-02"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 사료", "고양이 식욕", "급여 환경", "고양이 영양", "사료 거부"]
 thumbnail: "/images/blog/cat-not-eating-food-environment-checklist/cat-feeding-environment-thumbnail.png"
@@ -28,6 +28,8 @@ draft: false
 Cornell Feline Health Center는 성묘에서도 식욕 부진이 24시간 정도만 이어져도 건강에 심각한 영향을 줄 수 있으며, 생후 6주 미만 새끼는 더 짧은 공복도 위험할 수 있다고 설명합니다. **24시간은 기다려도 되는 허용 시간이 아닙니다.** 마지막으로 평소 양을 먹은 시각과 실제 섭취가 줄기 시작한 시각을 확인하고, 전혀 먹지 않거나 급격히 줄었다면 당일 병원에 연락하세요. [Cornell 식욕 부진 안내](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/anorexia)
 
 호흡이 힘들어 보이거나 쓰러짐, 심한 처짐, 반복 구토, 통증, 삼키기 어려움이 함께 있으면 더 서둘러야 합니다. 과체중이니 하루 굶어도 괜찮다고 생각하지 마세요. 병원에는 나이, 기존 질환과 약, 마지막 식사, 먹은 양과 동반 증상을 알려 진료의 긴급도를 안내받습니다.
+
+간식 한 입을 먹었다고 마지막 정상 식사 시각을 다시 시작하지 마세요. 예를 들어 어젯밤부터 주식을 거르고 아침에 간식만 핥았다면 두 시각을 모두 알려야 합니다. [코넬대의 식욕 부진 안내](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/anorexia)처럼 원인이 다양하므로 먹지 않는 상태가 이어지면 지체 없이 병원에 연락하세요.
 
 ## 급여 환경에서 확인할 7가지
 
@@ -124,6 +126,7 @@ Cornell Feline Health Center는 성묘에서도 식욕 부진이 24시간 정도
 
 ## 함께 읽으면 좋은 글
 
+- [고양이 습식사료 데워 줘도 될까? 중탕·전자레인지와 온도 확인](/blog/cat-wet-food-warming-safety-guide/)
 - [고양이 사료 개봉 후 보관](/blog/cat-food-storage-after-opening/)
 - [고양이 자동급식기 분량 설정](/blog/cat-automatic-feeder-portion-setting/)
 - [여러 고양이 분리 급여](/blog/multi-cat-separate-feeding-guide/)

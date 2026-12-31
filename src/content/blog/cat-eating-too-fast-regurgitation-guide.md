@@ -3,7 +3,7 @@ title: "고양이가 사료를 너무 빨리 먹을 때｜토출·구토 구분�
 metaTitle: "고양이가 사료를 빨리 먹을 때 | 토출·구토 구분"
 description: "고양이가 사료를 급하게 먹고 바로 뱉을 때 토출과 구토의 차이, 한 끼 양과 그릇, 다묘 경쟁을 점검하고 진료 상담이 필요한 신호를 안내합니다."
 pubDate: "2026-08-12"
-updatedDate: "2026-08-12"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 사료", "고양이 급여", "고양이 토출", "고양이 구토", "급하게 먹는 고양이", "급식 환경", "다묘가정"]
 thumbnail: "/images/blog/cat-eating-too-fast-regurgitation-guide/cat-eating-too-fast-regurgitation-guide-thumbnail.webp"
@@ -64,6 +64,8 @@ Merck Veterinary Manual은 구토를 복부 근육의 수축과 힘이 들어가
 ![식사 후 고양이를 편안하게 관찰하며 시간과 섭취량을 기록하는 보호자](/images/blog/cat-eating-too-fast-regurgitation-guide/cat-eating-too-fast-regurgitation-guide-observation.webp)
 
 기록을 위해 나온 내용물을 손으로 만질 필요는 없습니다. 멀리서 사진이나 영상을 남기고, 이후에는 손을 씻고 주변을 정리하세요. 사람용 소화제·구토 억제제 또는 임의의 보조제를 먹이는 것은 피해야 합니다.
+
+영상은 고양이가 먹기 전부터 찍은 것과 뱉은 물질만 찍은 것의 정보가 다릅니다. 가능하면 배가 움직이는지, 삼키려는 동작이 반복되는지, 먹고 몇 분 뒤인지 함께 기록하세요. 호흡이 어렵거나 괴로워하면 촬영을 멈추고 바로 진료를 받으세요.
 
 ## 바로 상담이 필요한 신호
 

@@ -3,7 +3,7 @@ title: "강아지 토마토 먹어도 될까? 방울토마토·꼭지·초록 �
 metaTitle: "강아지 토마토 급여법 | 방울토마토·꼭지·초록 토마토"
 description: "강아지에게 완숙 토마토를 줄 때 꼭지·잎·줄기와 초록 토마토를 피해야 하는 이유, 방울토마토 손질법, 가공 토마토 주의점을 정리했습니다."
 pubDate: "2026-08-20"
-updatedDate: "2026-08-20"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 영양", "강아지 토마토", "방울토마토", "강아지 간식", "강아지 채소", "급여 주의사항"]
 thumbnail: "/images/blog/can-dogs-eat-tomatoes/can-dogs-eat-tomatoes-thumbnail.webp"
@@ -58,6 +58,8 @@ draft: false
 큰 토마토도 같은 원칙입니다. 조각이 미끄럽고 부드러워 빨리 삼킬 수 있으므로 얇고 작은 조각이 낫습니다. 씨를 조금 먹었다고 해서 바로 문제가 생긴다고 볼 수는 없지만, 과육과 함께 통째로 많이 먹게 하기보다는 작은 조각으로 준비하는 편이 관리하기 쉽습니다.
 
 ![완숙 방울토마토를 강아지에게 줄 작은 조각으로 자르고 소량만 따로 덜어 둔 모습](/images/blog/can-dogs-eat-tomatoes/dog-tomato-serving.webp)
+
+토마토가 들어간 파스타를 먹었다면 빨간 소스인지 흰 소스인지로 판단하지 마세요. 소스 병에서 [양파·마늘 분말](/blog/dog-onion-ingestion-emergency-guide/)과 농축액을 찾고, 섭취 가능성이 있으면 즉시 상담하세요. 방울토마토를 화분에서 직접 땄다면 잎이나 줄기도 함께 뜯겼는지 알려 주세요.
 
 ## 처음에는 얼마나 주면 될까?
 
@@ -145,6 +147,7 @@ A. 깨끗이 씻은 껍질을 소량 먹는다고 해서 모든 강아지에게 
 
 ## 함께 읽으면 좋은 글
 
+- [강아지 브로콜리 먹어도 될까? 송이와 줄기, 익혀 주는 법](/blog/can-dogs-eat-broccoli/)
 - [강아지 오이 급여법](/blog/can-dogs-eat-cucumber/)
 - [강아지 당근 급여법](/blog/can-dogs-eat-carrots/)
 - [강아지 수박 급여법](/blog/dog-summer-fruit-watermelon-safe-feeding/)

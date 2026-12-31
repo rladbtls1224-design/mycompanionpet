@@ -414,8 +414,9 @@ h3 {
   overflow-wrap: anywhere;
 }
 
-.post-toc h2 {
-  margin: 0 0 12px;
+.post-toc summary {
+  cursor: pointer;
+  font-weight: 800;
   color: var(--brand-dark);
   font-size: 20px;
 }
@@ -423,7 +424,7 @@ h3 {
 .post-toc ol {
   display: grid;
   gap: 8px;
-  margin: 0;
+  margin: 12px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -957,7 +958,7 @@ textarea {
     padding: 16px;
   }
 
-  .post-toc h2 {
+  .post-toc summary {
     font-size: 19px;
   }
 

@@ -3,7 +3,7 @@ title: "강아지 오이 먹어도 될까? 수분 간식으로 줄 때 양과 �
 metaTitle: "강아지 오이 급여법 | 껍질, 씨, 양, 설사 주의"
 description: "강아지에게 오이를 줘도 되는지, 껍질과 씨를 어떻게 준비해야 하는지, 수분 간식으로 줄 때 양과 주의점을 정리합니다."
 pubDate: "2026-07-12"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 오이", "강아지 간식", "강아지 수분", "강아지 채소", "강아지 영양"]
 thumbnail: "/images/blog/can-dogs-eat-cucumber/can-dogs-eat-cucumber-thumbnail.webp"
@@ -28,6 +28,8 @@ draft: false
 다만 오이는 사료를 대신하는 음식이 아닙니다. 강아지에게 필요한 단백질, 지방, 미네랄 균형은 주식 사료가 중심이 되어야 합니다. 오이는 어디까지나 “조금 맛보는 간식”으로 보아야 하며, 물을 마시지 않는 문제를 오이로 해결하려고 하면 안 됩니다. 평소 물 섭취가 걱정된다면 [강아지 하루 물 섭취량 계산법](/blog/dog-daily-water-intake)을 함께 확인해 보세요.
 
 ![깨끗하게 씻은 오이 작은 조각을 접시에 담고 강아지가 기다리는 주방 장면](/images/blog/can-dogs-eat-cucumber/can-dogs-eat-cucumber-thumbnail.webp)
+
+냉면이나 샌드위치에 들어간 오이는 생오이처럼 보여도 소금에 절였거나 소스가 묻어 있을 수 있습니다. 식탁에서 덜어 주려면 양념 전 남겨 둔 조각이 있는지 확인하고, 이미 양념했다면 굳이 씻어서 줄 필요가 없습니다.
 
 ## 껍질과 씨는 어떻게 해야 할까?
 
@@ -126,6 +128,7 @@ A. 오이만으로 수분 상태를 판단할 수 없습니다. 음수·소변·
 
 ## 함께 보면 좋은 글
 
+- [강아지 토마토 먹어도 될까? 방울토마토·꼭지·초록 토마토 주의](/blog/can-dogs-eat-tomatoes/)
 - [강아지 하루 물 섭취량 계산법](/blog/dog-daily-water-intake)
 - [강아지 간식 하루 얼마나 줘야 할까?](/blog/dog-treat-calorie-ten-percent-rule)
 - [강아지 여름 과일 간식 수박, 안전하게 주는 방법](/blog/dog-summer-fruit-watermelon-safe-feeding)

@@ -3,7 +3,7 @@ title: "다묘 가정 사료 급여법｜각자 먹은 양을 확인하는 분�
 metaTitle: "다묘 가정 사료 급여법 | 분리 급여·섭취량 확인"
 description: "여러 고양이가 함께 살 때 사료를 뺏어 먹거나 한 마리만 남기는 문제를 줄이고 개별 섭취량과 체중 변화를 확인하는 분리 급여 방법입니다."
 pubDate: "2026-08-10"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "cat-nutrition"
 tags: ["다묘 가정 사료", "고양이 분리 급여", "고양이 사료 뺏어 먹기", "고양이 섭취량", "고양이 급여 환경"]
 thumbnail: "/images/blog/multi-cat-separate-feeding-guide/multi-cat-separate-feeding-guide-thumbnail.png"
@@ -59,6 +59,8 @@ draft: false
 정해진 시간 급여를 시작했다면 고양이가 떠난 뒤 남은 양을 기록하고, 특히 습식은 실온에 오래 두지 않는 편이 좋습니다. 남긴 사료를 바로 버려야 하는 시간은 제품과 실내 환경에 따라 다르므로 포장 안내를 확인하세요. 중요한 것은 ‘그릇이 비었는지’가 아니라 어느 고양이가 먹었는지까지 알 수 있게 운영하는 것입니다.
 
 ![서로 떨어진 두 급여 구역에서 각자 기다리는 고양이](/images/blog/multi-cat-separate-feeding-guide/multi-cat-separate-feeding-spaces.png)
+
+거실에 그릇을 두 개 놓아도 출입구 하나를 한 마리가 지키고 있으면 다른 고양이는 접근을 포기할 수 있습니다. 그릇에서 현관 쪽을 바라보며 막다른 자리와 돌아 나갈 길을 확인하세요. 식후 남은 양과 함께 어느 고양이가 먼저 자리를 떴는지 적어 보세요.
 
 ## 다묘 가정에서 자주 생기는 실수
 

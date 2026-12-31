@@ -3,7 +3,7 @@ title: "강아지·고양이 소분 사료 사도 될까? 원포장·유통기�
 metaTitle: "반려동물 소분 사료 | 원포장·유통기한 확인법"
 description: "강아지·고양이 소분 사료를 사기 전 원포장 사진, 정확한 제품명, 표시 기한, 로트번호와 개봉·소분일을 확인하세요. 제조사 소포장과 판매자 재포장의 차이, 배송 직후 점검과 이상 시 기록할 내용을 정리합니다."
 pubDate: "2026-10-09"
-updatedDate: "2026-10-09"
+updatedDate: "2026-12-31"
 category: "반려동물 영양"
 tags: ["강아지", "고양이", "소분 사료", "사료 소포장", "로트번호", "사료 보관", "유통기한"]
 thumbnail: "/images/blog/repackaged-pet-food-safety-guide/repackaged-pet-food-safety-guide-thumbnail.webp"
@@ -66,6 +66,8 @@ draft: false
 ### 6. 확인이 안 될 때 구매를 멈출 수 있나요?
 
 제품명이나 실제 원포장 정보를 제공받기 어렵고, 개봉 이력도 불명확하면 더 작은 가격의 제품이라도 구매를 보류하세요. 가능하다면 제조사 밀봉 소포장이나 공식 샘플을 알아보되, 샘플도 주식인지 간식·보조용인지 확인합니다. “잘 먹는지 보는 용도”라도 영양 적합성 확인은 생략하지 않습니다.
+
+판매자가 보내 준 원포장 사진에 로트 번호가 보여도 받은 소분 봉지와 연결되는 표시가 없다면 어느 봉지에서 나왔는지 알기 어렵습니다. [리콜 공지와 대조할 때](/blog/pet-food-recall-lot-number-action-guide/) 쓸 수 있도록 소분 날짜, 원제품 로트, 주문 번호를 함께 확인하세요.
 
 ## 기한이 남았어도 개봉 이력은 별개입니다
 
@@ -173,6 +175,7 @@ draft: false
 
 ## 함께 읽으면 좋은 글
 
+- [강아지·고양이 사료 비용 비교법](/blog/pet-food-daily-feeding-cost-comparison-guide/)
 - [강아지 개봉 후 사료 보관법](/blog/dog-food-storage-after-opening/)
 - [고양이 건식·습식 사료 보관 기준](/blog/cat-food-storage-after-opening/)
 - [강아지 완전균형식과 주식 구분법](/blog/dog-complete-and-balanced-food-guide/)

@@ -3,7 +3,7 @@ title: "고양이 오이 먹어도 될까? 껍질·씨·수분 간식 기준"
 metaTitle: "고양이 오이 급여법 | 껍질·씨·수분 간식"
 description: "고양이에게 오이를 줄 수 있는지, 질긴 껍질과 씨를 어떻게 준비할지, 신선한 물을 대신할 수 없는 이유, 처음 급여하는 조각 크기와 소량 기준을 정리합니다."
 pubDate: "2026-07-24"
-updatedDate: "2026-07-24"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 영양", "고양이 오이", "고양이 채소", "고양이 간식", "고양이 수분", "급여 주의사항"]
 thumbnail: "/images/blog/can-cats-eat-cucumber/can-cats-eat-cucumber-thumbnail.webp"
@@ -68,6 +68,8 @@ draft: false
 물을 잘 마시지 않는다면 그릇의 재질과 위치, 물의 신선도부터 살펴보세요. [고양이 하루 물 섭취량 가이드](/blog/cat-daily-water-intake/)와 [습식 사료로 수분 섭취를 돕는 방법](/blog/cat-wet-food-water-intake-guide/)도 함께 참고할 수 있습니다.
 
 ![신선한 물과 습식 사료를 중심에 두고 작은 오이 한 조각은 선택 간식으로 분리한 고양이 식사 구성](/images/blog/can-cats-eat-cucumber/cat-cucumber-hydration-priority.webp)
+
+오이 단면의 물만 핥고 과육을 남겼다면 오이 무게 전체를 마신 물로 기록하면 오차가 커집니다. 물그릇에서 줄어든 양과 [습식으로 섭취한 수분](/blog/cat-wet-food-water-intake-guide/)은 각각 적고, 오이는 ‘단면을 핥음’ 정도로 남겨도 충분합니다.
 
 ## 급여량은 어느 정도가 적당할까?
 

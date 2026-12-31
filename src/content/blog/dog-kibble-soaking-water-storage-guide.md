@@ -3,7 +3,7 @@ title: "강아지 사료 불려서 줘도 될까? 물 온도와 남은 사료 �
 metaTitle: "강아지 사료 불리기 | 물 온도·시간·보관 기준"
 description: "강아지 건사료를 불려 줄 때 물 온도와 기다리는 시간, 한 끼 분량, 남은 사료 폐기 기준과 불린 사료가 필요한 상황을 정리합니다."
 pubDate: "2026-08-12"
-updatedDate: "2026-08-12"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 사료", "건사료", "사료 불리기", "강아지 급여", "사료 보관", "노령견", "퍼피"]
 thumbnail: "/images/blog/dog-kibble-soaking-water-storage-guide/dog-kibble-soaking-water-storage-guide-thumbnail.webp"
@@ -76,6 +76,8 @@ draft: false
 4. 먹고 남은 불린 사료는 버리고, 그릇과 도구를 씻어 완전히 말립니다.
 5. 사료에서 이상한 냄새가 나거나 포장 손상·변색이 보이면 급여하지 말고 제조사 또는 수의사와 상담합니다.
 
+준비한 사료를 두 번에 나눠 불릴 때는 아직 물을 붓지 않은 마른 몫만 따로 보관하세요. 먼저 불린 그릇에 새 사료와 물을 덧부으면 처음 물에 닿은 시각이 사라집니다. 두 번째 식사는 깨끗한 그릇에서 새로 준비하세요.
+
 ## 불린 사료로 바꿀 때 열량과 급여량은 어떻게 볼까?
 
 물에는 열량이 없으므로, 같은 양의 사료에 물만 더한 경우 사료 자체의 kcal은 변하지 않습니다. 문제는 “불린 뒤 부피가 커졌으니 더 많이 줘도 된다”라고 생각하는 경우입니다. 하루 급여량은 불리기 전의 건사료 g 또는 제품의 kcal 기준으로 정하고, 물은 질감을 조절하는 용도로만 더하세요.
@@ -115,4 +117,4 @@ draft: false
 ## 참고 자료
 
 - [FDA: Proper Storage of Pet Food & Treats](https://www.fda.gov/animal-veterinary/animal-health-literacy/proper-storage-pet-food-treats)
-- [FDA: Safe Handling Tips for Pet Food and Treats](https://www.fda.gov/animal-veterinary/animal-health-literacy/tips-safe-handling-pet-food-treats)
+- [FDA: Safe Handling Tips for Pet Food and Treats](https://www.fda.gov/animal-veterinary/animal-health-literacy/tips-safe-handling-pet-food-and-treats)

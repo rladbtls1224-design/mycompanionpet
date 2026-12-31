@@ -3,7 +3,7 @@ title: "고양이 사료 교체는 며칠에 걸쳐야 할까? 7일 전환 기�
 metaTitle: "고양이 사료 교체 방법 | 7일 전환, 설사, 거부 반응"
 description: "고양이 사료를 갑자기 바꾸면 생길 수 있는 문제와 7일 이상 천천히 전환하는 방법, 거부 반응 대처 기준을 설명합니다."
 pubDate: "2026-07-17"
-updatedDate: "2026-10-27"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 사료 교체", "고양이 사료 전환", "고양이 설사", "고양이 사료", "고양이 영양"]
 thumbnail: "/images/blog/cat-food-transition-seven-day-guide/cat-food-transition-seven-day-guide-thumbnail.webp"
@@ -36,6 +36,8 @@ draft: false
 변이 한 번 약간 무르고 식욕·활력이 정상이라면 새 사료 비율을 올리지 말고 전환 속도를 조절하세요. 구토·설사가 반복되면 며칠씩 기다리지 말고 상담합니다. 냄새만 맡고 먹지 않는다면 새 사료 비율이 너무 빠르게 늘었을 수 있습니다. 고양이는 갑자기 굶기면 위험할 수 있으므로 "배고프면 먹겠지"라고 오래 방치하는 방식은 피해야 합니다.
 
 ![기존 사료와 새 사료가 작은 그릇에 25%, 50%, 75% 느낌으로 나뉘어 놓인 전환 계획 장면](/images/blog/cat-food-transition-seven-day-guide/cat-food-transition-serving.webp)
+
+기존 사료와 새 사료를 섞었는데 큰 알갱이만 남았다면 제공 비율과 먹은 비율이 다릅니다. 남은 사료를 종류별로 구분하기 어렵다면 사진을 남기고, [변이 묽어진 날](/blog/cat-loose-stool-diet-checklist/)에 실제로 먹었을 가능성이 큰 쪽을 표시하세요.
 
 ## 사료를 바꿀 때 함께 볼 기준
 

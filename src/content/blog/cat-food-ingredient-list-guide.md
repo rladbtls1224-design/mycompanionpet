@@ -3,7 +3,7 @@ title: "고양이 사료 원재료명 읽는 법｜육류 순서와 타우린 �
 metaTitle: "고양이 사료 원재료명 읽는 법 | 육류·타우린 확인"
 description: "고양이 사료의 육류 원료 순서와 타우린, 영양 적합성 문구를 함께 확인해 원재료 목록만으로 제품을 단정하지 않는 방법입니다."
 pubDate: "2026-08-08"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "cat-nutrition"
 tags: ["고양이 사료 원재료", "고양이 사료 성분", "타우린", "사료 라벨"]
 thumbnail: "/images/blog/cat-food-ingredient-list-guide/cat-food-ingredient-list-guide-thumbnail.png"
@@ -44,6 +44,8 @@ AAFCO의 원재료 설명에 따르면 목록은 사용 중량이 큰 원료부�
 타우린은 고양이 식단에서 중요한 영양소입니다. 그러나 원재료표에 “타우린”이라는 단어가 있는 것만으로 최종 함량을 읽을 수 없고, 단어가 눈에 띄지 않는다고 즉시 결핍을 진단할 수도 없습니다. 고양이의 종별 영양 요구와 생활 단계에 맞는 제품을 고르라는 AAFCO의 설명에 따라 영양 적합성 문구까지 확인하세요. [AAFCO 사료 선택 기준](https://www.aafco.org/consumers/understanding-pet-food/selecting-the-right-pet-food/)
 
 필요한 수치가 없다면 “타우린 함량을 어떤 기준으로 제공할 수 있는지, 해당 제품의 영양 적합성은 무엇으로 확인했는지” 제조사에 묻습니다. [고양이 단백질·타우린·수분 라벨](/blog/cat-food-label-protein-taurine-moisture/)과 연결해 보면 각 구역을 구분하기 쉽습니다.
+
+‘연어 맛’ 제품을 두고 특정 단백질을 확인해야 한다면 제조사에 “원료 목록의 동물성 유지와 향미제에는 각각 어떤 동물에서 얻은 성분이 들어가나요?”라고 질문해 보세요. 답변에는 제품명과 로트 번호를 붙여 다른 맛의 제품에 그대로 적용하지 않도록 합니다.
 
 ## 낯선 이름과 부산물을 읽는 방법
 

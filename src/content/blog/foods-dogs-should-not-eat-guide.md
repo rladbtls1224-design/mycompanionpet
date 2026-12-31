@@ -3,7 +3,7 @@ title: "강아지가 먹으면 안 되는 음식 15가지｜주방에서 먼저 
 metaTitle: "강아지가 먹으면 안 되는 음식 15가지 | 주방 안전 체크"
 description: "강아지에게 주지 말아야 할 음식 15가지를 성분·제품 유형별로 정리하고, 먹었을 때 남겨야 할 정보와 주방 관리 방법을 안내합니다."
 pubDate: "2026-08-01"
-updatedDate: "2026-08-01"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 음식", "강아지 금지 음식", "반려견 식품 안전", "강아지 간식", "강아지 영양"]
 thumbnail: "/images/blog/foods-dogs-should-not-eat-guide/dog-food-safety-thumbnail.png"
@@ -65,6 +65,8 @@ draft: false
 
 집에서 억지로 토하게 하거나 소금물·우유·기름을 먹이는 방법은 피하세요. 어떤 처치가 필요한지는 먹은 물질과 경과에 따라 달라지므로 병원의 안내를 따르는 것이 중요합니다. 음식뿐 아니라 포장지, 꼬치, 뼈를 함께 삼킨 경우도 반드시 함께 알리세요.
 
+주방에서 사고가 났다면 남은 재료에 따라 알려 줄 정보가 달라집니다. [닭뼈](/blog/dog-ate-chicken-bone-what-to-do/)는 삼킨 크기와 부서진 모양, [양파가 든 국물](/blog/dog-onion-ingestion-emergency-guide/)은 조리 재료와 먹은 횟수, [마카다미아](/blog/dog-macadamia-ingestion-emergency-guide/)는 함께 든 견과와 코팅을 알려 주세요. 이 정보를 다 모으기 전이라도 즉시 동물병원에 연락하세요.
+
 ## 주방에서 줄이는 실수 3가지
 
 ### 조리 중 떨어진 조각을 나중에 치우기
@@ -119,6 +121,7 @@ draft: false
 
 ## 함께 읽으면 좋은 글
 
+- [강아지 땅콩버터 먹어도 될까? 자일리톨·당·지방 성분표 확인](/blog/can-dogs-eat-peanut-butter/)
 - [강아지가 포도를 먹었을 때 확인할 점](/blog/dog-grape-ingestion-emergency-guide/)
 - [강아지 사료 성분표 읽는 순서](/blog/dog-food-label-crude-protein-fat-ash-moisture/)
 - [강아지 사료 토핑을 고를 때의 기준](/blog/dog-food-topping-guide/)

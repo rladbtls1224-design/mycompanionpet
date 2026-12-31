@@ -3,7 +3,7 @@ title: "강아지 감 먹어도 될까? 씨·껍질과 홍시·곶감 급여 차
 metaTitle: "강아지 감 먹어도 될까 | 씨·홍시·곶감 급여 주의"
 description: "강아지에게 감 과육을 줄 때 씨와 꼭지를 제거하고 작게 자르는 법, 단감·홍시·곶감의 당분과 질감 차이, 과식 시 주의점과 처음 줄 때 확인할 반응을 정리합니다."
 pubDate: "2026-09-20"
-updatedDate: "2026-09-20"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 감", "강아지 과일", "단감", "홍시", "곶감", "감 씨", "급여 주의사항"]
 thumbnail: "/images/blog/can-dogs-eat-persimmons/can-dogs-eat-persimmons-thumbnail.webp"
@@ -57,6 +57,8 @@ draft: false
 단감은 손질과 양 조절이 비교적 쉽습니다. 반면 홍시는 숟가락으로 뜨면 양이 커지기 쉽고 입 주변이나 털에 붙을 수 있습니다. 곶감은 생감보다 작아 보여도 수분이 빠진 농축 식품이므로 ‘한 개’ 기준으로 비교해서는 안 됩니다.
 
 ![단감 과육과 부드러운 홍시, 말린 곶감을 각각 분리해 비교한 모습](/images/blog/can-dogs-eat-persimmons/dog-persimmon-forms-comparison.webp)
+
+곶감 선물 상자에서 사라진 것이 곶감인지, 안에 끼운 견과인지, 꼭지나 포장재인지 구분하세요. 남은 한 개를 펼쳐 재료와 포장 방식을 보여 주면 ‘말린 감을 먹었다’는 설명만으로 놓칠 수 있는 이물 섭취 가능성도 전달할 수 있습니다.
 
 ## 씨·꼭지·껍질을 제거하고 작게 준비하세요
 
@@ -182,6 +184,7 @@ draft: false
 
 ## 함께 읽으면 좋은 글
 
+- [강아지 밤 먹어도 될까? 생밤·군밤·맛밤과 껍질 주의](/blog/can-dogs-eat-chestnuts/)
 - [강아지 배 급여 시 씨·심 제거법](/blog/can-dogs-eat-pears/)
 - [강아지 사과 급여 시 씨·심 주의](/blog/can-dogs-eat-apples/)
 - [강아지 복숭아 씨와 과육 주의점](/blog/can-dogs-eat-peaches/)

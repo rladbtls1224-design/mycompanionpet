@@ -3,7 +3,7 @@ title: "강아지 치즈 먹어도 될까? 락토스와 나트륨을 먼저 확�
 metaTitle: "강아지 치즈 급여법 | 락토스, 나트륨, 비만 주의"
 description: "강아지에게 치즈를 줄 수 있는지, 락토스 민감성·나트륨·지방 함량을 기준으로 안전하게 판단하는 방법을 정리합니다."
 pubDate: "2026-07-13"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 치즈", "강아지 간식", "강아지 유제품", "강아지 나트륨", "강아지 영양"]
 thumbnail: "/images/blog/can-dogs-eat-cheese/can-dogs-eat-cheese-thumbnail.webp"
@@ -36,6 +36,8 @@ draft: false
 처음 급여한다면 손톱보다 작은 조각 한두 개 정도로 시작하고, 그날 다른 새로운 간식은 주지 않는 것이 좋습니다. 그래야 설사나 구토가 생겼을 때 원인을 추정하기 쉽습니다. 먹인 뒤 최소 하루 정도는 변 상태, 복부 불편감, 가려움 반응을 확인하세요.
 
 강아지가 이미 유제품을 먹고 배탈 난 경험이 있다면 치즈도 피하는 편이 안전합니다. “무염”이라고 적혀 있어도 유제품 자체에 민감한 강아지라면 문제가 생길 수 있습니다.
+
+포장에 5장 합계 300 kcal라고 적힌 가상 제품이라면 한 장은 60 kcal, 4분의 1장은 15 kcal입니다. 같은 날 먹은 [덴탈껌](/blog/dog-dental-chew-daily-amount-guide/)의 열량까지 더해야 하루 추가 열량을 알 수 있습니다. 이 계산은 치즈를 그만큼 주라는 권장량이 아닙니다.
 
 ## 나트륨과 지방 함량도 중요합니다
 
@@ -135,6 +137,7 @@ A. 포함합니다. 약과 유제품을 함께 먹여도 되는지 먼저 확인
 
 ## 함께 보면 좋은 글
 
+- [강아지 땅콩버터 먹어도 될까? 자일리톨·당·지방 성분표 확인](/blog/can-dogs-eat-peanut-butter/)
 - [강아지 간식 하루 얼마나 줘야 할까?](/blog/dog-treat-calorie-ten-percent-rule)
 - [강아지 사료 성분표 보는 법](/blog/dog-food-label-crude-protein-fat-ash-moisture)
 - [강아지 하루 물 섭취량 계산법](/blog/dog-daily-water-intake)

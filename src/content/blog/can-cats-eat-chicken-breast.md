@@ -3,7 +3,7 @@ title: "고양이 닭가슴살 먹어도 될까? 삶은 닭가슴살 급여 기�
 metaTitle: "고양이 닭가슴살 급여법 | 삶은 닭, 양념, 영양 균형"
 description: "고양이에게 닭가슴살을 줄 때 삶은 형태, 양념 제거, 주식 대체 위험, 급여량 기준을 보호자 눈높이로 설명합니다."
 pubDate: "2026-07-13"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 닭가슴살", "고양이 간식", "고양이 단백질", "고양이 사료", "고양이 영양"]
 thumbnail: "/images/blog/can-cats-eat-chicken-breast/can-cats-eat-chicken-breast-thumbnail.webp"
@@ -46,6 +46,8 @@ draft: false
 또 다른 문제는 편식입니다. 삶은 닭가슴살처럼 향과 식감이 강한 음식을 자주 주면 기존 사료를 거부하고 닭고기만 기다리는 습관이 생길 수 있습니다. 이미 사료를 잘 먹지 않는 고양이라면 닭가슴살을 많이 섞기보다 식사 환경, 사료 종류, 급여 시간, 습식 병행을 함께 점검해야 합니다.
 
 사료 라벨에서 단백질과 타우린, 수분을 보는 기준은 [고양이 사료 성분표 읽는 법](/blog/cat-food-label-protein-taurine-moisture)에 정리되어 있습니다. 닭가슴살 간식도 사료의 균형을 해치지 않는 선에서 생각해야 합니다.
+
+포장 앞면에 ‘닭가슴살 100%’라고 적혀 있어도 한 끼로 설계됐다는 뜻은 아닙니다. 고양이가 살코기만 골라 먹는다면 주식 그릇에 남은 무게를 따로 재 보세요. [주식 표시를 확인한 캔](/blog/cat-complete-and-balanced-wet-food-guide/)을 거의 먹지 않았다면 두 음식을 합친 무게만으로 한 끼를 다 먹었다고 보기 어렵습니다.
 
 ## 어느 정도가 적당할까?
 
@@ -135,6 +137,7 @@ A. 뼈는 별도로 제거하세요. 잘게 찢는 준비는 고기 조각 크�
 
 ## 함께 보면 좋은 글
 
+- [고양이 돼지고기 먹어도 될까? 익힌 살코기와 삼겹살·햄 주의](/blog/can-cats-eat-pork/)
 - [고양이 필수 영양소 정리](/blog/cat-essential-nutrients-taurine-protein-water)
 - [고양이 사료 성분표 읽는 법](/blog/cat-food-label-protein-taurine-moisture)
 - [고양이 습식사료 꼭 필요할까?](/blog/cat-wet-food-water-intake-guide)

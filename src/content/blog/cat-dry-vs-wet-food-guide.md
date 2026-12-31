@@ -3,7 +3,7 @@ title: "고양이 건식·습식 사료 차이｜수분·열량·급여 방법 �
 metaTitle: "고양이 건식·습식 사료 차이 | 수분·열량·혼합 급여"
 description: "고양이 건식과 습식 사료의 수분, 열량, 보관, 기호성 차이와 혼합 급여 전 확인할 점을 비교합니다."
 pubDate: "2026-07-30"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 사료", "건식 사료", "습식 사료", "혼합 급여", "고양이 영양"]
 thumbnail: "/images/blog/cat-dry-vs-wet-food-guide/cat-dry-wet-thumbnail.png"
@@ -55,6 +55,8 @@ Cornell Feline Health Center는 일반적인 건식의 수분을 약 6~10%, 캔 
 건식 50g으로 이미 200kcal를 먹는 상태에서 습식 한 캔을 더하면 280kcal입니다. 양을 바꿀 때는 간식과 토핑도 포함하세요. 반대로 습식을 남겼다고 다음 끼니를 임의로 크게 제한하지 말고 실제 먹은 양을 기록합니다. 단위를 맞추는 법은 [고양이 사료 kcal 계산](/blog/cat-food-calorie-kcal-per-kg-guide/)에서 확인할 수 있습니다.
 
 혼합할 두 제품이 모두 고양이에게 맞는 완전균형식인지도 중요합니다. “참치 캔”이라는 이름은 주식의 증거가 아닙니다. 주식과 간식용의 차이는 [고양이 주식캔·간식캔 구별](/blog/cat-complete-and-balanced-wet-food-guide/)을 보세요. 처방식을 먹는 경우에는 다른 제품을 섞어도 되는지 담당 수의사에게 먼저 확인합니다.
+
+한 끼를 캔으로 바꿨는데 자동급식기의 예약이 그대로라면 기존 건사료가 추가로 나옵니다. 하루 일정을 아침부터 시간순으로 쓰고, 습식을 주는 시각 옆에 ‘대체한 건사료 열량’ 칸을 만들면 두 번 계산한 식사를 찾기 쉽습니다.
 
 ## 바꾸는 순서는 식욕을 보며 정합니다
 
@@ -113,6 +115,7 @@ Cornell Feline Health Center는 일반적인 건식의 수분을 약 6~10%, 캔 
 
 ## 함께 읽으면 좋은 글
 
+- [고양이 습식사료 데워 줘도 될까? 중탕·전자레인지와 온도 확인](/blog/cat-wet-food-warming-safety-guide/)
 - [고양이 사료 하루 급여량 계산](/blog/cat-daily-food-amount-calculation/)
 - [고양이 개봉 사료 보관법](/blog/cat-food-storage-after-opening/)
 - [고양이 자동급식기 분량 설정](/blog/cat-automatic-feeder-portion-setting/)

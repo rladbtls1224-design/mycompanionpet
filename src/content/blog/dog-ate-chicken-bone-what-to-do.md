@@ -3,7 +3,7 @@ title: "강아지가 닭뼈를 먹었을 때｜익힌 뼈·생뼈 확인과 대�
 metaTitle: "강아지 닭뼈 먹었을 때 | 증상·대처 순서"
 description: "강아지가 닭뼈를 삼켰다면 남은 뼈를 치우고 익힌 뼈·생뼈의 형태, 먹은 시각과 증상을 확인해 동물병원에 연락하세요. 억지 구토나 음식으로 밀어 넣기를 피해야 하는 이유도 정리합니다."
 pubDate: "2026-09-30"
-updatedDate: "2026-10-03"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 닭뼈", "닭뼈 삼킴", "강아지 이물 섭취", "익힌 뼈", "생닭뼈", "반려견 응급 대처"]
 thumbnail: "/images/blog/dog-ate-chicken-bone-what-to-do/dog-ate-chicken-bone-what-to-do-thumbnail.webp"
@@ -49,6 +49,8 @@ draft: false
 미국 식품의약국(FDA)은 뼈가 식도·위·장에 걸릴 수 있으며, 막힌 뒤의 증상이 곧바로 나타나지 않을 수 있다고 설명합니다. 따라서 처음 몇 분간 멀쩡해 보이는 것만으로 안전을 확인할 수는 없습니다. [FDA의 반려동물 위험 물품 안내](https://www.fda.gov/animal-veterinary/animal-health-literacy/potentially-dangerous-items-your-pet)
 
 ![익힌 닭뼈와 생닭뼈를 각각 분리해 놓고 형태를 확인하는 식탁](/images/blog/dog-ate-chicken-bone-what-to-do/chicken-bone-types.webp)
+
+닭 한 마리에서 뼈가 몇 개였는지 정확히 세지 못해도 병원에 먼저 전화하세요. ‘치킨 상자에 날개 뼈가 있었고 지금은 부러진 끝만 남았다’처럼 직접 본 사실과 보지 못한 부분을 나누어 설명하면 됩니다. 호흡이 힘들면 남은 뼈를 찾는 일보다 응급 이송이 우선입니다.
 
 ## 익힌 뼈와 생뼈, 무엇을 다르게 알려야 할까?
 

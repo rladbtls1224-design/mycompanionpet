@@ -3,7 +3,7 @@ title: "고양이 필수 영양소 총정리｜타우린·단백질·수분이 �
 metaTitle: "고양이 필수 영양소 6가지｜사료 고를 때 꼭 봐야 할 기준"
 description: "고양이 필수 영양소 6가지를 단백질, 타우린, 지방, 비타민, 미네랄, 수분 기준으로 정리하고 사료 선택 시 확인할 점을 설명합니다."
 pubDate: "2026-07-04"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 영양", "필수 영양소", "타우린", "단백질", "수분", "고양이 사료"]
 thumbnail: "/images/blog/cat-essential-nutrients-taurine-protein-water/cat-essential-nutrients-thumbnail.webp"
@@ -59,6 +59,8 @@ draft: false
 첫째, 고양이용 완전균형식인지 확인하세요. 둘째, 키튼용인지 성묘용인지, 전연령용인지 생애 단계를 봐야 합니다. 셋째, 건식과 습식의 차이를 이해해야 합니다. 수분 함량이 다르면 보증성분 숫자를 단순 비교하기 어렵습니다.
 
 넷째, 열량을 확인하세요. 특히 중성화 후나 실내 생활 위주의 고양이는 체중 증가가 쉬울 수 있습니다. 다섯째, 실제 몸 상태를 함께 봐야 합니다. 체중은 같아도 근육이 줄고 지방이 늘 수 있습니다. 여섯째, 기존 질환이나 처방식 여부를 확인하세요. 신장, 요로, 당뇨, 갑상샘 문제 등은 일반 사료 기준과 달라질 수 있습니다.
+
+사료를 공유하는 집에서는 봉지 앞의 고기 이름보다 대상 동물 표시를 먼저 찾으세요. [고양이가 개 사료를 반복해서 먹는 경우](/blog/cat-eating-dog-food-guide/)와 자기 주식을 충분히 먹고 다른 그릇을 잠깐 핥은 경우는 점검할 식사 기록이 다릅니다.
 
 ## 보호자가 자주 하는 오해
 
@@ -138,8 +140,9 @@ draft: false
 
 ## 함께 읽으면 좋은 글
 
+- [고양이 주식캔·간식캔 차이](/blog/cat-complete-and-balanced-wet-food-guide/)
+- [고양이 사료 조단백질 뜻: 단백질 함량만 보고 고르면 안 되는 이유](/blog/cat-food-crude-protein-meaning-beyond-percentage/)
+- [고양이 사료 성분표의 첫 번째 단서, 조단백질·타우린·수분 함량을 읽는 법](/blog/cat-food-label-protein-taurine-moisture/)
 - [고양이 사료, 나이별로 달라야 할까?｜키튼·성묘·노령묘 영양 기준](/blog/cat-food-by-age-kitten-adult-senior-nutrition)
 - [고양이 영양 기초](/cat-nutrition)
 - [사료 성분표 읽는 법](/food-label)
-- [고양이 여름 과일 간식 수박, 안전하게 주는 방법](/blog/cat-summer-fruit-watermelon-safe-feeding)
-- [고양이 여름 과일 간식 참외, 안전하게 주는 방법](/blog/cat-summer-fruit-korean-melon-safe-feeding)

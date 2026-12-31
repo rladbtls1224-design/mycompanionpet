@@ -3,7 +3,7 @@ title: "고양이 사료 칼로리 보는 법｜kcal/kg·캔당 열량 계산하
 metaTitle: "고양이 사료 칼로리 보는 법 | kcal/kg·캔 계산"
 description: "고양이 건사료의 kcal/kg과 습식 캔의 열량 표시를 같은 기준으로 바꾸고, 혼합 급여에서 열량을 중복 계산하지 않는 방법입니다."
 pubDate: "2026-08-07"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-31"
 category: "cat-nutrition"
 tags: ["고양이 사료 칼로리", "고양이 kcal/kg", "고양이 혼합 급여", "고양이 급여량"]
 thumbnail: "/images/blog/cat-food-calorie-kcal-per-kg-guide/cat-food-calorie-kcal-per-kg-guide-thumbnail.png"
@@ -44,6 +44,8 @@ draft: false
 | 합계 | 하루 전체 | 152 + 40 + 8 | 200kcal |
 
 반대로 습식 반 캔과 간식을 먼저 정했다면 `200 - 40 - 8 = 152kcal`가 건식 몫입니다. 이를 3.8kcal/g으로 나누면 건식은 40g이 됩니다. 하루 목표를 먼저 정하는 과정은 [고양이 하루 급여량 계산](/blog/cat-daily-food-amount-calculation/)에서 확인하고, 감량이 목적이면 수의사와 목표부터 상의하세요.
+
+85 g짜리 캔 한 개가 68 kcal라면 저울로 덜어 낸 25 g은 균일하게 섞였을 때 약 20 kcal입니다. 국물만 핥고 덩어리를 남긴 경우에는 이 비례식이 정확하지 않습니다. 남은 모양도 사진에 담아 두세요.
 
 ## 혼합 급여에서 두 번 계산하기 쉬운 항목
 

@@ -3,7 +3,7 @@ title: "강아지 바나나 먹어도 될까? 당분·껍질·급여량 기준"
 metaTitle: "강아지 바나나 급여법 | 당분·껍질·급여량"
 description: "강아지에게 바나나를 줄 때 껍질을 제거해야 하는 이유, 체중 관리 중 확인할 당분과 열량, 소형견 기준의 조각 크기와 처음 급여한 뒤 변 상태를 보는 법을 설명합니다."
 pubDate: "2026-07-23"
-updatedDate: "2026-07-23"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 바나나", "강아지 과일", "강아지 간식", "바나나 껍질", "강아지 급여량", "강아지 영양"]
 thumbnail: "/images/blog/can-dogs-eat-bananas/can-dogs-eat-bananas-thumbnail.webp"
@@ -59,6 +59,8 @@ VCA Animal Hospitals의 반려견 과일·채소 간식 자료에는 바나나�
 ![껍질을 따로 치우고 바나나를 얇은 반달과 작은 조각으로 준비하는 과정](/images/blog/can-dogs-eat-bananas/dog-banana-size-preparation.webp)
 
 바나나를 으깨면 조각을 삼킬 위험은 줄일 수 있지만 양을 가늠하기 어려워집니다. 숟가락째 주기보다 끝부분에 아주 조금 묻히거나 한 번 분량을 먼저 덜어 주세요. 냉동 바나나는 단단한 덩어리째 주지 말고, 사용할 경우 완전히 해동해 작은 조각으로 준비합니다.
+
+바나나를 으깨 장난감에 바를 때 [땅콩버터](/blog/can-dogs-eat-peanut-butter/)를 함께 썼다면 두 재료를 각각 기록하세요. 장난감 하나를 ‘간식 한 개’로만 적으면 안에 채운 양이 달라져도 알아차리기 어렵습니다. 땅콩버터에 자일리톨이 의심되면 즉시 진료를 받으세요.
 
 ## 급여량은 체중표보다 전체 간식 열량으로 판단하세요
 
@@ -168,6 +170,7 @@ VCA Animal Hospitals의 반려견 과일·채소 간식 자료에는 바나나�
 
 ## 함께 읽으면 좋은 글
 
+- [강아지 귤 먹어도 될까? 과육 급여량과 껍질·씨 주의](/blog/can-dogs-eat-tangerines/)
 - [강아지 사과 먹어도 될까? 씨와 심 제거가 먼저입니다](/blog/can-dogs-eat-apples/)
 - [강아지 블루베리 먹어도 될까? 항산화보다 중요한 급여량 기준](/blog/can-dogs-eat-blueberries/)
 - [강아지 간식 하루 얼마나 줘야 할까? 10% 기준으로 계산하는 법](/blog/dog-treat-calorie-ten-percent-rule/)

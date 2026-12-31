@@ -3,7 +3,7 @@ title: "강아지 하루 물 섭취량 계산법: 체중별 수분량과 부족 
 metaTitle: "강아지 하루 물 섭취량 계산법 | 체중별 수분량 기준"
 description: "강아지 하루 물 섭취량을 체중별로 계산하는 방법과 물 부족 신호, 물을 덜 마실 때 보호자가 확인할 점을 정리했습니다."
 pubDate: "2026-07-07"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 물 섭취량", "강아지 수분", "강아지 음수량", "강아지 물 부족", "강아지 영양"]
 thumbnail: "/images/blog/dog-daily-water-intake/dog-daily-water-intake-thumbnail.webp"
@@ -49,6 +49,8 @@ draft: false
 중요한 것은 하루 숫자 하나보다 **평소 패턴**입니다. 내 강아지가 보통 어느 정도 마시는지 3~7일 정도 기록해두면, 갑작스러운 변화를 알아차리기 쉬워집니다.
 
 ![물그릇과 계량컵으로 강아지 음수량을 확인하는 장면](/images/blog/dog-daily-water-intake/dog-daily-water-intake-measuring.webp)
+
+산책에 물 500 mL를 가져가서 250 mL가 남았더라도 그릇을 헹구는 데 100 mL를 썼다면 마셨을 수 있는 양은 최대 150 mL입니다. 바닥에 쏟은 물은 별도 표시하세요. [오이](/blog/can-dogs-eat-cucumber/) 같은 간식도 물병에서 마신 양과 구별합니다.
 
 ## 물 섭취량이 달라지는 이유
 

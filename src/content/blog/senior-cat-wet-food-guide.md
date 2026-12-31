@@ -3,7 +3,7 @@ title: "노령묘에게 습식사료가 더 좋을까? 수분과 씹기 편의 �
 metaTitle: "노령묘 습식사료 선택 | 수분, 치아, 기호성, 상담 신호"
 description: "노령묘에게 습식사료를 고려할 때 수분 섭취, 씹기 편의, 기호성, 기존 질환과 상담 신호를 함께 보는 기준을 정리합니다."
 pubDate: "2026-07-18"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "노령묘", "노령묘 습식사료", "고양이 습식", "고양이 수분", "고양이 영양"]
 thumbnail: "/images/blog/senior-cat-wet-food-guide/senior-cat-wet-food-guide-thumbnail.webp"
@@ -42,6 +42,8 @@ draft: false
 하지만 습식사료를 잘 먹는다고 해서 치아 문제가 사라지는 것은 아닙니다. 입냄새, 침 흘림, 입 주변을 만지는 행동, 식사 중 통증처럼 보이는 모습이 있다면 사료 형태를 바꾸는 것보다 진료가 우선일 수 있습니다. 노령묘가 먹기 편한 형태를 찾는 것과 입안 문제를 확인하는 것은 함께 진행되어야 합니다.
 
 ![노령묘 앞에 습식사료와 건식사료, 물그릇이 나란히 놓인 수분과 씹기 편의 비교 장면](/images/blog/senior-cat-wet-food-guide/senior-cat-wet-food-serving.webp)
+
+파우치의 소스만 핥고 건더기를 남겼다면 국물을 더 붓기 전에 남은 질감과 먹을 때의 자세를 기록하세요. [조금 덜어 온도를 조절한 경우](/blog/cat-wet-food-warming-safety-guide/)에도 씹다가 떨어뜨리거나 입을 불편해하면 식감 탓으로 넘기지 말고 진료받으세요.
 
 ## 종합영양식인지 확인하기
 

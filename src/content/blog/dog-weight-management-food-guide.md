@@ -3,7 +3,7 @@ title: "강아지 다이어트 사료, 어떻게 고를까? 열량·단백질·�
 metaTitle: "강아지 다이어트 사료 고르는 법 | 열량·급여량 기준"
 description: "강아지 체중 관리를 위한 사료를 고를 때 열량, 단백질, 간식, 급여량과 체형 변화를 함께 확인하는 방법입니다."
 pubDate: "2026-07-31"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "체중 관리", "다이어트 사료", "사료 열량", "강아지 영양", "사료 급여량"]
 thumbnail: "/images/blog/dog-weight-management-food-guide/dog-weight-management-thumbnail.png"
@@ -64,6 +64,8 @@ AAHA는 저울 계량, 다른 반려동물의 음식 접근 관리, 하루분 �
 
 식단 변경이 정해지면 제품명·열량·하루 총 g·식사 횟수·허용한 추가 음식·재평가일을 한 장에 적어 둡니다. 새로운 목표를 매일 바꾸지 말고 수의사가 정한 관찰 간격에 맞춰 체중과 체형, 활력, 배변을 확인하세요. 숫자가 기대만큼 변하지 않을 때는 먼저 실제 섭취가 기록과 같은지 점검하고 조정량을 상담합니다.
 
+체중이 그대로라면 사료를 더 덜기 전에 주말 기록을 평일과 비교해 보세요. 평일에는 없던 장거리 산책 보상, 카페 간식, [덴탈껌](/blog/dog-dental-chew-daily-amount-guide/)이 같은 날 겹쳤는지 보면 주간 합계가 달라진 이유를 찾는 데 도움이 됩니다.
+
 ## 실제 상황별 예시
 
 ### 부모님과 아이가 각각 간식을 주는 집
@@ -115,6 +117,8 @@ AAHA는 저울 계량, 다른 반려동물의 음식 접근 관리, 하루분 �
 근육·골격·동반 질환을 먼저 평가해야 합니다. 나이와 체중만으로 감량량을 정하지 말고 먹는 상태와 체형을 함께 상담하세요.
 
 ## 참고 자료
+
+[오하이오주립대 동물병원의 열량 추정 안내](https://vmc.vet.osu.edu/services/companion-animal-nutrition-support-service)에서 체중 유지 계산값의 개인차를 설명합니다. 감량을 위한 목표 열량은 유지 열량 계산값을 그대로 쓰지 말고 수의사와 정하세요.
 
 - [AAHA — Weight Reduction in the Obese Pet](https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/weight-reduction-in-the-obese-pet/): 목표와 개별 상태에 맞춘 감량 계획
 - [AAHA — Use of Therapeutic Diets Designed to Promote Weight Loss](https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/use-of-therapeutic-diets-designed-to-promote-weight-loss/): 열량 제한 중 영양소 공급과 치료용 감량 식단

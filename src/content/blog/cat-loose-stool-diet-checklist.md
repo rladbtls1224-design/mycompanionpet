@@ -3,7 +3,7 @@ title: "고양이 변이 묽을 때, 사료를 바꿔도 될까? 식단 기록�
 metaTitle: "고양이 묽은 변 식단 점검 | 사료 변경·상담 기준"
 description: "고양이 변이 묽을 때 최근 사료 전환, 간식, 물 섭취, 배변 횟수를 기록하고 성급한 사료 변경을 피하면서 진료 상담이 필요한 신호를 확인하는 체크리스트입니다."
 pubDate: "2026-08-16"
-updatedDate: "2026-08-16"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 묽은 변", "고양이 설사", "고양이 사료", "고양이 식단", "사료 전환", "고양이 배변", "고양이 영양"]
 thumbnail: "/images/blog/cat-loose-stool-diet-checklist/cat-loose-stool-diet-checklist-thumbnail.webp"
@@ -17,7 +17,7 @@ Cornell Feline Health Center는 고양이의 설사가 하루나 이틀 넘게 �
 
 ![고양이 사료와 간식, 배변 기록장을 정리하며 변 상태를 확인하는 보호자](/images/blog/cat-loose-stool-diet-checklist/cat-loose-stool-diet-checklist-thumbnail.webp)
 
-## 먼저 보는 24시간 체크리스트
+## 묽은 변을 발견했을 때 바로 확인할 항목
 
 | 확인할 점 | 기록할 내용 | 바로 상담할 신호 |
 | --- | --- | --- |
@@ -40,6 +40,8 @@ Cornell Feline Health Center는 고양이의 설사가 하루나 이틀 넘게 �
 5. 실·끈·포장지·식물·사람 약품 등에 접근했을 가능성
 
 ![한 끼 사료량과 간식 봉투를 따로 정리하고 고양이의 배변 변화를 기록하는 모습](/images/blog/cat-loose-stool-diet-checklist/cat-loose-stool-diet-checklist-food-record.webp)
+
+다묘 가정에서 같은 시간에 정상 변과 묽은 변을 발견했다면 한 마리가 두 번 배변했다고 기록하지 마세요. ‘오전 7시, 거실 화장실, 개체 미확인’처럼 시작하고 각 고양이의 식욕과 구토 여부를 따로 적으면 병원에서 경과를 해석하기 쉽습니다.
 
 ## 갑작스러운 사료 변경은 왜 피해야 하나요?
 

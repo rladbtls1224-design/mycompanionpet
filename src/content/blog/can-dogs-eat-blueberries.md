@@ -3,7 +3,7 @@ title: "강아지 블루베리 먹어도 될까? 항산화보다 중요한 급�
 metaTitle: "강아지 블루베리 급여법 | 적정량, 냉동 블루베리, 설사 주의"
 description: "강아지에게 블루베리를 줘도 되는지, 생블루베리와 냉동 블루베리 급여량, 과식과 설사 주의점을 정리했습니다."
 pubDate: "2026-07-08"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 블루베리", "강아지 과일", "강아지 간식", "냉동 블루베리", "강아지 영양"]
 thumbnail: "/images/blog/can-dogs-eat-blueberries/can-dogs-eat-blueberries-thumbnail.webp"
@@ -34,6 +34,8 @@ draft: false
 블루베리는 크기가 작아 훈련 보상으로 쓰기 편하지만, 소형견이나 급하게 먹는 강아지에게는 목에 걸릴 수 있습니다. 처음에는 한 알을 그대로 주기보다 반으로 잘라 주거나 손으로 눌러 살짝 부드럽게 만들어 주세요. 냉동 블루베리는 딱딱한 상태로 급여하지 말고 잠시 해동해 차갑지만 단단하지 않은 정도로 준비하는 것이 좋습니다.
 
 블루베리를 씻을 때는 흐르는 물에 충분히 헹구고, 상한 알이나 물러진 알은 제거하세요. 잼, 청, 시럽, 블루베리 요거트, 머핀, 케이크처럼 사람용 가공식품은 강아지에게 권장하지 않습니다. 설탕, 유제품, 지방, 첨가물이 들어갈 수 있기 때문입니다.
+
+산책 가방에 블루베리와 건포도를 함께 넣은 경우에는 바닥에 떨어진 열매의 색만으로 구분하지 마세요. [건포도를 먹었을 가능성](/blog/dog-grape-ingestion-emergency-guide/)이 조금이라도 있다면 봉지와 남은 열매를 챙기고 바로 동물병원에 연락하세요.
 
 ## 급여량은 얼마나 될까?
 
@@ -122,12 +124,15 @@ A. 이 글은 블루베리를 질병 예방용 정량 식품으로 권하지 않
 
 ## 참고 자료
 
+[미국켄넬클럽의 블루베리 안내](https://www.akc.org/expert-advice/nutrition/can-dogs-eat-blueberries/)는 블루베리를 가끔 주는 간식으로 설명합니다. 과일의 영양 성분만 보고 매일 주는 양을 정할 수는 없습니다.
+
 - [VCA — Using Food and Treats for Training Dogs](https://vcahospitals.com/know-your-pet/using-food-and-treats-for-training-dogs) — 무양념 블루베리의 간식 활용과 전체 간식 열량 관리.
 
 자료 확인일: 2026년 10월 26일.
 
 ## 함께 보면 좋은 글
 
+- [강아지 귤 먹어도 될까? 과육 급여량과 껍질·씨 주의](/blog/can-dogs-eat-tangerines/)
 - [강아지 여름 과일 간식 수박, 안전하게 주는 방법](/blog/dog-summer-fruit-watermelon-safe-feeding)
 - [강아지에게 복숭아를 줘도 될까?](/blog/can-dogs-eat-peaches)
 - [강아지 간식 하루 얼마나 줘야 할까?](/blog/dog-treat-calorie-ten-percent-rule)

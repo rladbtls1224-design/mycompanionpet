@@ -3,7 +3,7 @@ title: "강아지 곡물프리 사료가 더 좋을까? 알레르기 오해와 �
 metaTitle: "강아지 곡물프리 사료 | 알레르기·DCM 쟁점"
 description: "강아지 곡물프리 사료가 더 좋은지 판단할 때 알레르기 진단, 콩류 원료, 영양 적합성과 제조사 정보를 함께 확인하세요. FDA의 DCM 안내에서 확인된 내용과 미확정 사항, 사료 교체 전 상담 기준을 정리합니다."
 pubDate: "2026-10-08"
-updatedDate: "2026-10-08"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "곡물프리 사료", "그레인프리", "사료 알레르기", "DCM", "완전균형식", "사료 선택"]
 thumbnail: "/images/blog/dog-grain-free-food-guide/dog-grain-free-food-guide-thumbnail.webp"
@@ -51,6 +51,8 @@ draft: false
 [Merck Veterinary Manual의 음식 알레르기 안내](https://www.merckvetmanual.com/integumentary-system/food-allergy/cutaneous-food-allergy-in-animals)는 제한 식단 시험과 이후 통제된 재급여를 통한 확인을 설명합니다. 이런 과정은 수의사가 계획해야 합니다. 일반 판매 곡물프리 사료를 여러 종류 바꿔 먹이는 행동과 진단을 위한 식단 시험은 다릅니다.
 
 수의사가 가수분해 단백질 식단을 제안한다면 이는 단백질을 잘게 나눈 식단을 뜻합니다. 새로운 단백질원을 선택하는 방식 등도 개별 섭취 이력에 따라 달라질 수 있습니다. 시험 기간에는 사료 외 간식과 향이 나는 약·보조제도 계획에 포함되는지 확인하세요. 상담 준비 방법은 [강아지 사료 알레르기 의심 시 기록할 사항](/blog/dog-food-allergy-symptom-record-guide/)에서 확인할 수 있습니다.
+
+‘그레인프리로 바꾸니 좋아졌다’는 기록을 해석하려면 두 포장의 단백질 원료와 지방 함량도 함께 비교하세요. 닭고기에서 생선으로 바뀌고 간식도 끊었다면 어느 한 가지 변화가 원인이었다고 구분하기 어렵습니다.
 
 ## FDA의 DCM 안내: 확인된 신호와 아직 모르는 것
 

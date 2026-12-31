@@ -3,7 +3,7 @@ title: "고양이 단호박 먹어도 될까? 소화에 부담 없는 급여법"
 metaTitle: "고양이 단호박 급여법 | 익히는 법, 급여량, 설사 주의"
 description: "고양이에게 단호박을 줘도 되는지, 익힌 단호박 급여량과 껍질·씨 제거, 설사와 구토 주의점을 정리했습니다."
 pubDate: "2026-07-08"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 단호박", "고양이 간식", "고양이 식이섬유", "고양이 급여량", "고양이 영양"]
 thumbnail: "/images/blog/can-cats-eat-kabocha-squash/can-cats-eat-kabocha-squash-thumbnail.webp"
@@ -28,6 +28,8 @@ draft: false
 고양이는 육식 성향이 강한 동물입니다. 그래서 단호박처럼 탄수화물과 식이섬유가 있는 식품은 “영양 보충”이라는 생각보다 “가끔 맛보는 소량 간식”으로 접근하는 편이 안전합니다. 특히 단호박을 많이 주면 사료 섭취량이 줄거나 변 상태가 바뀔 수 있습니다.
 
 ![익힌 단호박 큐브와 고양이 식기를 함께 둔 급여 준비 장면](/images/blog/can-cats-eat-kabocha-squash/can-cats-eat-kabocha-squash-thumbnail.webp)
+
+단호박을 찾게 된 이유가 화장실에서 힘주는 행동이라면 먼저 소변이 나왔는지 확인하세요. [변비처럼 보이는 행동](/blog/cat-constipation-diet-water-fiber-guide/)과 배뇨 곤란은 구분하기 어렵습니다. 여러 번 시도해도 소변이 거의 없으면 단호박을 준비할 시간이 아니라 즉시 응급 진료가 필요한 상황입니다.
 
 ## 왜 익혀서 줘야 할까?
 

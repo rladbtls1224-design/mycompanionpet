@@ -3,7 +3,7 @@ title: "고양이가 초콜릿을 먹었을 때｜카카오 함량 확인과 대
 metaTitle: "고양이 초콜릿 먹었을 때 | 종류·양 확인과 대처"
 description: "고양이가 초콜릿이나 코코아가 든 디저트를 먹었을 때 종류와 카카오 함량, 섭취량·시각을 확인하고 수의사에게 전달할 정보와 집에서 피해야 할 대처를 안내합니다."
 pubDate: "2026-09-22"
-updatedDate: "2026-09-22"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 영양", "고양이 초콜릿", "초콜릿 중독", "고양이 응급 대처", "반려묘 식품 안전", "고양이 금지 음식"]
 thumbnail: "/images/blog/cat-chocolate-ingestion-emergency-guide/cat-chocolate-ingestion-emergency-guide-thumbnail.webp"
@@ -45,6 +45,8 @@ draft: false
 포장에 적힌 카카오 퍼센트는 중요한 단서지만 그것만으로 정확한 독성량을 계산할 수는 없습니다. 제품별 성분 차이, 고양이 체중과 건강 상태, 실제 섭취량이 모두 평가에 영향을 줍니다. 온라인 계산기 대부분은 강아지를 기준으로 하므로 고양이에게 그대로 적용해 병원 연락을 생략하지 마세요.
 
 ![코코아 가루와 다크·밀크초콜릿, 초콜릿 크림을 고양이에게서 분리해 비교한 모습](/images/blog/cat-chocolate-ingestion-emergency-guide/cat-chocolate-product-types.webp)
+
+초콜릿이 든 커피 음료라면 카카오뿐 아니라 [커피의 카페인](/blog/cat-caffeine-ingestion-emergency-guide/)에도 노출됐을 수 있습니다. 전화할 때 ‘초콜릿 조금’이라고만 하지 말고 음료 이름과 추가한 샷, 토핑을 함께 말하세요. 매장 레시피를 찾느라 응급 상담을 미루지 마세요.
 
 ## 먹은 직후 보호자가 할 일 6단계
 

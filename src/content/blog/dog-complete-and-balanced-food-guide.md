@@ -3,7 +3,7 @@ title: "강아지 사료 완전균형식이란? 주식·간식·보조식 구분
 metaTitle: "강아지 사료 완전균형식 뜻 | 주식·간식 구분"
 description: "강아지 사료 포장의 영양 적합성 문구를 확인해 주식, 간식, 보조식을 구분하고 생활 단계에 맞는 급여 기준을 점검합니다."
 pubDate: "2026-08-09"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "dog-nutrition"
 tags: ["강아지 완전균형식","강아지 주식","강아지 간식","사료 라벨"]
 thumbnail: "/images/blog/dog-complete-and-balanced-food-guide/dog-complete-and-balanced-food-guide-thumbnail.png"
@@ -50,6 +50,8 @@ draft: false
 완전균형식으로 확인된 사료도, 그것을 조금만 먹고 나머지를 간식으로 채우면 처음 설계된 식단과 달라집니다. AAHA의 건강한 적정 체중 반려동물 급여 지침은 하루 열량의 90% 이상을 완전균형식에서, 간식 등은 10% 이내에서 공급하는 방향을 제시합니다. 이 비율은 ‘간식을 그만큼 먹여야 한다’는 뜻이 아니며 질환이나 식이 시험 중에는 별도 지침이 필요합니다. [AAHA 건강한 체중의 급여 계획](https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/feeding-plans-for-healthy-appropriate-weight-cats-and-dogs/)
 
 계산법을 이해하기 위해 하루 목표를 **400kcal로 정해 둔 가상 사례**를 보겠습니다. 간식 등 추가 음식의 몫은 40kcal 이내, 주식 몫은 적어도 360kcal가 됩니다. 사료가 3.6kcal/g이라면 주식 360kcal는 100g입니다. 이 400kcal는 특정 체중 강아지에게 제시하는 권장량이 아닙니다. 실제 목표와 간식 제한은 체형·활동·건강 상태에 맞춰 정해야 합니다. 토핑을 더할 때도 [강아지 토핑 급여 가이드](/blog/dog-food-topping-guide/)처럼 열량에 포함하세요.
+
+같은 회사 제품이라도 퍼피용 건사료와 보조 급여용 파우치는 역할이 다를 수 있습니다. 파우치가 무료로 들어 있었다면 함께 주면 되는 한 끼 세트인지, 별도 간식인지 각각의 뒷면을 읽어 보세요. [임신·수유기](/blog/dog-pregnancy-lactation-feeding-guide/)에는 번식기 적합성도 확인해야 합니다.
 
 ## 보호자가 자주 헷갈리는 세 가지
 

@@ -3,7 +3,7 @@ title: "중성화한 고양이 사료량, 줄여도 될까? 체중 기록과 조
 metaTitle: "중성화 고양이 사료량 | 체중·열량 조절 기준"
 description: "고양이 중성화 뒤 사료량을 일률적으로 줄이지 않고 현재 섭취량, 간식, 활동량, 체형과 체중 기록을 바탕으로 단계적으로 조절하는 방법을 안내합니다."
 pubDate: "2026-08-15"
-updatedDate: "2026-08-15"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "중성화 고양이", "고양이 사료량", "고양이 체중 관리", "고양이 체형", "고양이 간식", "고양이 급여량", "고양이 영양"]
 thumbnail: "/images/blog/neutered-cat-food-amount-adjustment/neutered-cat-food-amount-adjustment-thumbnail.webp"
@@ -70,6 +70,8 @@ Cornell Feline Health Center도 고양이마다 건강한 체중을 유지하는
 단순히 사료만 줄이는 것보다, 고양이가 좋아하는 방식의 짧은 놀이를 생활에 넣고 식사 시간을 규칙적으로 잡는 것이 체중 관리에 도움이 될 수 있습니다. 자동급식기는 편리하지만 1회분이 실제로 몇 g인지 기기마다 다르므로, 설정값만 믿지 말고 직접 받아 재어 보세요. 다묘가정이라면 다른 고양이의 그릇을 먹는지부터 분리해 확인해야 합니다.
 
 ![조용한 실내에서 낚싯대 장난감으로 짧게 놀아 준 뒤 사료량을 기록하는 보호자와 고양이](/images/blog/neutered-cat-food-amount-adjustment/neutered-cat-food-amount-adjustment-activity.webp)
+
+중성화 전후의 기록을 비교할 때 급식기 설정 숫자만 확인하면 사료 교체를 놓칠 수 있습니다. 같은 5칸이라도 새 알갱이가 더 무거우면 열량이 늘 수 있으니 [실제 배출량](/blog/cat-automatic-feeder-portion-setting/)과 새 사료의 kcal/kg을 함께 적으세요.
 
 ## 중성화 전용 사료로 꼭 바꿔야 할까?
 

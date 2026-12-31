@@ -3,7 +3,7 @@ title: "고양이 바나나 먹어도 될까? 단맛 간식으로 줄 때 주의
 metaTitle: "고양이 바나나 급여법 | 적정량, 껍질, 설사 주의"
 description: "고양이에게 바나나를 줘도 되는지, 소량 급여 기준과 껍질·당분·설사 주의점을 보호자 눈높이로 정리했습니다."
 pubDate: "2026-07-08"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 바나나", "고양이 과일", "고양이 간식", "고양이 급여량", "고양이 영양"]
 thumbnail: "/images/blog/can-cats-eat-bananas/can-cats-eat-bananas-thumbnail.webp"
@@ -28,6 +28,8 @@ draft: false
 고양이는 육식 성향이 강한 동물이라 단맛이 있는 과일을 영양 공급원으로 볼 필요가 없습니다. 바나나는 당분과 탄수화물이 있는 식품이므로, 고양이에게는 “먹어도 되는 경우가 있는 음식”이지 “먹이면 좋은 음식”으로 보는 것은 조심해야 합니다.
 
 ![얇게 자른 바나나 한두 조각과 고양이 간식 접시를 둔 장면](/images/blog/can-cats-eat-bananas/can-cats-eat-bananas-thumbnail.webp)
+
+**바나나 한 입과 바나나빵 한 입은 따로 판단합니다.** 빵에서 갈색 알갱이가 보이고 초콜릿인지 확실하지 않다면 바나나의 양을 재기보다 바로 동물병원에 연락하세요. [초콜릿 제품에서 확인할 단서](/blog/cat-chocolate-ingestion-emergency-guide/)는 포장이나 주문 내역에서 찾을 수 있습니다.
 
 ## 바나나를 줄 때 가장 중요한 기준
 

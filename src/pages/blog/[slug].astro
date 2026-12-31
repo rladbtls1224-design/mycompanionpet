@@ -22,8 +22,14 @@ const sameCategoryPosts = posts.filter((item) => {
   if (item.slug === post.slug) return false;
   return getPostCategories(item).some((category) => categories.includes(category));
 });
-const fallbackPosts = posts.filter((item) => item.slug !== post.slug);
-const relatedPosts = (sameCategoryPosts.length > 0 ? sameCategoryPosts : fallbackPosts).slice(0, 3);
+// Prefer the author's own references and reciprocal links over publication order.
+const linked = new Set(Array.from(post.content.rendered.matchAll(/href="\/blog\/([a-z0-9-]+)\/?"/g), match => match[1]));
+const sharedTopic = categories.some((name) => name === "반려동물 영양" || name === "사료 선택과 관리");
+const candidates = sharedTopic ? posts.filter(item => item.slug !== post.slug && linked.has(item.slug)) : sameCategoryPosts;
+const relatedPosts = candidates.map(item => ({
+  item,
+  score: (linked.has(item.slug) ? 2 : 0) + (item.content.rendered.includes(`href="/blog/${post.slug}/"`) ? 1 : 0),
+})).filter(entry => entry.score > 0).sort((a, b) => b.score - a.score).slice(0, 3).map(entry => entry.item);
 ---
 
 <BlogLayout post={post} relatedPosts={relatedPosts} />

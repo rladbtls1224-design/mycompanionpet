@@ -3,7 +3,7 @@ title: "고양이 헤어볼 사료, 언제 필요할까? 식이섬유와 수분 
 metaTitle: "고양이 헤어볼 사료 선택 기준 | 식이섬유, 수분, 상담 신호"
 description: "고양이 헤어볼 사료가 언제 필요한지, 식이섬유와 수분 관리, 잦은 구토 시 상담이 필요한 신호를 정리했습니다."
 pubDate: "2026-07-08"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 헤어볼", "헤어볼 사료", "고양이 식이섬유", "고양이 수분", "고양이 영양"]
 thumbnail: "/images/blog/cat-hairball-food-fiber-water-guide/cat-hairball-food-fiber-water-guide-thumbnail.webp"
@@ -48,6 +48,8 @@ draft: false
 첫 번째는 빗질입니다. 특히 장모종, 털갈이 시기, 그루밍이 많은 고양이는 보호자가 빗질로 빠진 털을 줄여주는 것이 도움이 됩니다. 사료만 바꾸고 빗질을 하지 않으면 삼키는 털의 양이 계속 많을 수 있습니다.
 
 두 번째는 구토 빈도입니다. 아주 가끔 털뭉치를 토하는 것과, 매주 또는 며칠마다 반복해서 토하는 것은 다르게 봐야 합니다. 구토에 털이 조금 섞여 있다고 해서 원인이 반드시 헤어볼이라고 단정할 수는 없습니다. 식욕 저하, 체중 감소, 설사, 변비, 무기력, 피가 섞인 구토가 보이면 수의사 상담이 필요합니다.
+
+바닥에서 발견한 털뭉치만 세면 헛구역질을 하고 아무것도 나오지 않은 날이 빠집니다. ‘털이 나온 날’, ‘사료를 뱉은 날’, ‘기침처럼 소리만 난 날’을 나눠 적으세요. [식사 직후 뱉는 행동](/blog/cat-eating-too-fast-regurgitation-guide/)이 반복되면 기록을 가지고 진료받으세요.
 
 ## 사료 전환은 천천히
 
@@ -125,6 +127,7 @@ A. 제품을 한꺼번에 추가하면 반응을 구분하기 어렵습니다. �
 
 ## 함께 보면 좋은 글
 
+- [고양이 변이 묽을 때, 사료를 바꿔도 될까? 식단 기록과 상담 기준](/blog/cat-loose-stool-diet-checklist/)
 - [고양이 하루 물 섭취량 계산법](/blog/cat-daily-water-intake)
 - [고양이 습식사료 꼭 필요할까?](/blog/cat-wet-food-water-intake-guide)
 - [고양이 사료 성분표의 첫 번째 단서](/blog/cat-food-label-protein-taurine-moisture)

@@ -2,7 +2,7 @@
 title: "고양이 사료, 나이별로 달라야 할까?｜키튼·성묘·노령묘 영양 기준"
 description: "kg만 보고 고양이 사료를 고르면 놓치는 것들을 키튼, 성묘, 노령묘의 생애 단계와 영양 기준 중심으로 정리했습니다."
 pubDate: "2026-07-03"
-updatedDate: "2026-12-19"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 사료", "고양이 영양", "키튼 사료", "성묘 사료", "노령묘 사료", "생애 단계"]
 thumbnail: "/images/blog/cat-food-by-age-kitten-adult-senior-nutrition/kg-only-cat-food-thumbnail-v2.webp"
@@ -75,6 +75,8 @@ FDA의 반려동물 식품 안내에서는 "complete and balanced" 표시가 있
 | 질환 가능성 | 체중 변화, 식욕 변화, 물 섭취 증가는 단순 사료 문제가 아닐 수 있음 |
 
 예를 들어 5kg 고양이라고 해서 모두 같은 사료와 같은 양이 맞는 것은 아닙니다. 5kg인데 허리선이 뚜렷하고 근육이 좋은 고양이와, 같은 5kg이지만 배가 많이 처지고 활동량이 적은 고양이는 급여 전략이 달라질 수 있습니다. 또한 5kg 노령묘가 최근 4.5kg으로 줄었다면, 다이어트 성공이 아니라 건강 문제 신호일 수도 있습니다.
+
+같은 3 kg이라도 한쪽은 체중이 늘고 있는 어린 고양이, 다른 쪽은 원래 4 kg이었다가 줄어든 노령묘일 수 있습니다. 전자는 [성묘식 전환 시점](/blog/kitten-to-adult-cat-food-transition/)을 확인하고, 후자는 사료의 연령 표시를 바꾸기 전에 체중이 줄어든 기간과 식사량을 가지고 진료를 받으세요.
 
 ## 사료 라벨에서 꼭 볼 부분
 
@@ -174,8 +176,7 @@ kg 숫자는 같거나 조금 늘었을 뿐인데 허리선이 사라지고 활�
 
 ## 함께 읽으면 좋은 글
 
+- [새끼 고양이 이유식은 언제 시작할까? 분유에서 주식으로 전환하기](/blog/kitten-weaning-formula-to-food-guide/)
+- [노령묘에게 습식사료가 더 좋을까? 수분과 씹기 편의 기준](/blog/senior-cat-wet-food-guide/)
 - [고양이 영양 기초](/cat-nutrition)
 - [사료 성분표 읽는 법](/food-label)
-- [고양이 여름 과일 간식 수박, 안전하게 주는 방법](/blog/cat-summer-fruit-watermelon-safe-feeding)
-- [고양이 여름 과일 간식 참외, 안전하게 주는 방법](/blog/cat-summer-fruit-korean-melon-safe-feeding)
-- [고양이에게 복숭아를 줘도 될까? 씨와 껍질 주의점](/blog/can-cats-eat-peaches)

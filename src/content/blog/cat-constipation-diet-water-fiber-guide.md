@@ -3,13 +3,15 @@ title: "고양이 변비에 식단이 중요할까? 수분과 식이섬유를 �
 metaTitle: "고양이 변비 식단 관리 | 수분, 식이섬유, 상담 신호"
 description: "고양이 변비가 의심될 때 식단에서 확인할 수 있는 수분, 식이섬유, 습식 병행과 수의사 상담이 필요한 신호를 정리합니다."
 pubDate: "2026-07-16"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 변비", "고양이 식단", "고양이 수분", "고양이 식이섬유", "고양이 영양"]
 thumbnail: "/images/blog/cat-constipation-diet-water-fiber-guide/cat-constipation-diet-water-fiber-guide-thumbnail.webp"
 slug: "cat-constipation-diet-water-fiber-guide"
 draft: false
 ---
+
+**화장실에서 자꾸 힘주는데 소변 덩어리가 없다면 즉시 응급 진료를 받으세요.** 대변이 나오는지 더 기다리거나 섬유질을 먹여 볼 상황이 아닙니다. [코넬대의 고양이 하부요로 질환 안내](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease)에서 소변길이 막혔을 때의 위험 신호를 확인할 수 있습니다.
 
 ## 한눈에 보기
 

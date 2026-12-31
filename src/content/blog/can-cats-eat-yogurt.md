@@ -3,7 +3,7 @@ title: "고양이 요거트 먹어도 될까? 무가당이어도 조심해야 �
 metaTitle: "고양이 요거트 급여 주의 | 무가당, 락토스, 설사"
 description: "고양이에게 무가당 요거트를 줘도 되는지, 락토스 민감성·당류·설사 가능성을 기준으로 안전하게 설명합니다."
 pubDate: "2026-07-14"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 요거트", "고양이 유제품", "고양이 간식", "고양이 설사", "고양이 영양"]
 thumbnail: "/images/blog/can-cats-eat-yogurt/can-cats-eat-yogurt-thumbnail.webp"
@@ -38,6 +38,8 @@ draft: false
 세 번째 이유는 식습관입니다. 요거트처럼 부드럽고 향이 있는 음식을 자주 주면 사료를 덜 먹거나, 보호자가 먹는 음식에 더 강하게 관심을 보일 수 있습니다. 간식은 고양이의 주식 섭취를 방해하지 않아야 합니다.
 
 ![고양이용으로 적합한지 확인하기 위해 무가당 요거트 소량과 라벨 없는 그릇을 나눠 놓은 장면](/images/blog/can-cats-eat-yogurt/cat-yogurt-small-serving.webp)
+
+‘플레인’과 ‘무가당’은 유당 함량을 알려 주는 표시가 아닙니다. [우유를 마신 뒤](/blog/can-cats-drink-milk/) 변이 묽어진 적이 있다면 요거트로 반응을 재현해 볼 필요가 없습니다. 이전에 먹은 제품과 증상이 나타난 시각을 상담 때 알려 주세요.
 
 ## 준다면 어떤 기준으로 봐야 할까?
 
@@ -127,6 +129,7 @@ A. 한 번 증상이 없었다고 큰 양에 대한 안전이 확인된 것은 �
 
 ## 함께 보면 좋은 글
 
+- [고양이 치즈 먹어도 될까? 락토스·나트륨과 약 먹일 때 주의](/blog/can-cats-eat-cheese/)
 - [고양이 하루 물 섭취량 계산법](/blog/cat-daily-water-intake)
 - [고양이 습식사료 꼭 필요할까?](/blog/cat-wet-food-water-intake-guide)
 - [고양이 필수 영양소 정리](/blog/cat-essential-nutrients-taurine-protein-water)

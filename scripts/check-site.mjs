@@ -58,6 +58,17 @@ for (const post of posts) {
   const file = path.join(outputDir, "blog", post.slug, "index.html");
   if (!fs.existsSync(file)) { issues.push(`${post.slug}: missing built article`); continue; }
   const html = fs.readFileSync(file, "utf8");
+  const article = html.match(/<article\b[^>]*class="article post-article"[^>]*>([\s\S]*?)<\/article>/)?.[1];
+  if (!article) {
+    issues.push(`${post.slug}: missing article container`);
+  } else {
+    const images = Array.from(article.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g), match => match[1]);
+    if (new Set(images).size !== images.length) issues.push(`${post.slug}: duplicate article image`);
+    if (/<p># |<p>1\. [^<]* 2\. /.test(article)) issues.push(`${post.slug}: unrendered Markdown`);
+    for (const [, anchor] of article.matchAll(/href="#(section-\d+)"/g)) {
+      if (!article.includes(`id="${anchor}"`)) issues.push(`${post.slug}: broken table of contents link #${anchor}`);
+    }
+  }
   const json = html.match(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/)?.[1];
   try {
     const schema = JSON.parse(json || "null");

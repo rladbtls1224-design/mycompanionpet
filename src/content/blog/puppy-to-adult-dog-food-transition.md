@@ -3,7 +3,7 @@ title: "퍼피 사료는 언제까지 먹일까? 성견 사료로 바꾸는 시�
 metaTitle: "퍼피 사료 언제까지 | 성견 사료 전환 시기·방법"
 description: "퍼피 사료에서 성견 사료로 바꾸는 시기를 월령 하나로 정하기 어려운 이유와 예상 성견 체구, 성장 상태, 7일 이상 전환 과정을 안내합니다."
 pubDate: "2026-09-03"
-updatedDate: "2026-09-03"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "퍼피 사료", "성견 사료", "강아지 성장", "사료 교체", "대형견 퍼피", "완전균형식", "강아지 급여"]
 thumbnail: "/images/blog/puppy-to-adult-dog-food-transition/puppy-to-adult-dog-food-transition-thumbnail.webp"
@@ -51,6 +51,8 @@ FDA가 설명하는 AAFCO 영양 적합성 기준도 `성장 및 번식`과 `성
 같은 품종 안에서도 성장 속도는 다를 수 있습니다. 체구별 범위의 끝에 도달했다는 이유만으로 전환하지 말고, 정기 검진에서 현재 체중과 체형, 성장판과 골격 성숙에 대한 수의사의 판단을 함께 확인하세요.
 
 ![소형·중형·대형 강아지의 서로 다른 성장 속도와 체형을 확인하는 수의사](/images/blog/puppy-to-adult-dog-food-transition/puppy-adult-food-transition-size-growth.webp)
+
+성장기 마지막 봉지가 끝나는 날을 전환일로 정하면 체구와 성장 속도를 놓치기 쉽습니다. 최근 체중을 잰 날짜와 다음 진료일을 먼저 적은 뒤 남은 퍼피 사료로 며칠을 먹일 수 있는지 계산하면 전환을 서두르지 않고 준비할 수 있습니다.
 
 ## 성견 사료로 바꿀 준비가 됐는지 확인하는 5가지 질문
 

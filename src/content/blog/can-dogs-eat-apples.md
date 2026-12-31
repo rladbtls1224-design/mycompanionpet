@@ -3,7 +3,7 @@ title: "강아지 사과 먹어도 될까? 씨와 심 제거가 먼저입니다"
 metaTitle: "강아지 사과 급여법 | 씨, 심, 껍질, 적정량"
 description: "강아지에게 사과를 줄 때 씨와 심을 제거해야 하는 이유, 껍질과 조각 크기, 적정량과 설사 주의점을 정리합니다."
 pubDate: "2026-07-14"
-updatedDate: "2026-10-27"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 사과", "강아지 과일", "강아지 간식", "강아지 사과 씨", "강아지 영양"]
 thumbnail: "/images/blog/can-dogs-eat-apples/can-dogs-eat-apples-thumbnail.webp"
@@ -28,6 +28,8 @@ draft: false
 사과는 주식이 아니라 간식입니다. 사료로 필요한 영양을 먹고 있는 상태에서 맛보기처럼 조금 주는 음식으로 보는 것이 좋습니다. 이미 다른 간식, 과일, 훈련 보상을 먹은 날이라면 사과 양도 그 안에 포함해 계산해야 합니다. 하루 간식 기준이 헷갈린다면 [강아지 간식 하루 얼마나 줘야 할까?](/blog/dog-treat-calorie-ten-percent-rule)를 함께 확인해 보세요.
 
 ![씨와 심을 제거한 사과 작은 조각을 접시에 담고 강아지가 기다리는 주방 장면](/images/blog/can-dogs-eat-apples/can-dogs-eat-apples-thumbnail.webp)
+
+**남은 사과를 맞춰 보는 법**도 있습니다. 사과를 여덟 쪽으로 잘라 심을 따로 도려냈다면 남은 쪽 수와 버린 심을 각각 확인하세요. 과육 한 쪽이 부족한 경우와 심을 버린 봉지까지 찢어진 경우는 병원에 전달할 정보가 다릅니다.
 
 ## 씨와 심을 꼭 제거해야 하는 이유
 
@@ -128,6 +130,7 @@ A. 과일을 씹는 행동은 양치나 치과 검진을 대신하지 않습니�
 
 ## 함께 보면 좋은 글
 
+- [강아지 배 먹어도 될까? 씨·심 제거와 한 조각 급여 기준](/blog/can-dogs-eat-pears/)
 - [강아지 복숭아 먹어도 될까?](/blog/can-dogs-eat-peaches)
 - [강아지 블루베리 먹어도 될까?](/blog/can-dogs-eat-blueberries)
 - [강아지 간식 하루 얼마나 줘야 할까?](/blog/dog-treat-calorie-ten-percent-rule)

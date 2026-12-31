@@ -3,7 +3,7 @@ title: "강아지 사료 원재료명 읽는 법｜첫 번째 재료만 보면 �
 metaTitle: "강아지 사료 원재료명 읽는 법 | 첫 원료의 함정"
 description: "강아지 사료 원재료명의 순서, 원료 분할, 부산물과 영양 적합성 문구를 함께 확인해 목록만으로 제품을 단정하지 않는 방법입니다."
 pubDate: "2026-08-08"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "dog-nutrition"
 tags: ["강아지 사료 원재료", "강아지 사료 성분", "사료 라벨", "강아지 영양"]
 thumbnail: "/images/blog/dog-food-ingredient-list-guide/dog-food-ingredient-list-guide-thumbnail.png"
@@ -31,6 +31,8 @@ draft: false
 수분을 포함한 무게이므로 생고기처럼 물이 많은 원료는 앞쪽에 올 수 있습니다. 반대로 수분을 줄인 원료는 적은 무게로도 영양소를 공급할 수 있습니다. 순서만 보고 ‘생고기가 앞이면 단백질도 더 풍부하다’, ‘건조육이면 영양가가 낮다’고 단정할 수 없습니다. Tufts 수의과대학 역시 수분과 원료의 구성 요소별 표기가 목록 해석을 어렵게 한다고 설명합니다. [Tufts 영양 FAQ의 원재료 목록 설명](https://vet.tufts.edu/foster-hospital-small-animals/specialty-services/nutrition/nutrition-faqs)
 
 생고기 50%, 건조육 20%처럼 **배합률을 공개한 제품과 단지 이름만 나열한 제품은 제공하는 정보가 다릅니다.** 공개 비율이 없다면 목록 순서에서 정확한 퍼센트를 역산할 수 없습니다. 단백질 수치는 별도의 보증성분표에서 보되, 그 수치에도 해석 범위가 있다는 점을 [강아지 사료 성분표 안내](/blog/dog-food-label-crude-protein-fat-ash-moisture/)에서 함께 확인하세요.
+
+원료명이 ‘닭고기’에서 시작하는 사료와 ‘건조 닭고기’에서 시작하는 사료를 사진으로 비교해 보세요. 원료에 포함된 물의 양이 다르고 배합 비율을 모르면 이름 순서로 완성 사료의 단백질 양을 역산할 수 없습니다. 뒷면 성분표와 함께 볼 이유입니다.
 
 ## ‘원료 분할’은 무엇을 조심해서 읽으라는 뜻일까요?
 

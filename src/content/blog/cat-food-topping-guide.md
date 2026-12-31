@@ -3,7 +3,7 @@ title: "고양이 사료 토핑 해도 될까? 입맛보다 영양 균형이 먼
 metaTitle: "고양이 사료 토핑 기준 | 편식, 칼로리, 영양 균형"
 description: "고양이 사료에 토핑을 올려도 되는지, 편식 악화와 칼로리 증가, 영양 균형을 기준으로 판단하는 방법을 정리합니다."
 pubDate: "2026-07-15"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 사료 토핑", "고양이 편식", "고양이 사료", "고양이 간식", "고양이 영양"]
 thumbnail: "/images/blog/cat-food-topping-guide/cat-food-topping-guide-thumbnail.webp"
@@ -46,6 +46,8 @@ draft: false
 칼로리도 놓치기 쉽습니다. 토핑을 매일 더하면서 사료량을 그대로 두면 체중이 늘 수 있고, 반대로 토핑만 먹고 사료를 남기면 필요한 영양소가 부족해질 수 있습니다. 토핑은 “식사 완성”이 아니라 “식사 보조”라는 선을 지켜야 합니다.
 
 ![고양이 사료와 소량 토핑 후보, 물그릇을 나누어 놓고 급여량을 확인하는 장면](/images/blog/cat-food-topping-guide/cat-food-topping-serving.webp)
+
+작은 토핑도 일주일치로 보면 반복 횟수가 드러납니다. 월·수·금에 [잘 익힌 돼지고기](/blog/can-cats-eat-pork/), 화·목에 [찐 고구마](/blog/can-cats-eat-sweet-potato/)를 더했다면 ‘가끔’이라고 느껴도 닷새 연속입니다. 토핑을 얹은 날과 주식을 남긴 날을 나란히 표시해 보세요.
 
 ## 토핑보다 먼저 점검할 것들
 

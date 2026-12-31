@@ -3,15 +3,13 @@ title: "강아지·고양이 사료 건물 기준 계산법: 건식과 습식 �
 metaTitle: "사료 건물 기준 계산법 | 건식·습식 단백질 비교"
 description: "수분 함량이 다른 강아지·고양이 건식·습식 사료를 건물 기준으로 비교하는 공식과 계산 예시, 라벨을 읽을 때의 한계를 안내합니다."
 pubDate: "2026-08-17"
-updatedDate: "2026-08-17"
+updatedDate: "2026-12-31"
 category: "pet-nutrition"
 tags: ["사료 건물 기준", "건식 습식 사료", "사료 성분표", "강아지 사료", "고양이 사료", "사료 단백질"]
 thumbnail: "/images/blog/pet-food-dry-matter-basis-calculation/pet-food-dry-matter-basis-calculation-thumbnail.webp"
 slug: "pet-food-dry-matter-basis-calculation"
 draft: false
 ---
-
-# 강아지·고양이 사료 건물 기준 계산법: 건식과 습식 단백질 비교
 
 건식 사료의 단백질 28%와 습식 사료의 단백질 10%를 그대로 비교하면 습식이 훨씬 낮아 보입니다. 그러나 습식 사료에는 물이 많이 들어 있어, 포장지에 적힌 수치는 대부분 ‘제품 그대로(as fed)’의 비율입니다. 수분을 제외한 나머지 부분을 같은 기준으로 환산하는 **건물 기준(DMB, dry matter basis)** 을 사용하면 수분 함량이 다른 제품을 더 공정하게 비교할 수 있습니다.
 
@@ -52,6 +50,8 @@ draft: false
 | 습식 B | 78% | 10% | 22% | 약 45.5% |
 
 라벨에는 수분이 ‘최대치’로, 단백질과 지방은 ‘최소치’로 표시될 수 있습니다. 따라서 위 계산값은 정확한 실험 분석치가 아니라 라벨 정보를 바탕으로 한 비교용 추정치입니다. 한 자릿수 차이를 과도하게 해석하기보다, 제품군을 비교하는 보조 기준으로 보는 것이 알맞습니다.
+
+**계산을 거꾸로 검산하는 방법**이 있습니다. 수분이 75%인 가상 제품에서 건물 기준 단백질 40%에 고형분 비율 0.25를 곱하면 원래 제품 기준 10%가 됩니다. [조섬유](/blog/pet-food-crude-fiber-label-guide/)도 같은 방식으로 단위를 바꿀 수 있지만 분석 항목 자체는 그대로입니다.
 
 ## 강아지와 고양이 모두에게 같은 방식으로 쓸 수 있지만, 비교 대상은 나눠야 합니다
 
@@ -112,6 +112,7 @@ draft: false
 
 ## 함께 읽으면 좋은 글
 
+- [강아지·고양이 사료 비용 비교법](/blog/pet-food-daily-feeding-cost-comparison-guide/)
 - [사료 라벨 읽는 법](/food-label/)
 - [강아지 사료의 조단백질, 숫자만 보면 안 되는 이유](/blog/dog-food-crude-protein-meaning-high-protein/)
 - [고양이 사료 조단백질, 퍼센트 너머로 읽는 법](/blog/cat-food-crude-protein-meaning-beyond-percentage/)

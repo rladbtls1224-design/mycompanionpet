@@ -3,7 +3,7 @@ title: "강아지 배 먹어도 될까? 씨·심 제거와 한 조각 급여 기
 metaTitle: "강아지 배 급여법 | 씨·심·껍질·급여량 기준"
 description: "강아지에게 배 과육을 줄 때 씨와 심을 제거하고 작게 자르는 법, 껍질과 당분·수분을 확인할 점, 배즙·통조림을 피하는 이유를 안내합니다."
 pubDate: "2026-09-14"
-updatedDate: "2026-09-14"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 배", "강아지 과일", "배 씨", "배 껍질", "강아지 간식", "급여 주의사항"]
 thumbnail: "/images/blog/can-dogs-eat-pears/can-dogs-eat-pears-thumbnail.webp"
@@ -30,6 +30,8 @@ draft: false
 배 과육에는 수분과 탄수화물, 식이섬유가 들어 있습니다. 그렇다고 배가 강아지의 수분 섭취나 영양을 책임지는 음식은 아닙니다. 물은 깨끗한 식수로, 필요한 영양소는 완전하고 균형 잡힌 주식으로 공급하는 것이 기본입니다. 배는 그 위에 가끔 더하는 작은 간식입니다.
 
 한국 배는 크고 단단하며 과즙이 많아 한 조각도 강아지에게는 상당한 양이 될 수 있습니다. 사람이 먹는 부채꼴 한 쪽을 그대로 주면 급하게 삼키기 쉽고 당분과 식이섬유 섭취도 빠르게 늘어납니다. ‘한 조각’이라는 말보다 **잘게 자른 과육의 크기와 총량**을 보는 것이 중요합니다.
+
+배를 갈아 고기를 재운 경우 배즙만 따로 먹었을 때와 구분해야 합니다. 불고기 양념에 [양파·마늘](/blog/dog-onion-ingestion-emergency-guide/)이 들어갔다면 과일이 차지하는 비중과 관계없이 병원에 바로 문의하세요. 시판 소스라면 제품 뒷면 사진이 도움이 됩니다.
 
 ## 먹을 수 있는 부분과 피할 형태
 
@@ -146,7 +148,7 @@ draft: false
 - [FDA: Selecting and Serving Produce Safely](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely)
 - [WSAVA: Feeding Treats to Your Dog](https://wsava.org/wp-content/uploads/2024/06/Feeding-treats-to-your-dog-v2.pdf)
 - [AKC: Can Dogs Eat Pears?](https://www.akc.org/expert-advice/nutrition/can-dogs-eat-pears/)
-- [Merck Veterinary Manual: Nutrition in Dogs and Cats](https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals/nutrition-in-dogs-and-cats)
+- [Merck Veterinary Manual — Overview of Nutrition, Small Animals](https://www.merckvetmanual.com/management-and-nutrition/nutrition-small-animals/overview-of-nutrition-small-animals)
 
 ## FAQ
 
@@ -172,6 +174,7 @@ draft: false
 
 ## 함께 읽으면 좋은 글
 
+- [강아지 귤 먹어도 될까? 과육 급여량과 껍질·씨 주의](/blog/can-dogs-eat-tangerines/)
 - [강아지 사과 급여 시 씨·심 제거법](/blog/can-dogs-eat-apples/)
 - [강아지 복숭아 씨와 과육 주의점](/blog/can-dogs-eat-peaches/)
 - [강아지 블루베리 급여법](/blog/can-dogs-eat-blueberries/)

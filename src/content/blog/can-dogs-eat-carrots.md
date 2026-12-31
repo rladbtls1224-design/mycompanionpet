@@ -3,7 +3,7 @@ title: "강아지 당근 먹어도 될까? 생당근과 익힌 당근, 조각 �
 metaTitle: "강아지 당근 급여법 | 생당근·익힌 당근·조각 크기"
 description: "강아지에게 생당근과 익힌 당근을 줄 때의 차이, 소형견과 노령견에게 알맞은 조각 크기, 질식 위험과 과식으로 생길 수 있는 소화 부담을 정리합니다."
 pubDate: "2026-07-22"
-updatedDate: "2026-07-22"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 당근", "생당근", "익힌 당근", "강아지 채소", "강아지 간식", "강아지 영양"]
 thumbnail: "/images/blog/can-dogs-eat-carrots/can-dogs-eat-carrots-thumbnail.webp"
@@ -52,6 +52,8 @@ draft: false
 두꺼운 동전 모양은 목 안에서 방향이 바뀌기 어렵고, 통당근은 ‘오래 씹는 천연 껌’처럼 보여도 안전한 치아 간식으로 단정할 수 없습니다. 씹는 동안 갈라진 큰 조각을 삼킬 수도 있으므로 당근을 장시간 씹는 용도로 주지 마세요.
 
 ![당근을 얇은 반달과 작은 큐브, 부드러운 으깬 형태로 준비하는 장면](/images/blog/can-dogs-eat-carrots/dog-carrot-size-preparation.webp)
+
+길게 썬 당근을 앞니로 조금씩 갉다가 끝부분을 통째로 삼키는 경우가 있습니다. 첫 입보다 마지막 덩어리를 어떻게 먹는지 살펴보세요. 치아 관리가 목적이라면 [덴탈껌의 크기와 용도](/blog/dog-dental-chew-daily-amount-guide/)도 따로 비교해 보세요.
 
 ## 당근을 안전하게 준비하는 순서
 
@@ -136,6 +138,7 @@ draft: false
 
 ## 함께 읽으면 좋은 글
 
+- [강아지 브로콜리 먹어도 될까? 송이와 줄기, 익혀 주는 법](/blog/can-dogs-eat-broccoli/)
 - [강아지 오이 먹어도 될까? 수분 간식으로 줄 때 양과 주의점](/blog/can-dogs-eat-cucumber/)
 - [강아지 양배추 먹어도 될까? 생양배추와 익힌 양배추 급여법](/blog/can-dogs-eat-cabbage/)
 - [강아지 간식 하루 얼마나 줘야 할까? 10% 기준으로 계산하는 법](/blog/dog-treat-calorie-ten-percent-rule/)

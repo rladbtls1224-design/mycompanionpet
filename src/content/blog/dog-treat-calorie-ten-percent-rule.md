@@ -3,7 +3,7 @@ title: "강아지 간식 하루 얼마나 줘야 할까? 10% 기준으로 계산
 metaTitle: "강아지 간식 칼로리 계산법 | 하루 10% 기준과 급여량 조절"
 description: "강아지 간식을 하루 얼마나 줘야 하는지, 10% 칼로리 기준과 체중 관리, 사료량 조절 방법을 쉽게 정리했습니다."
 pubDate: "2026-07-08"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 간식", "강아지 칼로리", "강아지 비만", "강아지 급여량", "강아지 영양"]
 thumbnail: "/images/blog/dog-treat-calorie-ten-percent-rule/dog-treat-calorie-ten-percent-rule-thumbnail.webp"
@@ -42,6 +42,8 @@ draft: false
 간식 포장지에도 kcal가 적혀 있는지 확인하세요. “1개당 20kcal”인 간식이라면 하루 2개만으로도 40kcal가 됩니다. 훈련용 간식처럼 작아 보이는 제품도 여러 번 주면 금방 쌓입니다. kcal 표시가 없거나 수제 간식처럼 계산이 어려운 경우에는 더 보수적으로, 작은 조각으로 나누어 주는 편이 안전합니다.
 
 ![강아지 간식 포장지의 칼로리 표시를 확인하는 보호자 이미지](/images/blog/dog-treat-calorie-ten-percent-rule/dog-treat-label-calorie-check.webp)
+
+훈련 보상으로 평소 사료를 쓴다면 아침에 정한 하루치에서 미리 덜어 두세요. 보상으로 쓴 사료를 주식에서 빼고 다시 간식으로도 차감하면 같은 열량을 두 번 뺍니다. 반대로 [치즈 조각](/blog/can-dogs-eat-cheese/)은 주식 통에서 나온 것이 아니므로 추가 열량에 넣어야 합니다.
 
 ## 사료량도 줄여야 할까?
 

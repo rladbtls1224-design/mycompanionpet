@@ -3,7 +3,7 @@ title: "고양이 다이어트 사료, 어떻게 고를까? 급여량과 체중 
 metaTitle: "고양이 다이어트 사료 고르는 법 | 급여량·체중 기록"
 description: "고양이 체중 관리를 위한 사료를 고를 때 열량, 급여량, 간식, 습식 비율과 체중 기록을 함께 확인하는 방법입니다."
 pubDate: "2026-07-31"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "체중 관리", "다이어트 사료", "고양이 사료", "사료 열량", "급여량"]
 thumbnail: "/images/blog/cat-weight-management-food-guide/cat-weight-management-thumbnail.png"
@@ -45,6 +45,8 @@ AAHA는 상당한 열량 제한이 필요한 경우 영양소 공급을 보강�
 일반 주식을 절반으로 줄이면 열량뿐 아니라 다른 영양소 섭취도 줄어듭니다. “저칼로리”, “중성화”, “실내묘” 같은 명칭이 모든 비만 고양이의 감량용 처방을 대신하지는 않습니다. 성장기·임신·수유 중인 고양이에게 성묘 감량식을 임의로 적용하지 마세요.
 
 ![사료 선택에서 열량과 영양 적합성, 실제 섭취와 재평가를 함께 보는 도표](/images/blog/cat-weight-management-food-guide/weight-food-selection.svg)
+
+감량 기록에서 ‘그릇은 비었는데 체중이 줄었다’면 같은 집의 다른 고양이가 대신 먹었을 수도 있습니다. [각자 식사할 공간](/blog/multi-cat-separate-feeding-guide/)에서 실제 먹는지 확인하세요. 예상하지 못한 체중 감소나 식욕 저하는 감량 성공으로 넘기지 말고 바로 상담하세요.
 
 ## 상담에서 정한 열량을 g으로 바꾸는 예시
 

@@ -3,7 +3,7 @@ title: "고양이 블루베리 먹어도 될까? 냉동 블루베리와 급여�
 metaTitle: "고양이 블루베리 급여법 | 냉동·크기·당분·급여량"
 description: "고양이에게 생블루베리와 냉동 블루베리를 줄 때 해동 여부와 조각 크기, 당분과 과식 주의, 특정 영양 효능을 기대해 과일을 자주 권하지 않는 이유를 정리합니다."
 pubDate: "2026-07-26"
-updatedDate: "2026-07-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 블루베리", "냉동 블루베리", "고양이 과일", "고양이 간식", "블루베리 급여량", "고양이 영양"]
 thumbnail: "/images/blog/can-cats-eat-blueberries/can-cats-eat-blueberries-thumbnail.webp"
@@ -46,6 +46,8 @@ draft: false
 냉동은 보관에는 도움이 되지만 모든 병원체를 제거하는 살균 과정은 아닙니다. FDA는 냉동이 바이러스를 일반적으로 비활성화하지 않는다고 설명합니다. “냉동했으니 씻거나 위생을 신경 쓰지 않아도 된다”는 의미가 아닙니다. 시판 냉동 과일은 포장지의 세척·가열 안내를 따르고, 해동한 열매는 오래 실온에 두지 마세요.
 
 ![씻은 생블루베리와 밀폐한 냉동 블루베리 및 해동해 자른 블루베리 비교](/images/blog/can-cats-eat-blueberries/cat-blueberry-fresh-frozen-thawed.webp)
+
+블루베리가 든 요거트를 핥았다면 과일 개수로 섭취량을 추측하기 어렵습니다. 과일만 건져 주었는지, [요거트](/blog/can-cats-eat-yogurt/)까지 먹었는지, 잼이나 시럽이 들어갔는지를 제품명과 함께 기록해 두세요.
 
 ## 안전하게 씻고 작게 준비하는 법
 
@@ -146,6 +148,7 @@ draft: false
 
 ## 함께 읽으면 좋은 글
 
+- [고양이 딸기 먹어도 될까? 꼭지 제거와 생딸기·잼 차이](/blog/can-cats-eat-strawberries/)
 - [고양이 바나나 급여법](/blog/can-cats-eat-bananas/)
 - [고양이 복숭아 급여법](/blog/can-cats-eat-peaches/)
 - [고양이 사과 급여법](/blog/can-cats-eat-apples/)

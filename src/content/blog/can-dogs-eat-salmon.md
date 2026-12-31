@@ -3,7 +3,7 @@ title: "강아지 연어 먹어도 될까? 익힌 연어와 생연어·가시 �
 metaTitle: "강아지 연어 급여법 | 익힌 연어·생연어·가시"
 description: "강아지에게 연어를 줄 때 완전히 익힌 무염 연어와 생연어·훈제연어의 차이, 작은 가시를 확인하는 법, 지방 함량과 기존 췌장 질환 주의점을 설명합니다."
 pubDate: "2026-07-26"
-updatedDate: "2026-07-26"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 연어", "익힌 연어", "생연어", "연어 가시", "강아지 생선", "강아지 간식"]
 thumbnail: "/images/blog/can-dogs-eat-salmon/can-dogs-eat-salmon-thumbnail.webp"
@@ -38,6 +38,8 @@ draft: false
 | 버터·마늘·양파 소스를 쓴 연어 | 급여하지 않기 | 지방과 소금, 강아지에게 해로운 양념 가능성 |
 
 ![익힌 연어와 밀폐 보관한 생연어 및 훈제연어를 분리한 비교 장면](/images/blog/can-dogs-eat-salmon/dog-salmon-cooked-raw-smoked-comparison.webp)
+
+연어 살코기와 연어 오일은 포장 단위도 다릅니다. 필레 100 g과 오일 한 캡슐을 곧바로 비교할 수 없어요. 보충 목적이라면 [EPA와 DHA 표시 읽는 법](/blog/dog-omega3-epa-dha-label-guide/)을 참고해 현재 주식과 보충제의 성분표를 함께 준비하세요.
 
 ## 생연어를 권하지 않는 이유
 
@@ -142,8 +144,8 @@ draft: false
 
 ## 함께 읽으면 좋은 글
 
+- [강아지 돼지고기 먹어도 될까? 익힌 살코기와 삼겹살·양념 주의](/blog/can-dogs-eat-pork/)
 - [강아지 달걀 급여법: 익힘 정도와 급여량](/blog/can-dogs-eat-eggs/)
 - [강아지 사료 토핑 가이드](/blog/dog-food-topping-guide/)
 - [강아지 간식 열량 10% 규칙](/blog/dog-treat-calorie-ten-percent-rule/)
 - [강아지 닭가슴살 급여법](/blog/can-dogs-eat-chicken-breast/)
-

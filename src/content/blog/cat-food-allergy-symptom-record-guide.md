@@ -3,7 +3,7 @@ title: "고양이 사료 알레르기 의심 시｜사료 바꾸기 전 기록�
 metaTitle: "고양이 사료 알레르기 의심 | 식단·증상 기록법"
 description: "고양이에게 가려움이나 소화 불편이 반복될 때 알레르기로 단정하지 않고 식단, 간식, 증상과 시점을 기록해 상담에 준비하는 방법입니다."
 pubDate: "2026-08-03"
-updatedDate: "2026-08-03"
+updatedDate: "2026-12-31"
 category: "cat-nutrition"
 tags: ["고양이 사료 알레르기", "고양이 식단 기록", "고양이 가려움", "고양이 사료 변경"]
 thumbnail: "/images/blog/cat-food-allergy-symptom-record-guide/cat-food-allergy-record-thumbnail.png"
@@ -43,6 +43,8 @@ draft: false
 한 가지를 확인하기 위해 다른 것을 한꺼번에 없애거나 새 제품을 연달아 추가하는 것은 피하는 편이 좋습니다. 고양이가 먹지 않는 상황에서는 섭취량 자체가 중요하므로, 급여 변경은 수의사에게 상황을 알린 뒤 안내에 따르세요.
 
 ![달력형 노트와 사료, 간식을 앞에 두고 기록하는 모습](/images/blog/cat-food-allergy-symptom-record-guide/cat-food-allergy-record-log.png)
+
+‘평소와 같은 사료’라고 적기 전에 지난 봉지와 새 봉지의 사진을 비교해 보세요. 맛 이름은 같아도 원재료가 달라질 수 있습니다. 약을 먹일 때 사용한 [치즈](/blog/can-cats-eat-cheese/)나 가루약에 섞은 간식도 일지에 넣어야 진료 때 빠지는 재료가 줄어듭니다.
 
 ## 3. ‘증상’ 대신 관찰한 사실을 시간과 함께 적으세요
 

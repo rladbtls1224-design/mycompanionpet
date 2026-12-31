@@ -3,7 +3,7 @@ title: "강아지가 사료를 안 먹을 때｜간식·그릇·건강 신호 �
 metaTitle: "강아지가 사료를 안 먹을 때 | 원인 점검과 대처"
 description: "강아지가 사료를 거부할 때 간식, 사료 상태, 그릇과 급여 환경을 확인하는 순서와 빠른 진료 상담이 필요한 건강 신호를 구분합니다."
 pubDate: "2026-08-03"
-updatedDate: "2026-08-03"
+updatedDate: "2026-12-31"
 category: "dog-nutrition"
 tags: ["강아지 사료 안 먹음", "강아지 식욕", "강아지 간식", "강아지 급여 환경"]
 thumbnail: "/images/blog/dog-not-eating-food-checklist/dog-not-eating-food-checklist-thumbnail.png"
@@ -37,6 +37,8 @@ draft: false
 특히 새로운 간식, 치석 관리용 제품, 영양 보조 제품을 시작한 시점과 사료를 남기기 시작한 시점이 겹치는지 봅니다. 여러 가지를 동시에 바꾸면 무엇이 영향을 주었는지 알기 어렵습니다. 식단을 조정해야 할 상황이라면 강아지의 나이, 체중 변화, 기저 건강 상태를 아는 수의사와 상의해 계획을 세우는 편이 좋습니다.
 
 ![빈 식품 봉지와 기록 노트를 확인하는 보호자](/images/blog/dog-not-eating-food-checklist/dog-not-eating-food-record.png)
+
+평소처럼 그릇까지 왔지만 알갱이를 입에서 떨어뜨린 경우와 냄새도 맡지 않고 돌아선 경우를 나눠 적으세요. 씹을 때 한쪽으로 고개를 기울였는지, 물은 삼키는지도 알려 주세요. 억지로 입을 벌리거나 먹여 시험하지 마세요.
 
 ## 3. 사료 자체의 상태와 보관 방식을 점검하세요
 

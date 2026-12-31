@@ -3,14 +3,13 @@ title: "강아지 사료 성분표의 숨은 숫자들, 조단백·조지방·�
 metaTitle: "강아지 사료 성분표 읽는 법 | 조단백·조지방·조회분·수분 기준"
 description: "강아지 사료 성분표에서 조단백, 조지방, 조회분, 수분 수치를 어떻게 읽어야 하는지 보호자 눈높이로 정리했습니다."
 pubDate: "2026-07-05"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 사료", "사료 성분표", "조단백", "조지방", "조회분", "수분", "보증성분"]
 thumbnail: "/images/blog/dog-food-label-crude-protein-fat-ash-moisture/dog-food-label-thumbnail.webp"
 slug: "dog-food-label-crude-protein-fat-ash-moisture"
 draft: false
 ---
-
-## 도입부
 
 강아지 사료 봉투를 뒤집어 보면 조단백, 조지방, 조섬유, 조회분, 수분 같은 숫자가 줄지어 적혀 있습니다. 처음 보면 이 숫자들이 마치 사료의 점수표처럼 보입니다. 조단백이 높으면 더 좋은 사료 같고, 조지방이 낮으면 더 건강해 보이며, 조회분은 이름부터 낯설어서 그냥 지나치기 쉽습니다.
 
@@ -35,6 +34,8 @@ draft: false
 그래서 조단백 28% 제품이 조단백 24% 제품보다 모든 강아지에게 더 낫다고 말하기 어렵습니다. 원료의 소화 가능성, 지방과 열량, 강아지의 활동량, 체형, 변 상태, 생애 단계가 함께 맞아야 합니다.
 
 ![강아지 사료 라벨의 보증성분을 확인하는 모습](/images/blog/dog-food-label-crude-protein-fat-ash-moisture/dog-label-check.webp)
+
+같은 면에 ‘조단백 24% 이상’과 ‘수분 10% 이하’가 있더라도 24와 10을 둘 다 실측값으로 보고 나머지 성분을 맞혀 볼 수는 없습니다. 숫자를 옮겨 적을 때 부등호까지 써 두면 [지방 수치를 비교할 때](/blog/dog-low-fat-food-label-comparison-guide/)도 최소치와 상한을 뒤바꾸지 않습니다.
 
 ## 조단백: 근육만 보는 숫자가 아닙니다
 

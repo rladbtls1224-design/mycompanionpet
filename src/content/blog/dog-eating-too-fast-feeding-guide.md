@@ -3,13 +3,15 @@ title: "강아지가 사료를 너무 빨리 먹을 때｜급체 줄이는 급�
 metaTitle: "강아지가 사료를 빨리 먹을 때 | 급여 환경 점검"
 description: "강아지가 사료를 급하게 삼킬 때 한 끼 양, 그릇, 다견 가정의 경쟁과 흥분도를 점검하고 구토나 복부 팽만 시 상담할 기준을 안내합니다."
 pubDate: "2026-08-10"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "dog-nutrition"
 tags: ["강아지 사료 빨리 먹음", "강아지 급체", "강아지 슬로우 피더", "강아지 급여 환경", "강아지 사료 급여"]
 thumbnail: "/images/blog/dog-eating-too-fast-feeding-guide/dog-eating-too-fast-feeding-guide-thumbnail.png"
 slug: "dog-eating-too-fast-feeding-guide"
 draft: false
 ---
+
+**먹은 것이 나오지 않는데 헛구역질을 거듭하고 배가 부풀거나 안절부절못하면 즉시 응급병원으로 이동하세요.** [미국수의외과학회가 설명하는 위확장·염전의 경고 신호](https://www.acvs.org/small-animal/gastric-dilatation-volvulus/)가 의심될 때는 천천히 먹는 그릇을 시험해 볼 단계가 아닙니다.
 
 강아지가 사료를 거의 씹지 않고 순식간에 비우면, 먼저 사료 종류를 바꾸기보다 **한 끼 양·먹는 장소·주변 경쟁·식사 전 흥분도**를 나눠 살펴보는 편이 좋습니다. 급하게 먹는 습관은 배고픔, 이전의 경쟁 경험, 주변 소리나 다른 강아지의 접근처럼 여러 이유와 연결될 수 있습니다. 그릇 하나만 바꾸는 대신 안전한 방법을 하나씩 적용하고, 식사 뒤의 모습을 함께 기록해 보세요.
 

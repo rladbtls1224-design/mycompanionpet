@@ -3,7 +3,7 @@ title: "강아지 덴탈껌 하루 몇 개가 적당할까? 칼로리·크기·�
 metaTitle: "강아지 덴탈껌 급여량 | 칼로리·크기 확인"
 description: "강아지 덴탈껌은 제품별 열량과 체중 구간, 씹는 습관을 함께 확인해야 합니다. 하루 간식 열량에 합산하는 계산 예시와 잘라 줄 때의 주의점, 통째 삼킴·구토 시 상담 기준을 정리합니다."
 pubDate: "2026-10-03"
-updatedDate: "2026-10-03"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "덴탈껌", "덴탈껌 급여량", "간식 칼로리", "강아지 구강 관리", "질식 위험", "급여 주의사항"]
 thumbnail: "/images/blog/dog-dental-chew-daily-amount-guide/dog-dental-chew-daily-amount-guide-thumbnail.webp"
@@ -58,6 +58,8 @@ WSAVA는 간식과 씹는 제품 등 주식 외 음식을 하루 에너지의 �
 덴탈껌을 먹이는 날마다 사료를 크게 줄이는 방식은 주식의 영양 균형을 흔들 수 있습니다. 간식 비중을 먼저 조정하고, 필요한 경우 [강아지 하루 급여량 계산법](/blog/dog-daily-food-amount-calculation/)을 바탕으로 수의사와 전체 식단을 검토하세요.
 
 ![덴탈껌 한 개와 다른 훈련 간식을 분리해 놓고 중량을 확인하는 저울](/images/blog/dog-dental-chew-daily-amount-guide/dental-chew-calorie-check.webp)
+
+포장에 100 g당 320 kcal라고 적혀 있고 한 개가 25 g이라면 하나는 80 kcal입니다. 하루 간식 여유가 그보다 적다면 잘라 쓰기 전에 절단해도 되는 구조인지 확인하세요. 짧아진 조각을 통째로 삼킬 수 있다면 적합한 다른 규격을 찾으세요.
 
 ## 칼로리를 줄이려고 잘라 주면 될까요?
 

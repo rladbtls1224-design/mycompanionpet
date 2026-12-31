@@ -3,7 +3,7 @@ title: "키튼 사료는 언제까지 먹일까? 성묘 사료 전환 시기와 
 metaTitle: "키튼 사료 언제까지 | 성묘 사료 전환 시기·급여량"
 description: "키튼 사료에서 성묘 사료로 바꾸는 시기를 성장 상태와 중성화 여부, 제품의 생활 단계 표시로 판단하고 천천히 전환하는 방법을 설명합니다."
 pubDate: "2026-09-08"
-updatedDate: "2026-09-08"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "키튼 사료", "성묘 사료", "고양이 성장", "고양이 중성화", "사료 전환", "완전균형식", "고양이 급여량"]
 thumbnail: "/images/blog/kitten-to-adult-cat-food-transition/kitten-to-adult-cat-food-transition-thumbnail.webp"
@@ -71,6 +71,8 @@ Merck Veterinary Manual은 키튼에서 성묘 식단으로 전환하는 시기�
 적정 체형에서는 위에서 보았을 때 갈비뼈 뒤쪽 허리선이 완만하게 구분되고, 갈비뼈는 눈에 두드러지지 않지만 가볍게 만져집니다. 배 아래의 늘어진 피부 주머니만 보고 비만이라고 판단해서도 안 됩니다. 체형점수와 근육 상태는 정기 진료에서 확인하는 편이 정확합니다.
 
 ![성묘 사료 전환 전 어린 고양이의 체중 증가 추세와 체형을 확인하는 모습](/images/blog/kitten-to-adult-cat-food-transition/kitten-adult-food-growth-condition.webp)
+
+키튼용과 성묘용의 알갱이가 닮았다면 새 제품을 열기 전에 각각 몇 알씩 흰 종이에 놓고 사진을 찍어 두세요. 섞어 주는 동안 남긴 알갱이를 비교하면 전체 식욕이 줄었는지 특정 사료를 골라냈는지 설명하는 데 도움이 됩니다.
 
 ## 사료 포장에서 확인할 5가지
 

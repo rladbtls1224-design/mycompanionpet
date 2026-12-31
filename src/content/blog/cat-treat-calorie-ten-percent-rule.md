@@ -3,7 +3,7 @@ title: "고양이 간식 하루 얼마나 줘야 할까? 10% 칼로리 기준과
 metaTitle: "고양이 간식 하루 급여량 | 10% 칼로리·츄르 계산"
 description: "고양이 간식을 하루 열량의 10% 이내에서 계산하고 츄르, 동결건조 간식과 사람 음식까지 합산해 주식의 영양 균형을 지키는 방법입니다."
 pubDate: "2026-08-11"
-updatedDate: "2026-08-11"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 간식", "츄르", "간식 급여량", "칼로리 계산", "체중 관리", "완전균형식"]
 thumbnail: "/images/blog/cat-treat-calorie-ten-percent-rule/cat-treat-calorie-ten-percent-rule-thumbnail.webp"
@@ -62,6 +62,8 @@ draft: false
 ### 사람 음식과 훈련 보상
 
 양념 없는 소량의 음식이라도 간식 예산에 포함됩니다. 식탁에서 한입씩 받아먹는 습관, 약을 먹일 때 섞은 음식, 놀이용 간식까지 하루 기록에 넣어야 실제 섭취량을 놓치지 않습니다. 양파·마늘·초콜릿·포도·건포도·자일리톨이 들어간 음식처럼 고양이에게 위험할 수 있는 식품은 간식 예산과 별개로 피해야 합니다.
+
+나눠 먹는 튜브라면 개봉 전과 먹인 뒤의 무게 차이를 이용할 수 있습니다. 내용물 14 g에 7 kcal인 균일한 제품이 6 g 줄었다면 약 3 kcal입니다. 바닥에 흘린 양이나 다른 고양이가 먹은 몫은 따로 빼세요.
 
 ## 주식에서 얼마나 덜어야 할까?
 
@@ -131,6 +133,8 @@ draft: false
 
 ## 함께 읽으면 좋은 글
 
+- [고양이 치즈 먹어도 될까? 락토스·나트륨과 약 먹일 때 주의](/blog/can-cats-eat-cheese/)
+- [고양이 딸기 먹어도 될까? 꼭지 제거와 생딸기·잼 차이](/blog/can-cats-eat-strawberries/)
 - [고양이 사료 하루 급여량 계산법](/blog/cat-daily-food-amount-calculation/)
 - [고양이 다이어트 사료 선택 기준](/blog/cat-weight-management-food-guide/)
 - [고양이 주식캔·간식캔 차이](/blog/cat-complete-and-balanced-wet-food-guide/)

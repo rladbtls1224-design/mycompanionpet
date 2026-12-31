@@ -3,7 +3,7 @@ title: "고양이 하루 물 섭취량 계산법: 물을 잘 안 마실 때 수�
 metaTitle: "고양이 하루 물 섭취량 | 물 안 마실 때 수분 보충법"
 description: "고양이 하루 물 섭취량을 계산하는 방법과 물을 잘 안 마실 때 수분 보충법, 소변 변화와 상담이 필요한 신호를 정리했습니다."
 pubDate: "2026-07-07"
-updatedDate: "2026-10-26"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 물 섭취량", "고양이 수분", "고양이 물 안 마심", "고양이 음수량", "고양이 영양"]
 thumbnail: "/images/blog/cat-daily-water-intake/cat-daily-water-intake-thumbnail.webp"
@@ -30,6 +30,8 @@ draft: false
 그래서 고양이는 단순히 물그릇이 얼마나 비었는지만 보면 오해가 생길 수 있습니다. 건식사료 위주인지, 습식사료를 얼마나 먹는지, 화장실에서 소변 덩어리 크기와 횟수가 어떤지 함께 봐야 합니다.
 
 ![고양이가 얕은 물그릇에서 깨끗한 물을 마시는 모습](/images/blog/cat-daily-water-intake/cat-daily-water-intake-thumbnail.webp)
+
+물그릇에 아침에 250 mL를 담고 낮에 100 mL를 더한 뒤 저녁에 180 mL가 남았다면 줄어든 양은 170 mL입니다. 증발하거나 엎지른 양도 포함되므로 기록에는 ‘음수량 확정’ 대신 ‘그릇에서 줄어든 양’이라고 표시하세요.
 
 ## 고양이 하루 물 섭취량 계산법
 

@@ -3,7 +3,7 @@ title: "강아지 고구마 먹어도 될까? 찐고구마 급여량과 주의�
 metaTitle: "강아지 고구마 급여법 | 찐고구마 양, 껍질, 설사 주의"
 description: "강아지에게 고구마를 줘도 되는지, 찐고구마 급여량과 껍질·생고구마·설사 주의점을 보호자 눈높이로 정리했습니다."
 pubDate: "2026-07-08"
-updatedDate: "2026-10-27"
+updatedDate: "2026-12-31"
 category: "강아지 영양"
 tags: ["강아지", "강아지 고구마", "강아지 간식", "찐고구마", "강아지 급여량", "강아지 영양"]
 thumbnail: "/images/blog/can-dogs-eat-sweet-potato/can-dogs-eat-sweet-potato-thumbnail.webp"
@@ -42,6 +42,8 @@ draft: false
 고구마를 주는 날에는 다른 간식을 줄이는 것이 좋습니다. 간식은 하루 총 섭취 열량의 일부일 뿐이며, 간식이 많아지면 사료를 덜 먹거나 체중이 늘 수 있습니다. 강아지 간식 전체 양이 궁금하다면 [강아지 간식 하루 열량 계산법](/blog/dog-treat-calorie-ten-percent-rule)으로 체중과 평소 식사 열량을 함께 확인하세요.
 
 ![강아지 크기에 맞게 찐고구마를 작은 큐브로 나눈 모습](/images/blog/can-dogs-eat-sweet-potato/dog-sweet-potato-serving.webp)
+
+찐 고구마와 말랭이의 같은 무게를 같은 간식량으로 기록하면 수분 차이가 빠집니다. 열량 표시가 있는 말랭이는 [포장 단위에 맞춰 환산](/blog/dog-food-calorie-kcal-per-kg-guide/)하고, 찐 고구마는 조리 후 무게와 함께 별도 항목으로 적으세요.
 
 ## 껍질은 먹어도 될까?
 
@@ -132,6 +134,7 @@ A. 잘 먹는다는 이유만으로 매 끼니 추가할 필요는 없습니다.
 
 ## 함께 보면 좋은 글
 
+- [강아지 밤 먹어도 될까? 생밤·군밤·맛밤과 껍질 주의](/blog/can-dogs-eat-chestnuts/)
 - [강아지 필수 영양소 총정리](/blog/dog-essential-nutrients-six-criteria)
 - [강아지 사료, 나이별로 달라야 할까?](/blog/dog-food-by-age-not-only-kg-nutrition)
 - [강아지 사료 조단백질 뜻](/blog/dog-food-crude-protein-meaning-high-protein)

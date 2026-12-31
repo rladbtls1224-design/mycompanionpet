@@ -3,7 +3,7 @@ title: "고양이 딸기 먹어도 될까? 꼭지 제거와 생딸기·잼 차�
 metaTitle: "고양이 딸기 급여법 | 꼭지·생딸기·잼 주의"
 description: "고양이에게 딸기를 굳이 많이 권하지 않는 이유와 꼭지를 제거한 생딸기 소량 준비법, 냉동 딸기·잼·요거트 제품의 차이를 설명합니다."
 pubDate: "2026-09-18"
-updatedDate: "2026-09-18"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 딸기", "생딸기", "딸기 꼭지", "고양이 과일", "고양이 간식", "급여 주의사항"]
 thumbnail: "/images/blog/can-cats-eat-strawberries/can-cats-eat-strawberries-thumbnail.webp"
@@ -44,6 +44,8 @@ draft: false
 | 말린 딸기 | 권하지 않기 | 수분이 줄어 당과 열량이 농축되기 쉬움 |
 
 ![생딸기 소량과 잼, 시럽, 가당 요거트, 케이크, 냉동 딸기를 고양이와 안전하게 분리한 비교 장면](/images/blog/can-cats-eat-strawberries/cat-strawberry-fresh-processed-comparison.webp)
+
+꼭지가 달린 딸기를 통째로 두었다가 사라졌다면 과육만 먹었다고 가정하지 마세요. 반대로 케이크에 얹은 딸기라면 표면의 크림과 [초콜릿 장식](/blog/cat-chocolate-ingestion-emergency-guide/)이 더 중요한 단서입니다. 초콜릿이 묻었을 가능성이 있으면 바로 병원에 문의하세요.
 
 ## 꼭지와 잎은 제거하고 작게 자르세요
 

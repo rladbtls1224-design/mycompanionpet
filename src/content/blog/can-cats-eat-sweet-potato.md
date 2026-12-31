@@ -3,7 +3,7 @@ title: "고양이 고구마 먹어도 될까? 익힌 고구마 급여 기준과 
 metaTitle: "고양이 고구마 급여법 | 삶은·찐 고구마, 껍질·양념 주의"
 description: "고양이에게 고구마를 줄 수 있는지, 익힌 과육만 소량 준비하는 방법과 생고구마·껍질·사람용 고구마 요리를 피해야 하는 이유를 정리했습니다."
 pubDate: "2026-08-25"
-updatedDate: "2026-08-25"
+updatedDate: "2026-12-31"
 category: "고양이 영양"
 tags: ["고양이", "고양이 고구마", "고양이 간식", "찐고구마", "고양이 급여법", "고양이 영양", "고양이 식단"]
 thumbnail: "/images/blog/can-cats-eat-sweet-potato/can-cats-eat-sweet-potato-thumbnail.webp"
@@ -28,6 +28,8 @@ draft: false
 고양이는 동물성 재료에서 꼭 필요한 영양소를 얻는 동물입니다. 완전하고 균형 잡힌 고양이용 사료를 먹고 있다면 고구마로 영양을 보충할 이유는 없습니다. 간식·사람 음식은 하루 식단의 작은 부분으로만 보고, 고양이가 원래 먹던 주식의 양과 식욕을 먼저 지키는 편이 좋습니다.
 
 ![고양이와 물그릇 옆에 껍질을 벗긴 익힌 고구마를 소량 준비한 모습](/images/blog/can-cats-eat-sweet-potato/can-cats-eat-sweet-potato-thumbnail.webp)
+
+찐 고구마를 으깨 섞은 날에는 고구마와 사료를 구분해 남기기 어렵습니다. [식후 묽은 변을 기록할 때](/blog/cat-loose-stool-diet-checklist/)는 ‘사료 30 g 섭취’처럼 단정하지 말고 ‘사료 30 g에 고구마를 섞어 제공, 혼합물 일부 남김’으로 적어 두세요.
 
 ## 고구마의 영양을 고양이에게 그대로 기대하면 안 되는 이유
 
