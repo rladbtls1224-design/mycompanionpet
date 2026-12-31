@@ -458,6 +458,10 @@ h3 {
   font-weight: 700;
 }
 
+.article-content :is(h2, h3)[id] {
+  scroll-margin-top: 88px;
+}
+
 .article h2 {
   margin-top: 42px;
   margin-bottom: 14px;
@@ -922,8 +926,14 @@ textarea {
 
   .article th,
   .article td {
-    padding: 11px 12px;
+    padding: 10px 8px;
+    min-width: 76px;
+    overflow-wrap: anywhere;
     font-size: 14px;
+  }
+
+  .article td:last-child {
+    min-width: 120px;
   }
 
   .article .featured-image {
